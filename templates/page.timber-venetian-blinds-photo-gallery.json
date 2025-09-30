@@ -1,0 +1,163 @@
+{
+  "sections": {
+    "template-header": {
+      "type": "template-header",
+      "disabled": true,
+      "settings": {
+        "full_width": true,
+        "overlay_opacity": 30,
+        "display_description": true,
+        "hide_page_title": true
+      }
+    },
+    "aaa50e82-72e0-4cca-b487-e2a4788d00bb": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "custom-class": "",
+        "image": "shopify:\/\/shop_images\/VenetianBlinds-Wood-hero-4-v1668415573469.webp",
+        "desktop_height": "desktop-height-450",
+        "mobile_height": "mobile-height-400",
+        "content_position": "bottom-left",
+        "text_alignment": "center",
+        "parallax_img": true,
+        "full_width": true,
+        "overlay_opacity": 30,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true,
+        "Enable-banner-scrolling-bottom-section": false,
+        "Banner-scrolling-bottom-section-id": ""
+      }
+    },
+    "1662533332f99e1b53": {
+      "type": "collection-gallery",
+      "blocks": {
+        "1662115844cdf9e5fe-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Timber-Venetian-Blinds_002.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "f1a60cef-4995-48cb-ab1f-4e003b3d6ce4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Timber-Venetian-Blinds_003.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "0449ae6e-5152-415c-8b9a-be9442498ae0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Timber-Venetian-Blinds_006.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "5353dd63-c733-4eb2-8ff6-731d40f37ca2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Timber-Venetian-Blinds_009.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "752629d2-8643-4791-81af-d99926daf2d9": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Timber-Venetian-Blinds_010.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "08b903ea-5224-44db-ad35-2fa6562b75f6": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Timber-Venetian-Blinds_011.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "77c952b4-89b6-489d-9a4a-22384f41f992": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Timber-Venetian-Blinds_013.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "9c883f33-048e-46f4-985e-72cfa6a87aef": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Timber-Venetian-Blinds_014.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "98c7b169-25d6-4f5c-9010-34a4c859df81": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Timber-Venetian-Blinds_015.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "76186dfb-0092-495c-9675-a558a3038cf3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Timber-Venetian-Blinds_017.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "1662115844cdf9e5fe-0",
+        "f1a60cef-4995-48cb-ab1f-4e003b3d6ce4",
+        "0449ae6e-5152-415c-8b9a-be9442498ae0",
+        "5353dd63-c733-4eb2-8ff6-731d40f37ca2",
+        "752629d2-8643-4791-81af-d99926daf2d9",
+        "08b903ea-5224-44db-ad35-2fa6562b75f6",
+        "77c952b4-89b6-489d-9a4a-22384f41f992",
+        "9c883f33-048e-46f4-985e-72cfa6a87aef",
+        "98c7b169-25d6-4f5c-9010-34a4c859df81",
+        "76186dfb-0092-495c-9675-a558a3038cf3"
+      ],
+      "settings": {
+        "heading": "Timber Venetian Blinds - Photo Gallery",
+        "description": "",
+        "columns_desktop": 3,
+        "full_width": false,
+        "mobile_swipe": true,
+        "image_ratio": "landscape",
+        "column_spacing": "large",
+        "heading_size": "h4",
+        "overlay_opacity": 70,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "1745068978a918fab2": {
+      "type": "apps",
+      "blocks": {
+        "attrac_app_block_MD9LWg": {
+          "type": "shopify:\/\/apps\/attrac\/blocks\/app-block\/b783956d-47a9-4434-91ad-4ec960bd74b0",
+          "settings": {
+            "aph_code": "<div style=\"max-width: 500px; margin: 0 auto; text-align: center;\" id=\"aph_embed_wrapper_312525\"><\/div>"
+          }
+        }
+      },
+      "block_order": [
+        "attrac_app_block_MD9LWg"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "template-header",
+    "aaa50e82-72e0-4cca-b487-e2a4788d00bb",
+    "1662533332f99e1b53",
+    "1745068978a918fab2"
+  ]
+}

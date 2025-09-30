@@ -1,0 +1,384 @@
+{
+  "sections": {
+    "1662016606e6a55341": {
+      "type": "product-page-metafield-banner",
+      "settings": {
+        "hide_desktop": false,
+        "hide_mobile": true
+      }
+    },
+    "breadcrumbs": {
+      "type": "breadcrumbs",
+      "disabled": true,
+      "settings": {}
+    },
+    "meta-breadcrumbs": {
+      "type": "meta-breadcrumbs",
+      "settings": {}
+    },
+    "main-product": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "show_products_rating": false
+          }
+        },
+        "544b8a98-55e2-4d56-a5ed-aa6aa888ac76": {
+          "type": "product_subheading",
+          "settings": {}
+        },
+        "3d580cc4-deab-4548-841b-f334690b49cf": {
+          "type": "price",
+          "settings": {}
+        },
+        "f75f7419-0d7a-4ae6-b493-f3bf1ed91d5c": {
+          "type": "shopify:\/\/apps\/okendo\/blocks\/star-rating\/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
+          "disabled": true,
+          "settings": {
+            "product": "{{product}}"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "color_picker": true
+          }
+        },
+        "14f0b1d3-0bd0-4d31-837e-274368b84cdf": {
+          "type": "design-order-button",
+          "settings": {}
+        },
+        "a28b6f9c-0d11-425c-bf44-dcec2687a749": {
+          "type": "buttons",
+          "settings": {
+            "button_text1": "FREE COLOUR SAMPLES",
+            "button_url1": "shopify:\/\/collections\/colour-samples",
+            "button_text2": "BOOK A FREE VIDEO CONSULTATION",
+            "button_url2": "shopify:\/\/pages\/book-consultation"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "disabled": true,
+          "settings": {
+            "show_quantity_selector": true,
+            "show_dynamic_checkout": true
+          }
+        },
+        "c94207b1-8fa2-4c1c-8590-24ddcbc4f566": {
+          "type": "desc_accordion",
+          "settings": {
+            "heading": "Product Description",
+            "open_collapse_content": true
+          }
+        },
+        "4b25bd64-8bf7-45e9-aae8-4c32605962bb": {
+          "type": "accordion_extra_tab",
+          "disabled": true,
+          "settings": {
+            "open_collapse_content": false
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "544b8a98-55e2-4d56-a5ed-aa6aa888ac76",
+        "3d580cc4-deab-4548-841b-f334690b49cf",
+        "f75f7419-0d7a-4ae6-b493-f3bf1ed91d5c",
+        "variant_picker",
+        "14f0b1d3-0bd0-4d31-837e-274368b84cdf",
+        "a28b6f9c-0d11-425c-bf44-dcec2687a749",
+        "buy_buttons",
+        "c94207b1-8fa2-4c1c-8590-24ddcbc4f566",
+        "4b25bd64-8bf7-45e9-aae8-4c32605962bb"
+      ],
+      "settings": {
+        "show_taxes_included": true,
+        "lightbox": true,
+        "enable_video_looping": false
+      }
+    },
+    "16630644884aec7747": {
+      "type": "specification-metafield-section",
+      "custom_css": [],
+      "settings": {
+        "heading": "Product Specifications & Options",
+        "description": "<p>All product specifications, and any deductions we take for reveal fit are listed under \"Drive Control Options\" section, which is listed below.<\/p>"
+      }
+    },
+    "f6cc9a37-b208-4a60-8cd7-be3e54445ace": {
+      "type": "video-metafield-section",
+      "settings": {
+        "desktop_height": "desktop-height-650",
+        "mobile_height": "mobile-height-500",
+        "full_width": true,
+        "heading": "",
+        "text": "",
+        "fallback_image": "shopify:\/\/shop_images\/Rectangle_152.png",
+        "button_text": "",
+        "overlay_opacity": 0,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "b2ceff97-0a4a-4355-869c-852b75d8d439": {
+      "type": "more-video-meta-field-section",
+      "settings": {
+        "desktop_height": "desktop-height-650",
+        "mobile_height": "mobile-height-500",
+        "full_width": true,
+        "heading": "",
+        "text": "",
+        "button_text": "",
+        "overlay_opacity": 25,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "16620242338100c4d6": {
+      "type": "why-so-great-metafield",
+      "settings": {}
+    },
+    "1745069321f8fa7ae2": {
+      "type": "apps",
+      "blocks": {
+        "attrac_app_block_UmieUQ": {
+          "type": "shopify:\/\/apps\/attrac\/blocks\/app-block\/b783956d-47a9-4434-91ad-4ec960bd74b0",
+          "settings": {
+            "aph_code": "<div style=\"max-width: 500px; margin: 0 auto; text-align: center;\" id=\"aph_embed_wrapper_437340\"><\/div>"
+          }
+        }
+      },
+      "block_order": [
+        "attrac_app_block_UmieUQ"
+      ],
+      "settings": {}
+    },
+    "1662027296ee216820": {
+      "type": "text-with-icon-metafield",
+      "settings": {}
+    },
+    "0db279d8-61dd-4792-a0d9-565a7da67da0": {
+      "type": "Product-metafield-reviews-widget",
+      "settings": {}
+    },
+    "68df36aa-3135-449d-bd92-b7d3d191e44f": {
+      "type": "Product-reviews-widget",
+      "disabled": true,
+      "settings": {
+        "title": ""
+      }
+    },
+    "166737071705b7806b": {
+      "type": "apps",
+      "blocks": {
+        "15009900-5089-4015-90cf-e64dc7b65165": {
+          "type": "shopify:\/\/apps\/okendo\/blocks\/reviews-widget\/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
+          "settings": {
+            "product": "{{product}}",
+            "widget_type": "reviews_widget"
+          }
+        }
+      },
+      "block_order": [
+        "15009900-5089-4015-90cf-e64dc7b65165"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "heading": "You may also like",
+        "mobile_swipe": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "3432f107-242a-4bd6-b7b2-9a612f7c29ef": {
+      "type": "product-testimonials",
+      "settings": {
+        "ContainerWidth": "1148px",
+        "title": "Premium Quality over discounts - why customers love Veneta",
+        "summry": "<p>Veneta stand behind our forty plus years of manufacturing excellence, know-how & innovation in the supply of premium quality, custom made blinds and shutters to the Australian market.<\/p><p>We back our quality & service claims to customers and offer them a 100% Satisfaction Guarantee. The 100% Satisfaction Guarantee we provide is industry leading and not offered anywhere other than Veneta. Even if the issue you have is a result of normal wear and tear, Veneta cover this for you.<\/p><p>Normal wear & tear is the usual escape hatch used by other online blind stores selling inferior quality<br\/>products. Veneta back its products & quality 100% which has never been<br\/>offered before in the window coverings industry in Australia.<\/p>",
+        "secBgColor": "",
+        "backgroundPositionDesk": "bottom right",
+        "backgroundPositionMob": "bottom right",
+        "testimonial_icon1": "shopify:\/\/shop_images\/Satisfaction_guarantee.svg",
+        "icon_link1": "shopify:\/\/pages\/100-satisfaction-guarantee",
+        "testimonial_icon_title1": "<p><strong>100% Satisfaction Guarantee<\/strong><\/p>",
+        "testimonial_icon2": "shopify:\/\/shop_images\/Free_samples.svg",
+        "icon_link2": "shopify:\/\/collections\/colour-samples",
+        "testimonial_icon_title2": "<p><strong>Free Samples<\/strong><\/p>",
+        "testimonial_icon3": "shopify:\/\/shop_images\/Video_consult.svg",
+        "icon_link3": "shopify:\/\/pages\/book-consultation",
+        "testimonial_icon_title3": "<p><strong>Video Consult<\/strong><\/p>",
+        "autoplay": true,
+        "autoplay_length": 5,
+        "pTopDesk": 60,
+        "pBotDesk": 120,
+        "pTopMob": 50,
+        "pBotMob": 50
+      }
+    },
+    "cust-testimonials": {
+      "type": "cust-testimonials",
+      "blocks": {
+        "382b1c98-3f57-4e99-94e0-808b7334968d": {
+          "type": "testimonial",
+          "settings": {
+            "authheading": "<p>The most beautiful blinds<\/p>",
+            "authsubheading": "<p><strong>Will honeycomb blinds reduce your power bill?<\/strong><\/p>",
+            "authdesc": "<p>“They are beautiful blinds and look very smart, different from your usual run of the mill blinds. Love the texture enough...”<\/p>",
+            "authName": "",
+            "authtimecontent": "",
+            "reviewsStart": 100,
+            "show_ratings": true
+          }
+        }
+      },
+      "block_order": [
+        "382b1c98-3f57-4e99-94e0-808b7334968d"
+      ],
+      "disabled": true,
+      "settings": {
+        "ContainerWidth": "1148px",
+        "title": "Quality over discounts - why customers love Veneta",
+        "summry": "<p>Explore ideas to kick-start your next project, find tips and solutions to common home furnishing challenges, and browse inspirational content of our range in action.<\/p>",
+        "secBgColor": "",
+        "testimonial_bg": "",
+        "backgroundPositionDesk": "bottom right",
+        "backgroundPositionMob": "bottom right",
+        "testimonial_icon1": "shopify:\/\/shop_images\/Frame_2.jpg",
+        "icon_link1": "",
+        "testimonial_icon_title1": "<p><strong>5 Year <br\/>Warranty<\/strong><\/p>",
+        "testimonial_icon2": "shopify:\/\/shop_images\/Frame_3.jpg",
+        "icon_link2": "",
+        "testimonial_icon_title2": "<p><strong>Great <br\/>packaging<\/strong><\/p>",
+        "testimonial_icon3": "shopify:\/\/shop_images\/Frame_4.jpg",
+        "icon_link3": "",
+        "testimonial_icon_title3": "<p><strong>Trusted by 500 <br\/>customers<\/strong><\/p>",
+        "autoplay": true,
+        "autoplay_length": 5,
+        "pTopDesk": 60,
+        "pBotDesk": 120,
+        "pTopMob": 50,
+        "pBotMob": 50
+      }
+    },
+    "product-detail-faq-section": {
+      "type": "product-detail-faq-section",
+      "settings": {
+        "main_title": "Have any questions?",
+        "sub_title": "We're here to guide you to our products"
+      }
+    },
+    "1744759218f1d409bf": {
+      "type": "apps",
+      "blocks": {
+        "attrac_app_block_EcJzJQ": {
+          "type": "shopify:\/\/apps\/attrac\/blocks\/app-block\/b783956d-47a9-4434-91ad-4ec960bd74b0",
+          "settings": {
+            "aph_code": "<div style=\"max-width: 500px; margin: 0 auto; text-align: center;\" id=\"aph_embed_wrapper_442416\"><\/div>"
+          }
+        }
+      },
+      "block_order": [
+        "attrac_app_block_EcJzJQ"
+      ],
+      "settings": {}
+    },
+    "f2a7f7a4-b656-49a3-9ac5-1ed982d4975a": {
+      "type": "product-metafield-list",
+      "settings": {
+        "heading": "You may also love these options",
+        "collection": "",
+        "columns_desktop": 2,
+        "full_width": false,
+        "mobile_swipe": false,
+        "image_ratio": "adapt",
+        "content_position": "bottom-left",
+        "text_alignment": "left",
+        "column_spacing": "large",
+        "heading_size": "h4",
+        "overlay_opacity": 70,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "166298670547a03c46": {
+      "type": "product-list-collection-page",
+      "disabled": true,
+      "settings": {
+        "heading": "You may also love these options",
+        "collection": "",
+        "product_list": [
+          "timber-venetian-blinds",
+          "fauxwood-venetian-blinds"
+        ],
+        "columns_desktop": 2,
+        "full_width": false,
+        "mobile_swipe": false,
+        "image_ratio": "adapt",
+        "content_position": "bottom-left",
+        "text_alignment": "left",
+        "column_spacing": "large",
+        "heading_size": "h4",
+        "overlay_opacity": 70,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "11646d01-8a2d-421a-ada0-4484a6bcac37": {
+      "type": "background-video",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "desktop-height-650",
+        "mobile_height": "mobile-height-500",
+        "full_width": true,
+        "heading": "Background video heading",
+        "text": "Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.",
+        "video": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc",
+        "button_text": "WATCH THE VIDEO",
+        "overlay_opacity": 25,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "196413bb-dfc3-4956-b8db-24c0f1d44e02": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "custom_liquid": "<script type=\"text\/javascript\">\nvar _learnq = _learnq || [];\nfunction addedToCart() {\n  fetch(`${window.location.origin}\/cart.js`)\n  .then(res => res.clone().json().then(data => {\n    var cart = {\n      total_price: data.total_price\/100,\n      $value: data.total_price\/100,\n      total_discount: data.total_discount,\n      original_total_price: data.original_total_price\/100,\n      items: data.items\n    }\n    if (item !== 'undefined') {\n      cart = Object.assign(cart, item)\n    }\n    _learnq.push(['track', 'Added to Cart', cart])\n  }))\n} \n(function (ns, fetch) {\n  ns.fetch = function() {\n    const response = fetch.apply(this, arguments);\n    response.then(res => {\n      if (`${window.location.origin}\/cart\/add.js`\n      \t.includes(res.url)) {\n        \taddedToCart()\n      }\n    });\n    return response\n  }\n}(window, window.fetch))\n$(document).ajaxComplete(function(event, request, settings){\n  if(settings.url == \"\/cart\/add.js\"){\n      addedToCart()\n  }\n})<\/script>"
+      }
+    }
+  },
+  "order": [
+    "1662016606e6a55341",
+    "breadcrumbs",
+    "meta-breadcrumbs",
+    "main-product",
+    "16630644884aec7747",
+    "f6cc9a37-b208-4a60-8cd7-be3e54445ace",
+    "b2ceff97-0a4a-4355-869c-852b75d8d439",
+    "16620242338100c4d6",
+    "1745069321f8fa7ae2",
+    "1662027296ee216820",
+    "0db279d8-61dd-4792-a0d9-565a7da67da0",
+    "68df36aa-3135-449d-bd92-b7d3d191e44f",
+    "166737071705b7806b",
+    "product-recommendations",
+    "3432f107-242a-4bd6-b7b2-9a612f7c29ef",
+    "cust-testimonials",
+    "product-detail-faq-section",
+    "1744759218f1d409bf",
+    "f2a7f7a4-b656-49a3-9ac5-1ed982d4975a",
+    "166298670547a03c46",
+    "11646d01-8a2d-421a-ada0-4484a6bcac37",
+    "196413bb-dfc3-4956-b8db-24c0f1d44e02"
+  ]
+}

@@ -1,0 +1,46 @@
+{% include 'collection-page-product-highlights' %}
+{% schema %}
+{
+    "name": "Product Highlights",
+    "settings": [
+        {
+            "type": "text",
+            "id": "heading",
+            "label": "Main Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "summry",
+          "label": "Add Summary"
+        }
+    ],
+     "blocks": [
+      {
+        "type": "content",
+        "name": "Content",
+        "settings": [
+         {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+        },
+        {
+             "type": "url",
+            "id": "step_link",
+            "label": "Link"
+        },
+        {
+            "type": "text",
+            "id": "step_heading",
+            "label": "Heading"
+        }
+        ]
+      }
+    ],
+    "presets":[
+      {
+      "name":"Product Highlights"
+      }
+    ]
+}
+{% endschema %}

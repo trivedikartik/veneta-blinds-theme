@@ -1,0 +1,330 @@
+{
+  "sections": {
+    "16614289645834d11f": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "208b60c9-2cb3-4302-af4b-1c15a6fd0b14": {
+          "type": "heading",
+          "settings": {
+            "text": "How to Measure Windows for Curtains",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "208b60c9-2cb3-4302-af4b-1c15a6fd0b14"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/measuring-tape-header_2000x2000_e8719099-5b8a-4fd2-ba17-ba29d2789cf6.webp",
+        "desktop_height": "desktop-height-450",
+        "mobile_height": "mobile-height-400",
+        "content_position": "bottom-left",
+        "text_alignment": "center",
+        "parallax_img": false,
+        "full_width": true,
+        "overlay_opacity": 30,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "new-text-with-icons": {
+      "type": "new-text-with-icons",
+      "blocks": {
+        "166131524913af15ea-0": {
+          "type": "icon",
+          "settings": {
+            "icon": "none",
+            "image": "shopify:\/\/shop_images\/icon_measure_pencil_90x90_1c8b1a3f-cf04-45a1-8a0d-53e4cbd21334.png",
+            "svg_image": "",
+            "heading": "PENCIL\/PEN",
+            "text": "",
+            "block_link": ""
+          }
+        },
+        "166131524913af15ea-1": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "image": "shopify:\/\/shop_images\/icon_measure_paper_0591fe4a-327c-42a9-8833-12d5b56c9e76.png",
+            "svg_image": "",
+            "heading": "Paper",
+            "text": "",
+            "block_link": ""
+          }
+        },
+        "166131524913af15ea-2": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "image": "shopify:\/\/shop_images\/icon_measure_measure_tape_2b3feea5-c149-465e-8bfd-3f2172622c72.png",
+            "svg_image": "",
+            "heading": "Measuring Tape",
+            "text": "",
+            "block_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "166131524913af15ea-0",
+        "166131524913af15ea-1",
+        "166131524913af15ea-2"
+      ],
+      "settings": {
+        "class_name": "",
+        "heading": "",
+        "description": "",
+        "text_alignment": "center",
+        "icon_position": "top",
+        "icon_size": "large",
+        "heading_size": "large",
+        "mobile_swipe": true,
+        "color_bg": "#f0f1f4",
+        "color_heading": "#103a3a",
+        "color_text": "#103a3a",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "16626317829f4be754": {
+      "type": "text-richtext",
+      "disabled": true,
+      "settings": {
+        "title": "THINGS TO CONSIDER WHEN MEASURING FOR CURTAINS:",
+        "content": "<ol>\n<li> Where to install the curtain - Inside Mount (Top Fix) or Outside Mount (Face Fix)<\/li>\n<li>Configuration - Left hand stack, Right hand stack, Centre opening.<\/li>\n<li> What type of Pleat design you would like - Single Pinch Pleat, Double Pinch Pleat or Wave Fold<\/li>\n<li> If you have your own track or rod, Hook Height is relevant to your calculations<\/li>\n<\/ol>",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "16626340387256f36a": {
+      "type": "text-richtext",
+      "disabled": true,
+      "settings": {
+        "title": "OUTSIDE MOUNT\/FACE FIX",
+        "content": "Most curtains are installed on the outside of the window or door frame and the brackets positioned at the top of the architrave or above the architrave. If installing above the architrave, ensure you have a solid surface (like solid timber) to screw into.",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "16614296825157a982": {
+      "type": "rich-text",
+      "blocks": {
+        "166142968288f049d4-1": {
+          "type": "heading",
+          "settings": {
+            "text": "THINGS TO CONSIDER WHEN MEASURING FOR CURTAINS:",
+            "size": "h4"
+          }
+        },
+        "166142968288f049d4-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>1. Where to install the curtain - Inside Mount (Top Fix) or Outside Mount (Face Fix)<\/p><p>2. Configuration - Left hand stack, Right hand stack, Centre opening.<\/p><p>3. What type of Pleat design you would like - Single Pinch Pleat, Double Pinch Pleat or Wave Fold<\/p><p>4. If you have your own track or rod, Hook Height is relevant to your calculations<\/p>",
+            "size": "text-size-regular"
+          }
+        },
+        "015942c0-e3ec-452e-8fbb-908fdd1dc0ad": {
+          "type": "heading",
+          "settings": {
+            "text": "OUTSIDE MOUNT\/FACE FIX",
+            "size": "h4"
+          }
+        },
+        "5c998454-fe89-4717-bcb0-17378d5886cb": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Most curtains are installed on the outside of the window or door frame and the brackets positioned at the top of the architrave or above the architrave. <\/p><p>If installing above the architrave, ensure you have a solid surface (like solid timber) to screw into.<\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "166142968288f049d4-1",
+        "166142968288f049d4-2",
+        "015942c0-e3ec-452e-8fbb-908fdd1dc0ad",
+        "5c998454-fe89-4717-bcb0-17378d5886cb"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "left",
+        "text_alignment": "left",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "16614908512f6c828f": {
+      "type": "image-with-text2",
+      "blocks": {
+        "16614908519e8d53dc-0": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/measuring-width_654928bf-16a5-4208-88ee-102e636309f9.webp",
+            "block_title": "MEASURING WIDTH",
+            "content": "<strong>Width:<\/strong> Measure the exact width you would like the curtain to cover.\nIf you choose to include a track with your order, it will be the same as the curtain width. \nIf you have your own track: Provide the width of your track.\nIf you have your own rod: Provide the width of the rod between any end caps.\n<br><strong>Please notes:<\/strong> For best light reduction we recommend the curtain extend 150-200mm either side of the window or door opening.",
+            "image_ratio": "adapt"
+          }
+        },
+        "fc8652b8-6520-471a-ba6f-e3af56dcae73": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/MEASURING_HEIGHT-DROP_FOR_PINCH-REVERSE_PLEAT_f9bcca38-e91b-4aba-b362-26d22b02f201.webp",
+            "block_title": "MEASURING HEIGHT\/DROP FOR PINCH PLEAT",
+            "content": "<strong>Height:<\/strong> Measure and provide the exact height you would like the curtain to cover.\nNote the track sits behind the curtain.\nIf you have your own track: Measure from the top of the track to where you want the curtain to hang to.\nIf you have your own rod: Measure from the bottom of the rings to where you want the curtain to hang to.<br><strong>Please notes: <\/strong> We will deduct 15mm from order length of the curtain if hung to the floor.  This is to ensure that the length correctly falls without puddling. For a window, we recommend the curtain extend 150-200mm below the bottom of the window frame.",
+            "image_ratio": "adapt"
+          }
+        },
+        "33ef58f6-3478-4279-9090-4f85e5689efc": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/MEASURING_HEIGHT-DROP_FOR_WAVE_FOLD_e388239e-8046-4973-8d8b-8d70d978f775.webp",
+            "block_title": "MEASURING HEIGHT\/DROP FOR WAVE FOLD",
+            "content": "<strong>Height: <\/strong>Measure and provide the exact height you would like the curtain to cover.\nNote the Veneta track sits directly above the top of curtain.\nIf you have your own track: Measure from the bottom of the runner rings to where you want the curtain to hang.\nIf you have your own rod: Measure from the bottom of the rings to where you want the curtain to hang to. \n<br><strong>Please notes:<\/strong> We will deduct 30mm from the order height of the curtain to ensure the curtain hangs correction without puddling.\nFor a window, we recommend the curtain extend 150-200mm below the bottom of the window frame.",
+            "image_ratio": "adapt"
+          }
+        },
+        "c20ae7a3-b21d-4c69-9244-505b42c1c4e1": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/ezgif.com-gif-maker_3.webp",
+            "block_title": "INSIDE MOUNT\/TOP FIX",
+            "content": "Measuring for curtains mounted on the inside of the window or door frame or into the ceiling is nice and easy, just measure the width and height of the opening in 3 places and provide the shortest measurements.  We do the rest.\n<br><strong>Please notes:<\/strong> For Wave Fold curtains, note the top of the curtain sits below the track (20mm from top of track to top of fabric).  We will deduct 30mm from the order height to ensure correct fitting of the curtain.",
+            "image_ratio": "adapt"
+          }
+        },
+        "9ccdcda1-b591-4ef5-b86d-7a7331398832": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/HOOK_HEIGHT_1958bc21-cda7-49d1-a308-09de3188dbd7.webp",
+            "block_title": "HOOK HEIGHT",
+            "content": "<strong>Height:<\/strong> The Hook Height is the measurement from the top of the track to the bottom of the rings (and generally the measurement from the top of the hook to the top of the fabric).\nVeneta curtains are supplied with a hook height of 30mm (3cm) for Pinch Pleat and 10mm (1cm) for Wave Fold.  Therefore the top of the fabric will sit approx 30mm above the bottom of the rings.\nIf you have your own track: Measure from the bottom of the runner rings to the top of the track.\nIf you have your own rod: Measure from the bottom of the small rings to the bottom of the rod and minus 5mm. \n<br><strong>Please notes:<\/strong> For Pinch Pleat curtains, we provide adjustable nylon hooks that can be set anywhere between 0 and 60mm (6cm). By default they are set to 30mm (3cm).\nFor Wave Fold, the fabric will sit 10mm (1cm) above the bottom of the rings.",
+            "image_ratio": "adapt"
+          }
+        }
+      },
+      "block_order": [
+        "16614908519e8d53dc-0",
+        "fc8652b8-6520-471a-ba6f-e3af56dcae73",
+        "33ef58f6-3478-4279-9090-4f85e5689efc",
+        "c20ae7a3-b21d-4c69-9244-505b42c1c4e1",
+        "9ccdcda1-b591-4ef5-b86d-7a7331398832"
+      ],
+      "settings": {
+        "title": "",
+        "summry": ""
+      }
+    },
+    "166261283687b31d56": {
+      "type": "video-and-pdf-section",
+      "blocks": {
+        "5f56dec1-2836-412c-94f4-f08ef9c44c83": {
+          "type": "video",
+          "settings": {
+            "video": "<iframe width=\"560\" height=\"315\" src=\"https:\/\/www.youtube.com\/embed\/bBFmlM3-ItY\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"><\/iframe>",
+            "video_title": ""
+          }
+        },
+        "8d4e90cb-489f-4c0d-84fe-5ba04533b82a": {
+          "type": "video",
+          "settings": {
+            "video": "<iframe width=\"560\" height=\"315\" src=\"https:\/\/www.youtube.com\/embed\/lkanNc4H8ig\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"><\/iframe>",
+            "video_title": ""
+          }
+        }
+      },
+      "block_order": [
+        "5f56dec1-2836-412c-94f4-f08ef9c44c83",
+        "8d4e90cb-489f-4c0d-84fe-5ba04533b82a"
+      ],
+      "disabled": true,
+      "settings": {
+        "target_value": "",
+        "heading": "",
+        "description": ""
+      }
+    },
+    "1661493513cfc6db99": {
+      "type": "measure-table-data",
+      "disabled": true,
+      "settings": {
+        "title": "WINDOW DEPTH REQUIRED WHEN INSTALLING REVEAL FIT:",
+        "summry": "",
+        "table_title": "",
+        "table_content1": "<table>\n  <tbody>\n  <tr>\n    <td>Honeycomb Cord operated - 25mm Single cell<\/td>\n    <td>27mm<\/td>\n  <\/tr>\n  <tr>\n    <td>Honeycomb Cord operated - 45mm Single cell<\/td>\n    <td>53mm<\/td>\n  <\/tr>\n    <tr>\n    <td>Honeycomb Cord operated - 45mm Double cell<\/td>\n    <td>53mm<\/td>\n  <\/tr>\n    <tr>\n    <td>Honeycomb CordLoop - 25mm Single cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n  <tr>\n    <td>Honeycomb CordLoop - 45mm Single cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n  <tr>\n    <td>Honeycomb CordLoop - 45mm Double cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n    <tr>\n    <td>Honeycomb Cordless - 25mm Single cell<\/td>\n    <td>46mm<\/td>\n  <\/tr>\n    <tr>\n    <td>Honeycomb Cordless - 45mm Single cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n <tr>\n    <td>Honeycomb Cordless - 45mm Double cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n<tr>\n    <td>Honeycomb Cordless TDBU - 25mm Single cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n<tr>\n    <td>Honeycomb Cordless TDBU - 45mm Single cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n<tr>\n    <td>Honeycomb Cordless TDBU - 45mm Double cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n<tr>\n    <td>Honeycomb Cordless Day Night - 25mm Single cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n<tr>\n    <td>Honeycomb Cordless Day Night - 45mm Single cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n<tr>\n    <td>Honeycomb Cordless Day Night - 45mm Double cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n<tr>\n    <td>Honeycomb Smartfit - 25mm Single cell<\/td>\n    <td>32mm<\/td>\n  <\/tr>\n<tr>\n    <td>Honeycomb Smartfit - 45mm Single cell<\/td>\n    <td>49mm<\/td>\n  <\/tr>\n<tr>\n    <td>Honeycomb Smartfit - 45mm Double cell<\/td>\n    <td>49mm<\/td>\n  <\/tr>\n<tr>\n    <td>Honeycomb Skylight - 25mm Single cell<\/td>\n    <td>32mm<\/td>\n  <\/tr>\n<tr>\n    <td>Honeycomb Vertical - All Models<\/td>\n    <td>77mm (min 65mm)<\/td>\n  <\/tr>\n<tr>\n    <td>Roller - Chain operated<\/td>\n    <td>86mm (min 70mm)<\/td>\n  <\/tr>\n<tr>\n    <td>Roller - Cordless<\/td>\n    <td>86mm (min 70mm)<\/td>\n  <\/tr>\n<tr>\n    <td>Roller - Day Night <\/td>\n    <td>96mm (min 86mm)<\/td>\n  <\/tr>\n<tr>\n    <td>Roman - Chain operated<\/td>\n    <td>45mm<\/td>\n  <\/tr>\n<tr>\n    <td>Roman - Cordless<\/td>\n    <td>45mm (min 31 partial reveal)<\/td>\n  <\/tr>\n<tr>\n    <td>Venetian Aluminium - 25mm slat<\/td>\n    <td>39mm<\/td>\n  <\/tr>\n<tr>\n    <td>Venetian PVC  - 50mm slat<\/td>\n    <td>68mm<\/td>\n  <\/tr>\n<tr>\n    <td>Venetian PVC With Valance - 50mm slat<\/td>\n    <td>92mm<\/td>\n  <\/tr>\n<tr>\n    <td>Venetian PVC With Valance - 63mm slat<\/td>\n    <td>103mm<\/td>\n  <\/tr>\n<tr>\n    <td>Venetian Timber - 50mm slat<\/td>\n    <td>68mm<\/td>\n  <\/tr>\n<tr>\n    <td>Venetian Timber With Valance - 50mm slat<\/td>\n    <td>92mm<\/td>\n  <\/tr>\n<tr>\n    <td>Venetian Timber With Valance - 63mm slat<\/td>\n    <td>103mm<\/td>\n  <\/tr>\n<\/tbody>\n<\/table>",
+        "table_content2": ""
+      }
+    },
+    "multi-steps": {
+      "type": "multi-steps",
+      "blocks": {
+        "1661322064bec0a71f-0": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"64\" height=\"64\" viewbox=\"0 0 64 64\" fill=\"none\">\n<path d=\"M42 28V25C42 23.6739 41.4732 22.4021 40.5355 21.4645C39.5978 20.5268 38.3261 20 37 20C35.6739 20 34.4021 20.5268 33.4645 21.4645C32.5268 22.4021 32 23.6739 32 25V9C32 7.67392 31.4732 6.40215 30.5355 5.46447C29.5978 4.52678 28.3261 4 27 4C25.6739 4 24.4021 4.52678 23.4645 5.46447C22.5268 6.40215 22 7.67392 22 9V39.325L16.525 29.825C15.8619 28.6746 14.7691 27.8348 13.4868 27.4902C12.2045 27.1456 10.8379 27.3245 9.68749 27.9875C8.53711 28.6505 7.69725 29.7434 7.35265 31.0257C7.00805 32.308 7.18695 33.6746 7.84999 34.825C16 52 20.95 58 32 58C34.6264 58 37.2271 57.4827 39.6537 56.4776C42.0802 55.4725 44.285 53.9993 46.1421 52.1421C47.9993 50.285 49.4725 48.0802 50.4776 45.6537C51.4827 43.2272 52 40.6264 52 38V28C52 26.6739 51.4732 25.4021 50.5355 24.4645C49.5978 23.5268 48.3261 23 47 23C45.6739 23 44.4021 23.5268 43.4645 24.4645C42.5268 25.4021 42 26.6739 42 28V28Z\" stroke=\"#26375F\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<\/svg>",
+            "heading": "Choose",
+            "text": ""
+          }
+        },
+        "1661322064bec0a71f-1": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"48\" height=\"48\" viewbox=\"0 0 48 48\" fill=\"none\">\n<path d=\"M30.4339 5.55782L5.56139 30.4303C4.97561 31.0161 4.97561 31.9658 5.56139 32.5516L15.4401 42.4304C16.0259 43.0161 16.9757 43.0161 17.5614 42.4304L42.4339 17.5579C43.0197 16.9721 43.0197 16.0223 42.4339 15.4365L32.5552 5.55782C31.9694 4.97204 31.0197 4.97204 30.4339 5.55782Z\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M24.75 11.25L30.75 17.25\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M18 18L24 24\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M11.25 24.75L17.25 30.75\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<\/svg>",
+            "heading": "Measure",
+            "text": ""
+          }
+        },
+        "1661322064bec0a71f-2": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"64\" height=\"65\" viewbox=\"0 0 64 65\" fill=\"none\">\n<path d=\"M22.5 54.0222C22.5 55.4029 21.3807 56.5222 20 56.5222C18.6193 56.5222 17.5 55.4029 17.5 54.0222C17.5 52.6415 18.6193 51.5222 20 51.5222C21.3807 51.5222 22.5 52.6415 22.5 54.0222Z\" fill=\"black\" stroke=\"#26375F\" stroke-width=\"3\"><\/path>\n<path d=\"M48.5 54.0222C48.5 55.4029 47.3807 56.5222 46 56.5222C44.6193 56.5222 43.5 55.4029 43.5 54.0222C43.5 52.6415 44.6193 51.5222 46 51.5222C47.3807 51.5222 48.5 52.6415 48.5 54.0222Z\" fill=\"black\" stroke=\"#26375F\" stroke-width=\"3\"><\/path>\n<path d=\"M10.575 18.0222H55.425L48.825 41.1222C48.5895 41.9606 48.0852 42.6984 47.3897 43.2223C46.6941 43.7463 45.8458 44.0273 44.975 44.0222H21.025C20.1542 44.0273 19.3059 43.7463 18.6103 43.2223C17.9148 42.6984 17.4105 41.9606 17.175 41.1222L8.125 9.47222C8.00541 9.0541 7.75279 8.68636 7.40543 8.42471C7.05806 8.16306 6.63488 8.02176 6.2 8.02222H2\" stroke=\"#26375F\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<\/svg>",
+            "heading": "Order",
+            "text": ""
+          }
+        },
+        "d4ac55b6-c908-4f54-b409-e4afcfefef36": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"64\" height=\"64\" viewbox=\"0 0 64 64\" fill=\"none\">\n<path d=\"M36.9313 12H38.4314C38.4314 11.1716 37.7598 10.5 36.9313 10.5V12ZM10.6673 12L10.6671 13.5H10.6673V12ZM5.34735 17.72L3.8513 17.8288L3.85133 17.8292L5.34735 17.72ZM6.12601 28.3867L7.62207 28.2779L7.62203 28.2775L6.12601 28.3867ZM11.446 33.3333V31.8333H11.4458L11.446 33.3333ZM36.9313 33.3333V34.8333C37.7598 34.8333 38.4314 34.1618 38.4314 33.3333H36.9313ZM23.478 33.3333L24.8878 32.8209C24.6723 32.228 24.1089 31.8333 23.478 31.8333V33.3333ZM11.598 33.3333V31.8333C11.1087 31.8333 10.6501 32.072 10.3694 32.4728C10.0887 32.8736 10.0211 33.3861 10.1883 33.846L11.598 33.3333ZM17.05 48.3253L18.4598 47.8129L18.4597 47.8127L17.05 48.3253ZM22.2954 52L22.2953 53.5H22.2954V52ZM27.5407 44.5107L26.1309 45.0231L26.131 45.0234L27.5407 44.5107ZM44.9314 16H46.4314C46.4314 15.1716 45.7598 14.5 44.9314 14.5V16ZM36.9314 16V14.5C36.1029 14.5 35.4314 15.1716 35.4314 16H36.9314ZM36.9314 29.3333H35.4314C35.4314 30.1618 36.1029 30.8333 36.9314 30.8333V29.3333ZM44.9314 29.3333V30.8333C45.7598 30.8333 46.4314 30.1618 46.4314 29.3333H44.9314ZM44.9314 21.1667C44.1029 21.1667 43.4314 21.8382 43.4314 22.6667C43.4314 23.4951 44.1029 24.1667 44.9314 24.1667V21.1667ZM58.2647 24.1667C59.0931 24.1667 59.7647 23.4951 59.7647 22.6667C59.7647 21.8382 59.0931 21.1667 58.2647 21.1667V24.1667ZM36.9313 10.5H10.6673V13.5H36.9313V10.5ZM10.6675 10.5C9.72836 10.4999 8.79924 10.6934 7.93817 11.0684L9.13604 13.8188C9.61908 13.6085 10.1403 13.4999 10.6671 13.5L10.6675 10.5ZM7.93817 11.0684C7.07711 11.4434 6.30259 11.9918 5.66297 12.6796L7.8597 14.7227C8.21852 14.3369 8.653 14.0292 9.13604 13.8188L7.93817 11.0684ZM5.66297 12.6796C5.02334 13.3673 4.53235 14.1795 4.22065 15.0654L7.0506 16.0611C7.22546 15.5641 7.50089 15.1085 7.8597 14.7227L5.66297 12.6796ZM4.22065 15.0654C3.90894 15.9513 3.78321 16.892 3.8513 17.8288L6.8434 17.6113C6.8052 17.0858 6.87574 16.5581 7.0506 16.0611L4.22065 15.0654ZM3.85133 17.8292L4.63 28.4959L7.62203 28.2775L6.84337 17.6108L3.85133 17.8292ZM4.62996 28.4954C4.75515 30.2176 5.52767 31.8285 6.7922 33.0043L8.83503 30.8073C8.12566 30.1477 7.69229 29.244 7.62207 28.2779L4.62996 28.4954ZM6.7922 33.0043C8.05673 34.1801 9.71951 34.8336 11.4462 34.8333L11.4458 31.8333C10.4772 31.8335 9.5444 31.4669 8.83503 30.8073L6.7922 33.0043ZM11.446 34.8333H36.9313V31.8333H11.446V34.8333ZM38.4314 33.3333V12H35.4313V33.3333H38.4314ZM23.478 31.8333H11.598V34.8333H23.478V31.8333ZM10.1883 33.846L15.6403 48.838L18.4597 47.8127L13.0077 32.8207L10.1883 33.846ZM15.6403 48.8378C16.1369 50.204 17.0419 51.3843 18.2325 52.2184L19.9538 49.7614C19.2676 49.2806 18.746 48.6003 18.4598 47.8129L15.6403 48.8378ZM18.2325 52.2184C19.4231 53.0525 20.8416 53.4999 22.2953 53.5L22.2954 50.5C21.4576 50.5 20.64 50.2421 19.9538 49.7614L18.2325 52.2184ZM22.2954 53.5C27.2097 53.5 30.6302 48.6163 28.9503 43.9979L26.131 45.0234C27.0992 47.6851 25.1277 50.5 22.2954 50.5V53.5ZM28.9504 43.9983L24.8878 32.8209L22.0683 33.8457L26.1309 45.0231L28.9504 43.9983ZM44.9314 14.5H36.9314V17.5H44.9314V14.5ZM35.4314 16V29.3333H38.4314V16H35.4314ZM36.9314 30.8333H44.9314V27.8333H36.9314V30.8333ZM46.4314 29.3333V16H43.4314V29.3333H46.4314ZM44.9314 24.1667H58.2647V21.1667H44.9314V24.1667Z\" fill=\"#26375F\"><\/path>\n<\/svg>",
+            "heading": "Install",
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "1661322064bec0a71f-0",
+        "1661322064bec0a71f-1",
+        "1661322064bec0a71f-2",
+        "d4ac55b6-c908-4f54-b409-e4afcfefef36"
+      ],
+      "settings": {
+        "heading": "Create your new blind in 4 easy steps",
+        "description": "<p>Explore ideas to kick-start your next project, find tips and solutions to common home furnishing challenges, and browse inspirational content of our range in action.<\/p>",
+        "text_alignment": "center",
+        "icon_position": "top",
+        "icon_size": "xlarge",
+        "heading_size": "large",
+        "mobile_swipe": true,
+        "button_text": "Shop Now",
+        "button_link": "shopify:\/\/pages\/shop-now",
+        "color_bg": "#26375f",
+        "color_heading": "#ffffff",
+        "color_text": "#ffffff",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "16614289645834d11f",
+    "new-text-with-icons",
+    "16626317829f4be754",
+    "16626340387256f36a",
+    "16614296825157a982",
+    "16614908512f6c828f",
+    "166261283687b31d56",
+    "1661493513cfc6db99",
+    "multi-steps"
+  ]
+}

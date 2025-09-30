@@ -1,0 +1,80 @@
+{%- liquid
+	assign text = section.settings.text
+	assign button_link1 = section.settings.button_link1
+	assign button_text1 = section.settings.button_text1
+    assign button_link2 = section.settings.button_link2
+	assign button_text2 = section.settings.button_text2
+	assign footer_bttom_bar = section.settings.footer_bttom_bar
+-%}
+{%- if footer_bttom_bar -%}
+{{ 'footer-bottom-bar.css' | asset_url | stylesheet_tag }}
+<aside class="footer-bottom-bar">
+	<div class="container">
+		<div class="footer-bottom-wrapper">
+            <div class="bottom-text">
+    			<p>{{ text }}</p>
+            </div>
+			{% if button_text1 != blank %}
+				<a class="button btn-large btn--primary" href="{{ button_link1 }}" role="button" title="{{ button_text1 | escape }}">{{ button_text1 }}<span class="right-sign"><svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="1200px" height="1200px" viewBox="0 0 1200 1200" enable-background="new 0 0 1200 1200" xml:space="preserve">
+<path d="M365.716,1150c-21.04,0-42.151-8.073-58.223-24.143c-32.178-32.292-32.178-84.304,0-116.594l410.25-410.189l-408.45-408.45
+	c-32.178-32.14-32.178-84.302,0-116.518c32.18-32.142,84.317-32.142,116.556,0l466.612,466.67
+	c15.485,15.5,24.178,36.464,24.178,58.297s-8.694,42.822-24.178,58.297l-468.486,468.486C407.88,1141.927,386.83,1150,365.716,1150z
+	" style="fill: rgb(255, 255, 255);"></path>
+</svg></span></a>
+			{% endif %}
+            {% if button_text2 != blank %}
+				<a class="button btn-large btn--primary" href="{{ button_link2 }}" role="button" title="{{ button_text2 | escape }}">{{ button_text2 }}<span class="right-sign"><svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="1200px" height="1200px" viewBox="0 0 1200 1200" enable-background="new 0 0 1200 1200" xml:space="preserve">
+<path d="M365.716,1150c-21.04,0-42.151-8.073-58.223-24.143c-32.178-32.292-32.178-84.304,0-116.594l410.25-410.189l-408.45-408.45
+	c-32.178-32.14-32.178-84.302,0-116.518c32.18-32.142,84.317-32.142,116.556,0l466.612,466.67
+	c15.485,15.5,24.178,36.464,24.178,58.297s-8.694,42.822-24.178,58.297l-468.486,468.486C407.88,1141.927,386.83,1150,365.716,1150z
+	" style="fill: rgb(255, 255, 255);"></path>
+</svg></span></a>
+			{% endif %}
+		</div>
+	</div>
+</aside>
+{%- endif -%}
+
+{% schema %}
+  {
+		"name": "Footer top bar",
+		"settings": [
+			{
+				"type": "checkbox",
+				"id": "footer_bttom_bar",
+				"label": "Enable footer bottom bar",
+				"default": true
+			},
+      {
+        "type": "text",
+        "id": "text",
+        "label": "Text",
+        "default": "Add a call to action text here."
+      },
+			{
+				"id": "button_text1",
+				"type": "text",
+				"label": "Button1 label",
+				"default": "Explore",
+				"info": "Leave the label blank to hide the button."
+			},
+			{
+				"id": "button_link1",
+				"type": "url",
+				"label": "Button1 link"
+			},
+            {
+				"id": "button_text2",
+				"type": "text",
+				"label": "Button2 label",
+				"default": "Explore",
+				"info": "Leave the label blank to hide the button."
+			},
+			{
+				"id": "button_link2",
+				"type": "url",
+				"label": "Button2 link"
+			}
+		]
+  }
+{% endschema %}

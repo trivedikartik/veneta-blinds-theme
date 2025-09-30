@@ -1,0 +1,3 @@
+
+export { AddtoCartRibbon } from './AddtoCartRibbon';
+

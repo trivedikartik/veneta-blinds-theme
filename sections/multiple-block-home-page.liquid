@@ -1,0 +1,668 @@
+{{ 'multiblock-home-page.css' | asset_url | stylesheet_tag }}
+<section class="hompage-multiblock-banner-section">
+  <div class="container">
+    <div class="hompage-banner-wrapper">
+      <div class="our-range-wrappper">
+        <div class="range-section-header">
+          <h2 class="h3">{{ section.settings.range_heading }}</h2>
+        </div>
+        {%- for block in section.blocks -%}
+          {%- case block.type -%}
+            {%- when 'range_list' -%}
+              <div class="our-range-wrap">
+                <div class="our-range-list">
+                  <div class="our-range-list-item">
+                    <div class="image-wrapper">
+                      <img
+                        src="{{ block.settings.range_img_1 | img_url: 'master' }}"
+                        alt="{{ block.settings.range_img_1.alt }}"
+                      >
+                      {% if block.settings.range_img_2 != blank %}
+                      <img
+                        src="{{ block.settings.range_img_2 | img_url: 'master' }}"
+                        alt="{{ block.settings.range_img_2.alt }}"
+                      >
+                      {% endif %}
+                    </div>
+                    <div class="our-range-title">
+                      <a href="{{ block.settings.range_url_1 }}">
+                        <h6>{{ block.settings.range_title_1 }}</h6>
+                        {% if block.settings['Custom-Promo-Label'] != blank
+                          and block.settings['enable-Custom-Promo-Label'] == true
+                        %}
+                          <span class="Custom-Promo-Label">{{ block.settings['Custom-Promo-Label'] }}</span>
+                        {% endif %}
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+          {% endcase %}
+        {%- endfor -%}
+      </div>
+      {%- for block in section.blocks -%}
+        {%- case block.type -%}
+          {%- when 'banner_image' -%}
+            {% if block.settings.enable_single_block_image == true %}
+            <div class="image-text-wrapper">
+              <div class="image-text-wrap">
+                <div class="image-wrapper">
+                  <img
+                    src="{{ block.settings.banner_image | image_url }}"
+                    alt="{{ block.settings.banner_image.alt }}"
+                    class="desktop-image"
+                  >
+                  <img
+                    src="{{ block.settings.mobile_banner_image | image_url }}"
+                    alt="{{ block.settings.mobile_banner_image.alt }}"
+                    class="mobile-image"
+                  >
+                </div>
+                <div class="image-text-detail">
+                  <h3 class="h3">{{ block.settings.banner_heading }}</h3>
+                  {% if block.settings.btn_heading != blank %}
+                    <a href="{{ block.settings.btn_url }}"
+                      ><span class="right-sign">
+                        <svg
+                          version="1.1"
+                          id="Layer_1"
+                          xmlns="http://www.w3.org/2000/svg"
+                          xmlns:xlink="http://www.w3.org/1999/xlink"
+                          x="0px"
+                          y="0px"
+                          width="1200px"
+                          height="1200px"
+                          viewBox="0 0 1200 1200"
+                          enable-background="new 0 0 1200 1200"
+                          xml:space="preserve"
+                        >
+                          <path d="M365.716,1150c-21.04,0-42.151-8.073-58.223-24.143c-32.178-32.292-32.178-84.304,0-116.594l410.25-410.189l-408.45-408.45
+                              c-32.178-32.14-32.178-84.302,0-116.518c32.18-32.142,84.317-32.142,116.556,0l466.612,466.67
+                              c15.485,15.5,24.178,36.464,24.178,58.297s-8.694,42.822-24.178,58.297l-468.486,468.486C407.88,1141.927,386.83,1150,365.716,1150z
+                              "></path>
+                        </svg>
+                      </span>
+                      {{- block.settings.btn_heading -}}
+                    </a>
+                  {% endif %}
+                </div>
+              </div>
+            </div>
+          {% elsif block.settings.enable_multi_block_image == true %}
+            <div class="image-text-wrapper">
+                <div class="MultiBlockSlider-wrapper">
+                  <div class="image-text-wrap" id="MultiBlockSlider">
+                    <div class="image-wrapper swiper-wrapper">
+                      <div class="swiper-slide">
+                        {% if block.settings.btn_url1 != blank %}
+                          <a href="{{ block.settings.btn_url1  }}">
+                        {% endif %}
+                        <img
+                          src="{{ block.settings.banner_image1 | image_url }}"
+                          alt="{{ block.settings.banner_image1.alt }}"
+                          class="desktop-image"
+                        >
+                        {% if block.settings.btn_url1 != blank %}
+                          </a>
+                        {% endif %}
+                        {% if block.settings.btn_url1 != blank %}
+                          <a href="{{ block.settings.btn_url1 }}">
+                        {% endif %}
+                        <img
+                          src="{{ block.settings.mobile_banner_image1 | image_url }}"
+                          alt="{{ block.settings.mobile_banner_image1.alt }}"
+                          class="mobile-image"
+                        >
+                        {% if block.settings.btn_url1 != blank %}
+                          </a>
+                        {% endif %}
+                        <div class="image-text-detail">
+                          <h3 class="h3">{{ block.settings.banner_heading1 }}</h3>
+                          {% if block.settings.btn_heading1 != blank %}
+                            <a href="{{ block.settings.btn_url1 }}"
+                              ><span class="right-sign">
+                                <svg
+                                  version="1.1"
+                                  id="Layer_1"
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                                  x="0px"
+                                  y="0px"
+                                  width="1200px"
+                                  height="1200px"
+                                  viewBox="0 0 1200 1200"
+                                  enable-background="new 0 0 1200 1200"
+                                  xml:space="preserve"
+                                >
+                                  <path d="M365.716,1150c-21.04,0-42.151-8.073-58.223-24.143c-32.178-32.292-32.178-84.304,0-116.594l410.25-410.189l-408.45-408.45
+                                      c-32.178-32.14-32.178-84.302,0-116.518c32.18-32.142,84.317-32.142,116.556,0l466.612,466.67
+                                      c15.485,15.5,24.178,36.464,24.178,58.297s-8.694,42.822-24.178,58.297l-468.486,468.486C407.88,1141.927,386.83,1150,365.716,1150z
+                                      "></path>
+                                </svg>
+                              </span>
+                              {{- block.settings.btn_heading1 -}}
+                            </a>
+                          {% endif %}
+                        </div>
+                      </div>
+                      <div class="swiper-slide">
+                        {% if block.settings.btn_url2 != blank %}
+                          <a href="{{ block.settings.btn_url2 }}">
+                        {% endif %}
+                        <img
+                          src="{{ block.settings.banner_image2 | image_url }}"
+                          alt="{{ block.settings.banner_image2.alt }}"
+                          class="desktop-image"
+                        >
+                        {% if block.settings.btn_url2 != blank %}
+                          </a>
+                        {% endif %}
+                        {% if block.settings.btn_url2 != blank %}
+                          <a href="{{ block.settings.btn_url2 }}">
+                        {% endif %}
+                        <img
+                          src="{{ block.settings.mobile_banner_image2 | image_url }}"
+                          alt="{{ block.settings.mobile_banner_image2.alt }}"
+                          class="mobile-image"
+                        >
+                        {% if block.settings.btn_url2 != blank %}
+                          </a>
+                        {% endif %}
+                        <div class="image-text-detail">
+                          <h3 class="h3">{{ block.settings.banner_heading2 }}</h3>
+                          {% if block.settings.btn_heading2 != blank %}
+                            <a href="{{ block.settings.btn_url2 }}"
+                              ><span class="right-sign">
+                                <svg
+                                  version="1.1"
+                                  id="Layer_1"
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                                  x="0px"
+                                  y="0px"
+                                  width="1200px"
+                                  height="1200px"
+                                  viewBox="0 0 1200 1200"
+                                  enable-background="new 0 0 1200 1200"
+                                  xml:space="preserve"
+                                >
+                                  <path d="M365.716,1150c-21.04,0-42.151-8.073-58.223-24.143c-32.178-32.292-32.178-84.304,0-116.594l410.25-410.189l-408.45-408.45
+                                      c-32.178-32.14-32.178-84.302,0-116.518c32.18-32.142,84.317-32.142,116.556,0l466.612,466.67
+                                      c15.485,15.5,24.178,36.464,24.178,58.297s-8.694,42.822-24.178,58.297l-468.486,468.486C407.88,1141.927,386.83,1150,365.716,1150z
+                                      "></path>
+                                </svg>
+                              </span>
+                              {{- block.settings.btn_heading2 -}}
+                            </a>
+                          {% endif %}
+                        </div>
+                      </div>
+                      <div class="swiper-slide">
+                        {% if block.settings.btn_url3 != blank %}
+                          <a href="{{ block.settings.btn_url3 }}">
+                        {% endif %}
+                        <img
+                          src="{{ block.settings.banner_image3 | image_url }}"
+                          alt="{{ block.settings.banner_image3.alt }}"
+                          class="desktop-image"
+                        >
+                        {% if block.settings.btn_url3 != blank %}
+                          </a>
+                        {% endif %}
+                        {% if block.settings.btn_url3 != blank %}
+                          <a href="{{ block.settings.btn_url3 }}">
+                        {% endif %}
+                        <img
+                          src="{{ block.settings.mobile_banner_image3 | image_url }}"
+                          alt="{{ block.settings.mobile_banner_image3.alt }}"
+                          class="mobile-image"
+                        >
+                        {% if block.settings.btn_url3 != blank %}
+                          </a>
+                        {% endif %}
+                        <div class="image-text-detail">
+                          <h3 class="h3">{{ block.settings.banner_heading3 }}</h3>
+                          {% if block.settings.btn_heading3 != blank %}
+                            <a href="{{ block.settings.btn_url3 }}"
+                              ><span class="right-sign">
+                                <svg
+                                  version="1.1"
+                                  id="Layer_1"
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                                  x="0px"
+                                  y="0px"
+                                  width="1200px"
+                                  height="1200px"
+                                  viewBox="0 0 1200 1200"
+                                  enable-background="new 0 0 1200 1200"
+                                  xml:space="preserve"
+                                >
+                                  <path d="M365.716,1150c-21.04,0-42.151-8.073-58.223-24.143c-32.178-32.292-32.178-84.304,0-116.594l410.25-410.189l-408.45-408.45
+                                      c-32.178-32.14-32.178-84.302,0-116.518c32.18-32.142,84.317-32.142,116.556,0l466.612,466.67
+                                      c15.485,15.5,24.178,36.464,24.178,58.297s-8.694,42.822-24.178,58.297l-468.486,468.486C407.88,1141.927,386.83,1150,365.716,1150z
+                                      "></path>
+                                </svg>
+                              </span>
+                              {{- block.settings.btn_heading3 -}}
+                            </a>
+                          {% endif %}
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-button-next">{% render 'arrow-right' %}</div>
+                      <div class="swiper-button-prev">{% render 'arrow-left' %}</div>
+                  </div>
+                </div>
+              </div>
+            {% endif %}
+          {%- when 'help_block' -%}
+            <div class="free-advice-wrapper">
+              <div class="advice-details">
+                <div class="image-wrapper">
+                  {%- if block.settings.svg_image != blank -%}
+                    <div class="svg_image_block">
+                      {{ block.settings.svg_image }}
+                    </div>
+                  {% else %}
+                    <img
+                      src="{{ block.settings.help_image | image_url: width:50, height:50 }}"
+                      alt="{{ block.settings.help_image.alt }}"
+                    >
+                  {% endif %}
+                </div>
+                <div class="advice-title">
+                  {% if block.settings.help_subheading != blank %}
+                    <p>{{ block.settings.help_subheading }}</p>
+                  {% endif %}
+                  {% if block.settings.help_heading != blank %}
+                    <h6>{{ block.settings.help_heading }}</h6>
+                  {% endif %}
+                </div>
+              </div>
+              {% if block.settings.btn_heading != blank %}
+                <div class="action-bottom">
+                  <a href="{{ block.settings.btn_url }}" class="button btn--primary">
+                    <span class="right-sign">
+                      <svg
+                        version="1.1"
+                        id="Layer_1"
+                        xmlns="http://www.w3.org/2000/svg"
+                        xmlns:xlink="http://www.w3.org/1999/xlink"
+                        x="0px"
+                        y="0px"
+                        width="1200px"
+                        height="1200px"
+                        viewBox="0 0 1200 1200"
+                        enable-background="new 0 0 1200 1200"
+                        xml:space="preserve"
+                      >
+                        <path d="M365.716,1150c-21.04,0-42.151-8.073-58.223-24.143c-32.178-32.292-32.178-84.304,0-116.594l410.25-410.189l-408.45-408.45
+                            c-32.178-32.14-32.178-84.302,0-116.518c32.18-32.142,84.317-32.142,116.556,0l466.612,466.67
+                            c15.485,15.5,24.178,36.464,24.178,58.297s-8.694,42.822-24.178,58.297l-468.486,468.486C407.88,1141.927,386.83,1150,365.716,1150z
+                            "></path>
+                      </svg>
+                    </span>
+                    {{- block.settings.btn_heading -}}
+                  </a>
+                </div>
+              {% endif %}
+            </div>
+          {%- when 'bullet_points' -%}
+            <div class="warranty-wrapper">
+              <ul class="warranty-wrap-list">
+                {% if block.settings.bullet_point1 != blank %}
+                  <li>{{ block.settings.bullet_point1 }}</li>
+                {% endif %}
+                {% if block.settings.bullet_point2 != blank %}
+                  <li>{{ block.settings.bullet_point2 }}</li>
+                {% endif %}
+                {% if block.settings.bullet_point3 != blank %}
+                  <li>{{ block.settings.bullet_point3 }}</li>
+                {% endif %}
+                {% if block.settings.bullet_point4 != blank %}
+                  <li>{{ block.settings.bullet_point4 }}</li>
+                {% endif %}
+                {% if block.settings.bullet_point5 != blank %}
+                  <li>{{ block.settings.bullet_point5 }}</li>
+                {% endif %}
+              </ul>
+            </div>
+          {%- when 'insurace_block' -%}
+            <div class="free-measure-wrapper">
+              <div class="free-measure">
+                <div class="image-wrapper">
+                  {%- if block.settings.svg_image != blank -%}
+                    <div class="svg_image_block">
+                      {{ block.settings.svg_image }}
+                    </div>
+                  {% else %}
+                    <img
+                      src="{{ block.settings.insurance_image | image_url : width:100, height:100 }}"
+                      alt="{{ block.settings.insurance_image.alt }}"
+                    >
+                  {% endif %}
+                </div>
+                <div class="measure-details">
+                  {% if block.settings.insurance_heading != blank %}
+                    <h4 class="h4">{{ block.settings.insurance_heading }}</h4>
+                  {% endif %}
+                  {% if block.settings.insurance_content != blank %}
+                    <p>{{ block.settings.insurance_content }}</p>
+                  {% endif %}
+                  {% if block.settings.insurance_btn != blank %}
+                    <a href="{{ block.settings.insurance_url }}" class="button btn--primary">
+                      <span class="right-sign">
+                        <svg
+                          version="1.1"
+                          id="Layer_1"
+                          xmlns="http://www.w3.org/2000/svg"
+                          xmlns:xlink="http://www.w3.org/1999/xlink"
+                          x="0px"
+                          y="0px"
+                          width="1200px"
+                          height="1200px"
+                          viewBox="0 0 1200 1200"
+                          enable-background="new 0 0 1200 1200"
+                          xml:space="preserve"
+                        >
+                          <path d="M365.716,1150c-21.04,0-42.151-8.073-58.223-24.143c-32.178-32.292-32.178-84.304,0-116.594l410.25-410.189l-408.45-408.45
+                              c-32.178-32.14-32.178-84.302,0-116.518c32.18-32.142,84.317-32.142,116.556,0l466.612,466.67
+                              c15.485,15.5,24.178,36.464,24.178,58.297s-8.694,42.822-24.178,58.297l-468.486,468.486C407.88,1141.927,386.83,1150,365.716,1150z
+                              "></path>
+                        </svg>
+                      </span>
+                      {{- block.settings.insurance_btn -}}
+                    </a>
+                  {% endif %}
+                </div>
+              </div>
+            </div>
+        {% endcase %}
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Multiple block home page",
+  "settings": [
+    {
+      "type": "text",
+      "id":"range_heading",
+      "label": "Range Heading"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "range_list",
+      "name":"Range List",
+      "limit":5,
+      "settings": [
+        {
+          "type":"image_picker",
+          "id":"range_img_1",
+          "label":"Range Image 1"
+        },
+        {
+          "type":"image_picker",
+          "id":"range_img_2",
+          "label":"Range Image 2"
+        },
+        {
+          "type":"text",
+          "id":"range_title_1",
+          "label":"Range Title1"
+        },
+        {
+          "type": "url",
+          "id":"range_url_1",
+          "label":"Range Url1"
+        },
+        {
+          "type": "checkbox",
+          "id":"enable-Custom-Promo-Label",
+          "label": "Enable Custom Promo Label"
+        },
+        {
+          "type": "text",
+          "id":"Custom-Promo-Label",
+          "label": "Custom Promo Label"
+        }
+      ]
+    },
+    {
+      "type": "banner_image",
+      "name":"Banner Image",
+      "limit":2,
+      "settings": [
+        {
+          "type":"checkbox",
+          "id":"enable_single_block_image",
+          "label":"Enable single Block Image"
+        },
+        {
+          "type":"image_picker",
+          "id":"banner_image",
+          "label":"Desktop Banner Image"
+        },
+        {
+          "type":"image_picker",
+          "id":"mobile_banner_image",
+          "label":"Mobile Banner Image"
+        },
+        {
+          "type":"text",
+          "id":"banner_heading",
+          "label":"Banner Heading"
+        },
+        {
+          "type": "text",
+          "id":"btn_heading",
+          "label":"Button heading"
+        },
+        {
+          "type": "url",
+          "id":"btn_url",
+          "label":"Button Url"
+        },
+        {
+          "type":"checkbox",
+          "id":"enable_multi_block_image",
+          "label":"Enable Multi Block Image"
+        },
+
+        {
+          "type":"image_picker",
+          "id":"banner_image1",
+          "label":"Desktop Banner Image1"
+        },
+        {
+          "type":"image_picker",
+          "id":"mobile_banner_image1",
+          "label":"Mobile Banner Image1"
+        },
+        {
+          "type":"text",
+          "id":"banner_heading1",
+          "label":"Banner Heading1"
+        },
+        {
+          "type": "text",
+          "id":"btn_heading1",
+          "label":"Button heading1"
+        },
+        {
+          "type": "url",
+          "id":"btn_url1",
+          "label":"Button Url1"
+        },
+        {
+          "type":"image_picker",
+          "id":"banner_image2",
+          "label":"Desktop Banner Image2"
+        },
+        {
+          "type":"image_picker",
+          "id":"mobile_banner_image2",
+          "label":"Mobile Banner Image2"
+        },
+        {
+          "type":"text",
+          "id":"banner_heading2",
+          "label":"Banner Heading2"
+        },
+        {
+          "type": "text",
+          "id":"btn_heading2",
+          "label":"Button heading2"
+        },
+        {
+          "type": "url",
+          "id":"btn_url2",
+          "label":"Button Url2"
+        },
+        {
+          "type":"image_picker",
+          "id":"banner_image3",
+          "label":"Desktop Banner Image3"
+        },
+        {
+          "type":"image_picker",
+          "id":"mobile_banner_image3",
+          "label":"Mobile Banner Image3"
+        },
+        {
+          "type":"text",
+          "id":"banner_heading3",
+          "label":"Banner Heading3"
+        },
+        {
+          "type": "text",
+          "id":"btn_heading3",
+          "label":"Button heading3"
+        },
+        {
+          "type": "url",
+          "id":"btn_url3",
+          "label":"Button Url3"
+        }
+      ]
+    },
+    {
+      "type": "help_block",
+      "name":"Help block",
+      "limit":1,
+      "settings": [
+        {
+          "type":"image_picker",
+          "id":"help_image",
+          "label":"Help Image"
+        },
+        {
+	"type": "textarea",
+	"id": "svg_image",
+	"label": "SVG Image",
+	"info": "Use an SVG as your icon"
+  },
+        {
+          "type":"text",
+          "id":"help_subheading",
+          "label":"Subheading"
+        },
+        {
+          "type":"richtext",
+          "id":"help_heading",
+          "label":"Heading"
+        },
+        {
+          "type": "text",
+          "id":"btn_heading",
+          "label":"Button heading"
+        },
+        {
+          "type": "url",
+          "id":"btn_url",
+          "label":"Button Url"
+        }
+      ]
+    },
+    {
+      "type": "bullet_points",
+      "name":"Bullet Content",
+      "limit":1,
+      "settings": [
+        {
+          "type":"text",
+          "id": "bullet_point1",
+          "label": "Bullet value1"
+        },
+        {
+          "type":"text",
+          "id": "bullet_point2",
+          "label": "Bullet value2"
+        },
+        {
+          "type":"text",
+          "id": "bullet_point3",
+          "label": "Bullet value3"
+        },
+        {
+          "type":"text",
+          "id": "bullet_point4",
+          "label": "Bullet value4"
+        },
+        {
+          "type":"text",
+          "id": "bullet_point5",
+          "label": "Bullet value5"
+        }
+      ]
+    },
+    {
+      "type": "insurace_block",
+      "name":"Insurance block",
+      "limit":1,
+      "settings": [
+        {
+          "type":"image_picker",
+          "id":"insurance_image",
+          "label":"Insurance Image"
+        },
+        {
+	"type": "textarea",
+	"id": "svg_image",
+	"label": "SVG Image",
+	"info": "Use an SVG as your icon"
+  },
+        {
+          "type":"text",
+          "id":"insurance_heading",
+          "label":"Heading"
+        },
+        {
+          "type":"richtext",
+          "id":"insurance_content",
+          "label":"Content"
+        },
+        {
+          "type": "text",
+          "id":"insurance_btn",
+          "label":"Button heading"
+        },
+        {
+          "type": "url",
+          "id":"insurance_url",
+          "label":"Button Url"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Multiple block home page"
+    }
+  ]
+}
+{% endschema %}

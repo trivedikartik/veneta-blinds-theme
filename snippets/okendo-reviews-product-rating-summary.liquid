@@ -1,0 +1,5 @@
+{%- if product.metafields.okendo.ProductListingSnippet != blank -%}
+  <div data-oke-reviews-product-listing-rating>{{ product.metafields.okendo.ProductListingSnippet }}</div>
+{%- elsif product.metafields.okendo.ProductListingSnippet == blank -%}
+  <div data-oke-reviews-product-listing-rating>{{ product.metafields.custom.productreviewcount }}</div>
+{%- endif -%}

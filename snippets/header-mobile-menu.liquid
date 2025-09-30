@@ -1,0 +1,203 @@
+<nav id="mobile-menu" class="mobile-menu-drawer" role="dialog" tabindex="-1">
+	<div class="mobile-menu-content">
+		{%- if menu -%}
+            <div class="mobile-button">
+				<a href="/pages/shop-now" class="button btn-large btn--yellow">
+					Design your own > Get started
+				</a>
+    		</div>
+          <ul class="mobile-menu">
+			{%- for link in menu.links -%}
+			  {%- assign has_sub_menu = false -%}
+			  {%- if link.links.size > 0 -%}
+			    {%- assign has_sub_menu = true -%}
+				{%- endif -%}
+			  <li class="menu-second-item {% if has_sub_menu %}menu-item-has-children{% endif %}">
+					<div class="link-container">
+				    <a href="{{ link.url }}" title="{{ link.title | escape }}"{%- if link.active %} aria-current="page"{% endif -%}>{{ link.title }}</a>
+						{%- if has_sub_menu -%}<span></span>{%- endif -%}
+					</div>
+			    {%- if has_sub_menu -%}
+                  {% if link.handle contains productmenu_handle %}
+                    <ul class="sub-menu blind-mobile-menu">
+			        {% for l in link.links %}
+								{% assign has_sub_menu = false %}
+							  {% if l.links.size > 0 %}
+							    {% assign has_sub_menu = true %}
+								{% endif %}
+				        <li class="" role="none">
+                          {% assign current_blinds =  l.handle %}
+									<div class="link-container">
+					          <a href="{{ l.url }}" title="{{ l.title | escape }}" role="menuitem">
+                                <div class="image-icon">
+                                    {% render 'icons-blinds',  current_blinds: current_blinds %}
+                                    {{ l.title }}
+                                </div>
+                              </a>
+										{% if has_sub_menu %}<span></span>{% endif %}
+									</div>
+									
+				        </li>
+							{% endfor %}
+				    </ul>
+                    {% else %}
+                         <ul class="sub-menu simple-mobile-menu">
+        			        {% for l in link.links %}
+        								{% assign has_sub_menu = false %}
+        							  {% if l.links.size > 0 %}
+        							    {% assign has_sub_menu = true %}
+        								{% endif %}
+        				        <li class="custom-mobile-{{ l.title | handle }}-menu menu-third-item {% if has_sub_menu %}menu-item-has-children{% endif %}" role="none">
+        									<div class="link-container">
+        					          <a href="{{ l.url }}" title="{{ l.title | escape }}" role="menuitem">{{ l.title }}</a>
+        										{% if has_sub_menu %}<span></span>{% endif %}
+                                                  {% if l.title == "How to measure" %}
+													<div class="how-to-measure-icon menu-icon">
+														<svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path d="M9.83879 3.76101L12.5407 6.46291M6.79916 6.80065L9.50106 9.50255M3.75952 9.84029L6.46142 12.5422M1.19784 12.3983L12.3983 1.19784C12.6621 0.934053 13.0898 0.934053 13.3536 1.19784L17.8022 5.6464C18.0659 5.91019 18.0659 6.33787 17.8022 6.60166L6.60166 17.8022C6.33787 18.0659 5.91019 18.0659 5.6464 17.8022L1.19784 13.3536C0.934053 13.0898 0.934053 12.6621 1.19784 12.3983Z" stroke="#26375F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+														</svg>
+													</div>
+												{% endif %}
+												{% if l.title == "How to Install" %}
+													<div class="how-to-install-icon menu-icon">
+														<svg width="20" height="16" viewBox="0 0 20 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<path d="M14.4658 4.73333H19M11.7453 1H2.81391C2.56463 0.999966 2.31803 1.05282 2.08949 1.15526C1.86095 1.2577 1.65538 1.40753 1.48562 1.59539C1.31585 1.78325 1.18554 2.00512 1.1028 2.24713C1.02007 2.48915 0.986701 2.74612 1.00477 3.002L1.26957 6.73533C1.30279 7.20578 1.50783 7.64583 1.84346 7.96703C2.17908 8.28822 2.62041 8.46673 3.0787 8.46667H11.7453V1ZM7.17034 8.46667H3.13039L4.98442 13.7139C5.11752 14.0908 5.36011 14.4164 5.67922 14.6465C5.99834 14.8765 6.37853 15 6.76816 15C8.08534 15 9.00215 13.6527 8.55191 12.3787L7.17034 8.46667ZM14.4658 2.4H11.7453V7.06667H14.4658V2.4Z" stroke="#26375F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+														</svg>
+													</div>
+												{% endif %}
+												{% if l.title == "FAQs" %}
+													<div class="FAQs-icon menu-icon">
+														<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+															<circle cx="10" cy="10" r="9" stroke="#26375F" stroke-width="2"/>
+															<path d="M9.80393 13C9.30456 13 8.89974 12.5952 8.89974 12.0958V12.0386C8.89974 11.0772 9.24743 10.3454 9.88811 9.48489C10.1126 9.24062 10.3859 9.01671 10.7081 8.81316C10.929 8.67252 11.1263 8.51893 11.3001 8.35238C11.4775 8.18213 11.6168 7.99338 11.7182 7.78613C11.8196 7.57517 11.8703 7.34016 11.8703 7.08109C11.8703 6.78871 11.8033 6.53519 11.6693 6.32053C11.5354 6.10587 11.3544 5.93933 11.1263 5.82089C10.9018 5.70246 10.6502 5.64325 10.3714 5.64325C10.1144 5.64325 9.87 5.70061 9.6383 5.81534C9.41022 5.92637 9.22015 6.09662 9.06809 6.32608C8.78892 6.75068 8.41983 7.18656 7.91167 7.18656H7.8892C7.33883 7.18656 6.87617 6.72408 7.02986 6.1956C7.11285 5.91021 7.2311 5.65207 7.38461 5.42119C7.70321 4.94746 8.12317 4.59216 8.64451 4.3553C9.16946 4.11843 9.74872 4 10.3823 4C11.0738 4 11.682 4.12398 12.207 4.37195C12.7355 4.61992 13.1464 4.97336 13.4397 5.43229C13.7366 5.88751 13.885 6.42786 13.885 7.05333C13.885 7.47524 13.818 7.85274 13.6841 8.18584C13.5537 8.51893 13.3673 8.81501 13.1247 9.07408C12.8822 9.33315 12.5943 9.56446 12.2613 9.76801C11.968 9.95306 11.7273 10.1455 11.539 10.3454C10.885 11 10.7081 11.5579 10.7081 12.0386V12.0958C10.7081 12.5952 10.3033 13 9.80393 13Z" fill="#26375F"/>
+															<path d="M10.885 15C10.885 15.5523 10.4373 16 9.885 16C9.33272 16 8.885 15.5523 8.885 15C8.885 14.4477 9.33272 14 9.885 14C10.4373 14 10.885 14.4477 10.885 15Z" fill="#26375F"/>
+														</svg>
+													</div>
+												{% endif %}
+												{% if l.title == "Book a Free Video Consultation" %}
+													<div class="video-bbok-icon menu-icon">
+														<svg xmlns="http://www.w3.org/2000/svg" width="16" height="11" viewBox="0 0 16 11" fill="none">
+															<path d="M9.51639 0.163933H1.86697C1.17879 0.163933 0.622952 0.746242 0.622952 1.43442V9.08384C0.622952 9.77203 1.17879 10.3279 1.86697 10.3279H9.51639C10.2046 10.3279 10.7869 9.77203 10.7869 9.08384V1.43442C10.7869 0.746242 10.2046 0.163933 9.51639 0.163933ZM14.519 1.16974L11.6339 3.18135V7.33692L14.519 9.34853C15.0748 9.71909 15.8689 9.32206 15.8689 8.66035V1.85792C15.8689 1.19621 15.0748 0.799179 14.519 1.16974Z" fill="#26375F"/>
+														</svg>
+													</div>
+												{% endif %}
+        									</div>
+        									{% if has_sub_menu %}
+        										<ul class="sub-menu" tabindex="-1">
+                                                  <div class="link-container">
+                        					          <a href="{{ l.url }}" title="{{ l.title | escape }}" role="menuitem">
+                                                            {{ l.title }}
+                                                      </a>
+                										{% if has_sub_menu %}<span></span>{% endif %}
+                									</div>
+        											{% for sub_link in l.links %}
+        												{% assign has_sub_menu = false %}
+        												{% if sub_link.links.size > 0 %}
+        													{% assign has_sub_menu = true %}
+        												{% endif %}
+        												<li class="{% if has_sub_menu %}menu-item-has-children{% endif %}" role="none">
+        													<a href="{{ sub_link.url }}" title="{{ sub_link.title | escape }}" role="menuitem">{{ sub_link.title }} {% if has_sub_menu %}<span></span>{% endif %}</a>
+        												</li>
+        											{% endfor %}
+                                                    <div class="mobile-view-back-btn-wrapper">
+                                                        <span class="mobile-arrow"></span>
+                                                        <span>{{ 'back' | upcase }}</span>
+                                                      </div>
+        										</ul>
+        									{% endif %}
+        				        </li>
+							{% endfor %}
+				    </ul>               
+			    {% endif %}
+                {% endif %}
+			  </li>
+		  {% endfor %}
+    </ul>
+		{%- endif -%}
+		{%- if mobile_secondary_menu -%}
+		<ul class="mobile-secondary-menu">
+			{% for link in mobile_secondary_menu.links %}
+			  <li class="{% if link.active %} active{% endif %}">
+			    <a href="{{ link.url }}" title="{{ link.title | escape }}">{{ link.title }}</a>
+			  </li>
+		  {%- endfor -%}
+    </ul>
+		{%- endif -%}
+        <section class="bottom-mobile-nav">
+			<div class="container">
+				<div class="wrapper">
+					{% if section.settings.bottom_heading != blank %}
+						<div class="bottom_heading 456 klaviyo_form_trigger">
+							<p>
+								{{ section.settings.bottom_heading }}
+								{% if section.settings.icon != blank %}
+									<img src="{{ section.settings.icon | img_url: 'master' }}" loading="lazy" />
+								{% endif %}
+							</p>
+						</div>
+					{% endif %}
+					<div class="icons-container">
+						<div class="icons-wrapper">
+							{% if section.settings.icon1_image != blank or section.settings.icon1_svg != blank %}
+								<a href="{{ section.settings.icon1_url }}">
+									<div class="icon-1">
+										{% if section.settings.icon1_image != blank %}
+											<img src="{{ section.settings.icon1_image | img_url: 'master' }}" loading="lazy" />
+										{% else %}
+											{{ section.settings.icon1_svg }}
+										{% endif %}
+									</div>
+								</a>
+							{% endif %}
+							{% if section.settings.icon2_image != blank or section.settings.icon2_svg != blank %}
+								<a href="{{ section.settings.icon2_url }}">
+									<div class="icon-2">
+										{% if section.settings.icon2_image != blank %}
+											<img src="{{ section.settings.icon2_image | img_url: 'master' }}" loading="lazy" />
+										{% else %}
+											{{ section.settings.icon2_svg }}
+										{% endif %}
+									</div>
+								</a>
+							{% endif %}
+						</div>
+						<div class="icon-title-wrapper">
+							{% if section.settings.icon1_title != blank %}
+								<div class="icon1_title">
+									<a href="{{ section.settings.icon1_url }}">{{ section.settings.icon1_title }}</a>
+								</div>
+							{% endif %}
+							{% if section.settings.icon2_title != blank %}
+								<div class="icon2_title">
+									<a href="{{ section.settings.icon2_url }}">{{ section.settings.icon2_title }}</a>
+								</div>
+							{% endif %}
+						</div>
+							
+				</div>
+			</div>
+		</section>
+		{%- render 'social-links' -%}
+	</div>
+	<div class="thb-mobile-menu-footer">
+		<div class="no-js-hidden">
+			{%- render 'localization', show_language_switcher: show_language_switcher, show_currency_switcher: show_currency_switcher -%}
+		</div>
+		{%- if shop.customer_accounts_enabled -%}
+			{%- if customer -%}
+			  {%- assign profile_link = routes.account_url -%}
+			  {%- capture profile_text -%}
+			    {{ 'sections.header.my_account' | t }}
+			  {%- endcapture -%}
+			{%- else -%}
+			  {%- assign profile_link = routes.account_login_url -%}
+			  {%- capture profile_text -%}
+			    {{ 'sections.header.login' | t }}
+			  {%- endcapture -%}
+			{%- endif -%}
+	    <a class="thb-mobile-account-link" href="{{ profile_link | escape }}" title="{{ profile_text | escape }}">{%- render 'svg-icons' with 'myaccount' %} {{ profile_text }}</a>
+	  {%- endif -%}
+	</div>
+</nav>
+<link rel="stylesheet" href="{{ 'mobile-menu.css' | asset_url }}" media="print" onload="this.media='all'">
+<noscript>{{ 'mobile-menu.css' | asset_url | stylesheet_tag }}</noscript>

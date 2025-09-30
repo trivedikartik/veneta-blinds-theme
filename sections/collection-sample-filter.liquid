@@ -1,0 +1,83 @@
+<div class="collection-sample-filter">
+    <div class="bg-content">
+        <div class="container">
+            <div class="filter-by-product">
+                <div class="heading">
+                    <h3>Filter By Product</h3>
+                    <div class="clear-product clear-filter">Clear Selection</div>
+                </div>
+                <ul class="filter-product-wrapper">
+                    {% for link in linklists['free-sample-products-menu'].links %}
+                    {%- capture material_colour_filter -%}
+                         {%- if link.links != blank -%}
+                          {%- for childlink in link.links -%}
+                            {{- childlink.handle | append: ' ' -}}
+                          {%- endfor -%}
+                         {%- endif -%}
+                    {%- endcapture -%}
+
+                                          
+                        <li class="filter-product-item {{material_colour_filter}}" id="{{link.handle}}">
+                        {% assign current_blinds =  link.handle %}
+                            <div class="image-icon">
+                                {% include 'icons-blinds',  current_blinds: current_blinds %}
+                            </div>
+                            <h5 class="filter-product-label h5">{% if current_blinds == "designer-roller-blinds" %}{{ "Roller Blinds" }}{% else %}{{ link.title | escape }}{% endif %}</h5>
+                        </li>
+                    
+                    
+                    {% endfor %}
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="filter-by-material sample-filter-wrapper">
+            <div class="heading">
+                <h3>Filter By Material</h3>
+                <div class="clear-material clear-filter mobile-hide">Clear Selection</div>
+            </div>
+            <ul class="filter-material-wrapper filter-wrapper">
+                {% for link in linklists['filter-by-material'].links %}
+                    <li class="filter-material-item is-show" id="{{link.handle}}">
+                    {% assign current_material =  link.handle %}
+                        <div class="image-icon">
+                            {% include 'icons-material',  current_material: current_material %}
+                        </div>
+                        <span class="filter-material-label">{{ link.title | escape }}</span>
+                    </li>
+                {% endfor %}
+            </ul>
+            <div class="clear-material clear-filter desktop-hide text-center">Clear Selection</div>
+        </div>
+        <div class="filter-by-colour sample-filter-wrapper">
+            <div class="heading">
+                <h3>Filter By Colour</h3>
+                <div class="clear-colour clear-filter mobile-hide">Clear Selection</div>
+            </div>
+            <ul class="filter-colour-wrapper filter-wrapper">
+                {% for link in linklists['filter-by-colour'].links %}
+                    <li class="filter-colour-item is-show" id="{{link.handle}}">
+                        {% assign current_colour =  link.handle %}
+                        <div class="image-icon" 
+                            {% if current_colour contains 'whites' %}
+                                style="background-color:#FFF;"
+                            {% elsif current_colour contains 'creams' %}
+                                style="background-color:#ebe8de;"
+                            {% elsif current_colour contains 'blacks' %}
+                                style="background-color:#363636;"
+                            {% elsif current_colour contains 'colours' %}
+                                style="background-color:#327388;"
+                            {% endif %}>
+                                {%- if current_colour contains 'timber' -%} 
+                                   <img src="https://cdn.shopify.com/s/files/1/0653/7707/5417/files/Colour_filter_timberstains.avif?v=1661771310">
+                                {%- endif -%}
+                            </div>
+                        <span class="filter-colour-label">{{ link.title | escape }}</span>
+                    </li>
+                {% endfor %}
+            </ul>
+            <div class="clear-colour clear-filter desktop-hide text-center">Clear Selection</div>
+        </div>
+    </div>
+</div>

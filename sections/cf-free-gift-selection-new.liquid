@@ -1,0 +1,180 @@
+{% assign my_variable_Test2 = all_products[section.settings.second_gift_product].id %}
+
+{% capture my_variable2 %}
+{% for variant2 in all_products[section.settings.second_gift_product].variants %}
+	{{ variant2.id }}
+{% endfor %}
+{% endcapture %}
+
+{% if section.settings.enable_gift_products == true %} 
+<script class="cf-free-gift">
+  
+(function freeGift() {
+  var run = true; //Valid options: true | false			all lowercase no quotes
+  var threshold = 1.0; //Value of the threshold in dollars		no quotes, no currency symbol
+  var triggerProductIds = [
+    //Product IDs that would trigger the GWP; no quotes, if more than one they should be comma separated
+  ];
+  var triggerType = "amount"; //What type of trigger would you like to use?
+  //'product' will add free gift based on if the triggerProductIds is in cart
+  //'amount' will trigger if threshold is met
+  //'both' will trigger if both conditions are met
+  //'either' will trigger if either condition is met
+  var triggerProductThreshold = 1;
+  var productId = {{ my_variable_Test2 }}; 
+  //Product ID how to get: see step 3 in below how to, the number you add .xml to is the product ID
+  var variantId = {{ my_variable2 }}; //Variant ID							how to get: https://help.shopify.com/en/themes/customization/products/variants/find-variant-id
+  if (!run) {
+    return;
+  }
+  if (typeof window.$ == "undefined") {
+    setTimeout(freeGift, 100);
+    return;
+  }
+  var $ = window.$;
+  let lastCheck = 0;
+  $(document).ajaxComplete(function (event, xhr, settings) {
+    console.log("-----------------");
+    console.log("ajax returned");
+    if (
+      (settings.url.toLowerCase().indexOf("cart.js") > -1 ||
+        settings.url.toLowerCase().indexOf("update.js") > -1 ||
+        settings.url.toLowerCase().indexOf("event") > -1 ||
+        settings.url.toLowerCase().indexOf("add.js") > -1) &&
+      settings.url.toLowerCase().indexOf("cart.json") == -1
+    ) {
+      console.log("-----------------");
+      console.log("cart adjusted");
+      console.log("-----------------");
+      process();
+    }
+  });
+  process();
+  function process() {
+    let now = new Date().getTime();
+    if (lastCheck > now - 3000) {
+      return;
+    }
+    lastCheck = now;
+    $.post("/cart.json", function (data) {
+      var cart = data;
+      window.cfCart = cart;
+      let itemInCart = false;
+      let quant = -1;
+      if (conditionsMet(cart)) {
+        for (var i = 0; i < cart.items.length; i++) {
+          if (cart.items[i].product_id == productId) {
+            itemInCart = true;
+            quant = cart.items[i].quantity;
+          }
+        }
+        if (!itemInCart) {
+          $.post("/cart/add.js", {
+            quantity: 1,
+            id: variantId,
+          }).always(function () {
+            history.go();
+          });
+        }
+      } else {
+        for (var i = 0; i < cart.items.length; i++) {
+          if (cart.items[i].product_id == productId) {
+            itemInCart = true;
+            quant = cart.items[i].quantity;
+          }
+        }
+        if (itemInCart) {
+          let data = {};
+          data[variantId] = 0;
+          $.post("/cart/update.js", { updates: data }, function () {
+            history.go();
+          }).always(function () {
+            history.go();
+          });
+        }
+      }
+      if (quant > 1) {
+        let obj = {};
+        obj[variantId] = 1;
+        $.post("/cart/update.js", { updates: obj }).always(function () {
+          history.go();
+        });
+      }
+    });
+  }
+  function conditionsMet(cart) {
+    var met = false;
+    let qualifyingItems = 0;
+    switch (triggerType) {
+      case "amount":
+        if (cart.total_price >= 1 * 100) {
+          met = true;
+        }
+        break;
+      case "product":
+        cart.items.forEach(function (item) {
+          triggerProductIds.forEach(function (id) {
+            if (item.product_id == id) {
+              qualifyingItems++;
+            }
+          });
+        });
+        if (qualifyingItems >= triggerProductThreshold) {
+          met = true;
+        }
+        break;
+      case "both":
+        if (cart.total_price >= 1 * 100) {
+          cart.items.forEach(function (item) {
+            triggerProductIds.forEach(function (id) {
+              if (item.product_id == id) {
+                met = true;
+              }
+            });
+          });
+        }
+        break;
+      case "either":
+        if (cart.total_price >= 1 * 100) {
+          met = true;
+        }
+        cart.items.forEach(function (item) {
+          triggerProductIds.forEach(function (id) {
+            if (item.product_id == id) {
+              met = true;
+            }
+          });
+        });
+        break;
+    }
+    return met;
+  }
+})();
+
+</script>
+{% endif %}
+
+{% schema %}
+  {
+    "name": "Gift Product Selection",
+    "settings": [
+
+        {
+           "type":      "checkbox",
+           "id":        "enable_gift_products",
+           "label":     "Enable Free Gift Products"
+        },
+		{
+           "type":      "product",
+           "id":        "second_gift_product",
+           "label":     "Free Gift Product Select"
+        }
+	]
+  }
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

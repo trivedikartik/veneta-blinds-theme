@@ -1,0 +1,79 @@
+ {% if product.metafields.accentuate.product_detail_faq_question.size > 0 %}
+   {% if product.metafields.accentuate.product_detail_faq_question != blank %}
+<section class="colletion-faqs-section">
+  <div class="colletion-faqs-section-wrapper container">
+     <div class="section-header">
+                {% if section.settings.main_title != blank %}
+                    <div class="faq-main-title">
+                        <h2 class="h2">{{ section.settings.main_title }}</h2>
+                    </div>
+                    {% if section.settings.sub_title != blank %}
+                        <div class="faq-sub-title rte">
+                            <p>{{ section.settings.sub_title }}</p>
+                        </div>
+                    {% endif %}
+                {% endif %}
+            </div>
+    <div class="faqs-index"> 
+      {% for titlecollection in product.metafields.accentuate.product_detail_faq_question %} 
+      {% if titlecollection != blank %}
+        <div class="faqs-warpper">
+          <button class="faq-que">
+            <span>{{ titlecollection }}</span>
+            <span class="faq-arrow"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="#333" height="16px" width="16px" version="1.1" id="Layer_1" viewBox="0 0 330 330" xml:space="preserve" style="transform: scale(-1);">
+<path id="XMLID_92_" d="M111.213,165.004L250.607,25.607c5.858-5.858,5.858-15.355,0-21.213c-5.858-5.858-15.355-5.858-21.213,0.001  l-150,150.004C76.58,157.211,75,161.026,75,165.004c0,3.979,1.581,7.794,4.394,10.607l150,149.996  C232.322,328.536,236.161,330,240,330s7.678-1.464,10.607-4.394c5.858-5.858,5.858-15.355,0-21.213L111.213,165.004z"></path>
+</svg></span>
+          </button>
+          <div class="faq-ans">
+            {{ product.metafields.accentuate.product_detail_faq_answer[forloop.index0] }}
+          </div>
+        </div>
+      {% endif %}
+ 	  {% endfor %}      
+    </div>
+  </div>
+</section>
+{% endif %}
+   {% endif %}
+
+{% if product.metafields.accentuate.product_detail_faq_question.size > 0 %}
+{% if product.metafields.accentuate.product_detail_faq_question != blank or product.metafields.accentuate.product_detail_faq_answer != blank %} 
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "faqsection",
+      "mainEntity": [
+      {% for heading in product.metafields.accentuate.product_detail_faq_question %}{
+        "@type": "Question",
+        "name": "{{ product.metafields.accentuate.product_detail_faq_question[forloop.index0] | strip_html | escape | strip }}",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "{{ product.metafields.accentuate.product_detail_faq_answer[forloop.index0] | strip_html | escape | strip}}"
+          }
+      }{% unless forloop.last %},{% endunless %}{% endfor %}
+     ]
+    }
+    </script>
+{% endif %}
+{% endif %}
+  
+{% schema %}
+{
+    "name": "FAQ Accordion",
+    "settings": [
+        {
+            "type": "text",
+            "id": "main_title",
+            "label": "FAQ title",
+            "default": "Have any questions?"
+        },
+        {
+            "type": "text",
+            "id": "sub_title",
+            "label": "FAQ sub title",
+            "default": "We're here to guide you to our products"
+        }
+    ]
+}
+{% endschema %}

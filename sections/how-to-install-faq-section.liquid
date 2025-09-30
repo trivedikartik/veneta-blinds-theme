@@ -1,0 +1,98 @@
+{% if section.blocks.size > 0 %}
+<section class="colletion-faqs-section">
+    <div class="page-width container">
+        {% if section.blocks.size > 0 %}
+            <div class="section-header">
+                {% if section.settings.main_title != blank %}
+                    <div class="faq-main-title">
+                        <h2 class="h2">{{ section.settings.main_title }}</h2>
+                    </div>
+                    {% if section.settings.sub_title != blank %}
+                        <div class="faq-sub-title rte">
+                            <p>{{ section.settings.sub_title }}</p>
+                        </div>
+                    {% endif %}
+                {% endif %}
+            </div>
+        {% endif %}
+        <div class="faqs-index">
+            {% comment %} FAQ Accordion{% endcomment %}
+            {% for block in section.blocks %}
+                {% if block.settings.faq_questions != blank %}
+                    <div class="faqs-warpper">
+                        <button class="faq-que">
+                            <span>{{ block.settings.faq_questions }}</span>
+                            <span class="faq-arrow">{% render 'arrow-right' %}</span>
+                        </button>
+                        <div class="faq-ans">
+                            {{ block.settings.faq_answers }}
+                        </div>
+                    </div>
+                {% endif %}
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endif %}
+
+{% if section.blocks.size > 0 %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "mainEntity": [
+      {% for block in section.blocks %}{
+        "@type": "Question",
+        "name": "{{ block.settings.faq_questions | strip_html | escape | strip }}",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "{{ block.settings.faq_answers | strip_html | escape | strip}}"
+          }
+      }{% unless forloop.last %},{% endunless %}{% endfor %}
+     ]
+    }
+    </script>
+{% endif %}
+
+{% schema %}
+{
+    "name": "FAQ section",
+    "settings": [
+        {
+            "type": "text",
+            "id": "main_title",
+            "label": "FAQ title",
+            "default": "Have any questions?"
+        },
+        {
+            "type": "text",
+            "id": "sub_title",
+            "label": "FAQ sub title",
+            "default": "We're here to guide you to our products"
+        }
+    ],
+    "blocks": [
+        {
+            "type": "faq-accordion",
+            "name": "FAQ Accordion",
+            "settings": [
+                {
+                    "type": "richtext",
+                    "id": "faq_questions",
+                    "label": "FAQ question"
+                },
+                {
+                    "type": "richtext",
+                    "id": "faq_answers",
+                    "label": "FAQ answer"
+                }
+            ]
+        }
+    ],
+   "presets": [
+        {
+            "name": "FAQ section"
+        }
+    ]
+}
+{% endschema %}

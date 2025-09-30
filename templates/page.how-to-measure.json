@@ -1,0 +1,260 @@
+{
+  "sections": {
+    "16614289645834d11f": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/install_dekstop_header-edit_2000x2000_e196ed9b-5a88-44a0-8dbd-41c495b7c612.webp",
+        "desktop_height": "desktop-height-450",
+        "mobile_height": "mobile-height-400",
+        "content_position": "bottom-left",
+        "text_alignment": "center",
+        "parallax_img": false,
+        "full_width": true,
+        "overlay_opacity": 30,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "new-text-with-icons": {
+      "type": "new-text-with-icons",
+      "blocks": {
+        "166131524913af15ea-0": {
+          "type": "icon",
+          "settings": {
+            "icon": "none",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"48\" height=\"48\" viewbox=\"0 0 48 48\" fill=\"none\"> <path d=\"M24 33C32.2843 33 39 26.2843 39 18C39 9.71573 32.2843 3 24 3C15.7157 3 9 9.71573 9 18C9 26.2843 15.7157 33 24 33Z\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path> <path d=\"M24 27C28.9706 27 33 22.9706 33 18C33 13.0294 28.9706 9 24 9C19.0294 9 15 13.0294 15 18C15 22.9706 19.0294 27 24 27Z\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path> <path d=\"M33 30V45L24 40.5L15 45V30\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path> <\/svg>",
+            "heading": "Zero Risk Guarantee",
+            "text": "",
+            "block_link": "shopify:\/\/pages\/100-satisfaction-guarantee"
+          }
+        },
+        "166131524913af15ea-1": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"48\" height=\"48\" viewbox=\"0 0 48 48\" fill=\"none\">\n<path d=\"M24 4L4 14L24 24L44 14L24 4Z\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M4 34L24 44L44 34\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M4 24L24 34L44 24\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<\/svg>",
+            "heading": "Free Samples",
+            "text": "",
+            "block_link": "shopify:\/\/collections\/colour-samples"
+          }
+        },
+        "166131524913af15ea-2": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"48\" height=\"48\" viewbox=\"0 0 48 48\" fill=\"none\">\n<path d=\"M30.9563 37.5H23.0438C22.6926 37.5001 22.3531 37.6265 22.0875 37.8562L13.5 45V37.5H9C8.60218 37.5 8.22064 37.342 7.93934 37.0607C7.65804 36.7794 7.5 36.3978 7.5 36V9C7.5 8.60218 7.65804 8.22064 7.93934 7.93934C8.22064 7.65804 8.60218 7.5 9 7.5H39C39.3978 7.5 39.7794 7.65804 40.0607 7.93934C40.342 8.22064 40.5 8.60218 40.5 9V29.3063C40.497 29.5248 40.4469 29.7401 40.353 29.9375C40.2592 30.1349 40.1238 30.3097 39.9563 30.45L31.9125 37.1438C31.6469 37.3735 31.3074 37.4999 30.9563 37.5V37.5Z\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M27 22L21 18V26L27 22Z\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<\/svg>",
+            "heading": "Video Consult",
+            "text": "",
+            "block_link": "https:\/\/venetablinds.com.au\/pages\/book-consultation"
+          }
+        },
+        "2069abba-afd3-45be-b3db-8a0dbc0282b5": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"48\" height=\"48\" viewbox=\"0 0 48 48\" fill=\"none\">\n<path d=\"M30.4339 5.55782L5.56139 30.4303C4.97561 31.0161 4.97561 31.9658 5.56139 32.5516L15.4401 42.4304C16.0259 43.0161 16.9757 43.0161 17.5614 42.4304L42.4339 17.5579C43.0197 16.9721 43.0197 16.0223 42.4339 15.4365L32.5552 5.55782C31.9694 4.97204 31.0197 4.97204 30.4339 5.55782Z\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M24.75 11.25L30.75 17.25\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M18 18L24 24\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M11.25 24.75L17.25 30.75\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<\/svg>",
+            "heading": "Measue Insurance",
+            "text": "",
+            "block_link": "https:\/\/venetablinds.com.au\/pages\/zero-risk-measure-insurance"
+          }
+        }
+      },
+      "block_order": [
+        "166131524913af15ea-0",
+        "166131524913af15ea-1",
+        "166131524913af15ea-2",
+        "2069abba-afd3-45be-b3db-8a0dbc0282b5"
+      ],
+      "settings": {
+        "class_name": "",
+        "heading": "",
+        "description": "",
+        "text_alignment": "center",
+        "icon_position": "top",
+        "icon_size": "large",
+        "heading_size": "large",
+        "mobile_swipe": true,
+        "color_bg": "#f0f1f4",
+        "color_heading": "#103a3a",
+        "color_text": "#103a3a",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "16614296825157a982": {
+      "type": "rich-text",
+      "blocks": {
+        "166142968288f049d4-1": {
+          "type": "heading",
+          "settings": {
+            "text": "How to measure",
+            "size": "h3"
+          }
+        },
+        "166142968288f049d4-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Believe it or not, installing your Veneta Blinds is a lot easier than you may think. Gone are the days of needing a handy man to install your blinds. We have simplified the installation process, included detailed installation instructions and have friendly and informative staff on hand to provide any assistance you may need.<br\/><br\/><strong>\u2028\u2028Get your pencil or a pen, paper, and measuring tape.<\/strong><\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "166142968288f049d4-1",
+        "166142968288f049d4-2"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "16614908512f6c828f": {
+      "type": "image-with-text2",
+      "blocks": {
+        "16614908519e8d53dc-0": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/image_15.png",
+            "block_title": "Reveal Fit Installation",
+            "content": "<strong>Width:<\/strong> Measure the inside of the window frame from left to right in 3 different places and use the smallest measurement.<br> <strong>Height:<\/strong> Measure the inside of the window frame from top to bottom in 3 different places and use the smallest measurement.<br> <strong>Depth required:<\/strong> You’ll also need to check the measurement from the window or window handles to the front of the window frame, to ensure there is enough room for the blind to operate freely. See table below.<br> <strong>Please note:<\/strong> We take deductions so the blind fits neatly inside the window frame.",
+            "image_ratio": "adapt"
+          }
+        },
+        "fc8652b8-6520-471a-ba6f-e3af56dcae73": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/image_16.png",
+            "block_title": "Face Fit Installation",
+            "content": "<strong>Width:<\/strong> Measure the inside of the window frame from left to right in 3 different places and use the smallest measurement.<br> <strong>Height:<\/strong> Measure the inside of the window frame from top to bottom in 3 different places and use the smallest measurement.<br> <strong>Depth required:<\/strong> You’ll also need to check the measurement from the window or window handles to the front of the window frame, to ensure there is enough room for the blind to operate freely. See table below.<br> <strong>Please note:<\/strong> We take deductions so the blind fits neatly inside the window frame.",
+            "image_ratio": "adapt"
+          }
+        }
+      },
+      "block_order": [
+        "16614908519e8d53dc-0",
+        "fc8652b8-6520-471a-ba6f-e3af56dcae73"
+      ],
+      "settings": {
+        "title": "",
+        "summry": "<p><\/p>"
+      }
+    },
+    "1661493513cfc6db99": {
+      "type": "measure-table-data",
+      "settings": {
+        "title": "Window depth required when installing\nreveal fit",
+        "summry": "<p><\/p>",
+        "table_title": "<p><strong>Honeycomb Blind<\/strong><\/p>",
+        "table_content1": "<table>\n  <tbody>\n  <tr>\n    <td>Cord operated - 25mm Single cell<\/td>\n    <td>27mm<\/td>\n  <\/tr>\n  <tr>\n    <td>Cord operated - 45mm Single cell<\/td>\n    <td>53mm<\/td>\n  <\/tr>\n    <tr>\n    <td>Cordless TDBU - 25mm Single cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n    <tr>\n    <td>Cordless Day Night - 45mm Double cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n  <tr>\n    <td>Cord operated - 25mm Single cell<\/td>\n    <td>27mm<\/td>\n  <\/tr>\n  <tr>\n    <td>Cord operated - 45mm Single cell<\/td>\n    <td>53mm<\/td>\n  <\/tr>\n    <tr>\n    <td>Cordless TDBU - 25mm Single cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n    <tr>\n    <td>Cordless Day Night - 45mm Double cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n<\/tbody>\n<\/table>",
+        "table_content2": "<table>\n  <tbody>\n  <tr>\n    <td>Cord operated - 25mm Single cell<\/td>\n    <td>27mm<\/td>\n  <\/tr>\n  <tr>\n    <td>Cord operated - 45mm Single cell<\/td>\n    <td>53mm<\/td>\n  <\/tr>\n    <tr>\n    <td>Cordless TDBU - 25mm Single cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n    <tr>\n    <td>Cordless Day Night - 45mm Double cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n  <tr>\n    <td>Cord operated - 45mm Single cell<\/td>\n    <td>53mm<\/td>\n  <\/tr>\n  <tr>\n    <td>Cordless TDBU - 25mm Single cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n    <tr>\n    <td>Cordless Day Night - 45mm Double cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n<\/tbody>\n<\/table>"
+      }
+    },
+    "16614978243030a390": {
+      "type": "measure-table-data",
+      "settings": {
+        "title": "",
+        "summry": "<p><\/p>",
+        "table_title": "<p>Roller Blind<\/p>",
+        "table_content1": "<table>\n  <tbody>\n  <tr>\n    <td>Cord operated - 25mm Single cell<\/td>\n    <td>27mm<\/td>\n  <\/tr>\n  <tr>\n    <td>Cord operated - 45mm Single cell<\/td>\n    <td>53mm<\/td>\n  <\/tr>\n    <tr>\n    <td>Cordless TDBU - 25mm Single cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n    <tr>\n    <td>Cordless Day Night - 45mm Double cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n<\/tbody>\n<\/table>",
+        "table_content2": "<table>\n  <tbody>\n  <tr>\n    <td>Cord operated - 25mm Single cell<\/td>\n    <td>27mm<\/td>\n  <\/tr>\n  <tr>\n    <td>Cord operated - 45mm Single cell<\/td>\n    <td>53mm<\/td>\n  <\/tr>\n    <tr>\n    <td>Cordless TDBU - 25mm Single cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n    <tr>\n    <td>Cordless Day Night - 45mm Double cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n<\/tbody>\n<\/table>"
+      }
+    },
+    "16614980005b9ac455": {
+      "type": "measure-table-data",
+      "settings": {
+        "title": "",
+        "summry": "<p><\/p>",
+        "table_title": "<p>Roman Blind<\/p>",
+        "table_content1": "<table>\n  <tbody>\n  <tr>\n    <td>Cord operated - 25mm Single cell<\/td>\n    <td>27mm<\/td>\n  <\/tr>\n  <tr>\n    <td>Cord operated - 45mm Single cell<\/td>\n    <td>53mm<\/td>\n  <\/tr>\n    <tr>\n    <td>Cordless TDBU - 25mm Single cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n    <tr>\n    <td>Cordless Day Night - 45mm Double cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n<\/tbody>\n<\/table>",
+        "table_content2": "<table>\n  <tbody>\n  <tr>\n    <td>Cord operated - 25mm Single cell<\/td>\n    <td>27mm<\/td>\n  <\/tr>\n<\/tbody>\n<\/table>"
+      }
+    },
+    "1661498095a262b0b4": {
+      "type": "measure-table-data",
+      "settings": {
+        "title": "",
+        "summry": "<p><\/p>",
+        "table_title": "<p>Venetian<\/p>",
+        "table_content1": "<table>\n  <tbody>\n  <tr>\n    <td>Cord operated - 25mm Single cell<\/td>\n    <td>27mm<\/td>\n  <\/tr>\n  <tr>\n    <td>Cord operated - 45mm Single cell<\/td>\n    <td>53mm<\/td>\n  <\/tr>\n    <tr>\n    <td>Cordless TDBU - 25mm Single cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n    <tr>\n    <td>Cordless Day Night - 45mm Double cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n<\/tbody>\n<\/table>",
+        "table_content2": "<table>\n  <tbody>\n  <tr>\n    <td>Cord operated - 25mm Single cell<\/td>\n    <td>27mm<\/td>\n  <\/tr>\n  <tr>\n    <td>Cord operated - 45mm Single cell<\/td>\n    <td>53mm<\/td>\n  <\/tr>\n    <tr>\n    <td>Cordless TDBU - 25mm Single cell<\/td>\n    <td>57mm<\/td>\n  <\/tr>\n<\/tbody>\n<\/table>"
+      }
+    },
+    "multi-steps": {
+      "type": "multi-steps",
+      "blocks": {
+        "1661322064bec0a71f-0": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"64\" height=\"64\" viewbox=\"0 0 64 64\" fill=\"none\">\n<path d=\"M42 28V25C42 23.6739 41.4732 22.4021 40.5355 21.4645C39.5978 20.5268 38.3261 20 37 20C35.6739 20 34.4021 20.5268 33.4645 21.4645C32.5268 22.4021 32 23.6739 32 25V9C32 7.67392 31.4732 6.40215 30.5355 5.46447C29.5978 4.52678 28.3261 4 27 4C25.6739 4 24.4021 4.52678 23.4645 5.46447C22.5268 6.40215 22 7.67392 22 9V39.325L16.525 29.825C15.8619 28.6746 14.7691 27.8348 13.4868 27.4902C12.2045 27.1456 10.8379 27.3245 9.68749 27.9875C8.53711 28.6505 7.69725 29.7434 7.35265 31.0257C7.00805 32.308 7.18695 33.6746 7.84999 34.825C16 52 20.95 58 32 58C34.6264 58 37.2271 57.4827 39.6537 56.4776C42.0802 55.4725 44.285 53.9993 46.1421 52.1421C47.9993 50.285 49.4725 48.0802 50.4776 45.6537C51.4827 43.2272 52 40.6264 52 38V28C52 26.6739 51.4732 25.4021 50.5355 24.4645C49.5978 23.5268 48.3261 23 47 23C45.6739 23 44.4021 23.5268 43.4645 24.4645C42.5268 25.4021 42 26.6739 42 28V28Z\" stroke=\"#26375F\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<\/svg>",
+            "heading": "Choose",
+            "text": "<p><\/p>"
+          }
+        },
+        "1661322064bec0a71f-1": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"48\" height=\"48\" viewbox=\"0 0 48 48\" fill=\"none\">\n<path d=\"M30.4339 5.55782L5.56139 30.4303C4.97561 31.0161 4.97561 31.9658 5.56139 32.5516L15.4401 42.4304C16.0259 43.0161 16.9757 43.0161 17.5614 42.4304L42.4339 17.5579C43.0197 16.9721 43.0197 16.0223 42.4339 15.4365L32.5552 5.55782C31.9694 4.97204 31.0197 4.97204 30.4339 5.55782Z\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M24.75 11.25L30.75 17.25\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M18 18L24 24\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M11.25 24.75L17.25 30.75\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<\/svg>",
+            "heading": "Measure",
+            "text": "<p><\/p>"
+          }
+        },
+        "1661322064bec0a71f-2": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"64\" height=\"65\" viewbox=\"0 0 64 65\" fill=\"none\">\n<path d=\"M22.5 54.0222C22.5 55.4029 21.3807 56.5222 20 56.5222C18.6193 56.5222 17.5 55.4029 17.5 54.0222C17.5 52.6415 18.6193 51.5222 20 51.5222C21.3807 51.5222 22.5 52.6415 22.5 54.0222Z\" fill=\"black\" stroke=\"#26375F\" stroke-width=\"3\"><\/path>\n<path d=\"M48.5 54.0222C48.5 55.4029 47.3807 56.5222 46 56.5222C44.6193 56.5222 43.5 55.4029 43.5 54.0222C43.5 52.6415 44.6193 51.5222 46 51.5222C47.3807 51.5222 48.5 52.6415 48.5 54.0222Z\" fill=\"black\" stroke=\"#26375F\" stroke-width=\"3\"><\/path>\n<path d=\"M10.575 18.0222H55.425L48.825 41.1222C48.5895 41.9606 48.0852 42.6984 47.3897 43.2223C46.6941 43.7463 45.8458 44.0273 44.975 44.0222H21.025C20.1542 44.0273 19.3059 43.7463 18.6103 43.2223C17.9148 42.6984 17.4105 41.9606 17.175 41.1222L8.125 9.47222C8.00541 9.0541 7.75279 8.68636 7.40543 8.42471C7.05806 8.16306 6.63488 8.02176 6.2 8.02222H2\" stroke=\"#26375F\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<\/svg>",
+            "heading": "Order",
+            "text": "<p><\/p>"
+          }
+        },
+        "d4ac55b6-c908-4f54-b409-e4afcfefef36": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"64\" height=\"64\" viewbox=\"0 0 64 64\" fill=\"none\">\n<path d=\"M36.9313 12H38.4314C38.4314 11.1716 37.7598 10.5 36.9313 10.5V12ZM10.6673 12L10.6671 13.5H10.6673V12ZM5.34735 17.72L3.8513 17.8288L3.85133 17.8292L5.34735 17.72ZM6.12601 28.3867L7.62207 28.2779L7.62203 28.2775L6.12601 28.3867ZM11.446 33.3333V31.8333H11.4458L11.446 33.3333ZM36.9313 33.3333V34.8333C37.7598 34.8333 38.4314 34.1618 38.4314 33.3333H36.9313ZM23.478 33.3333L24.8878 32.8209C24.6723 32.228 24.1089 31.8333 23.478 31.8333V33.3333ZM11.598 33.3333V31.8333C11.1087 31.8333 10.6501 32.072 10.3694 32.4728C10.0887 32.8736 10.0211 33.3861 10.1883 33.846L11.598 33.3333ZM17.05 48.3253L18.4598 47.8129L18.4597 47.8127L17.05 48.3253ZM22.2954 52L22.2953 53.5H22.2954V52ZM27.5407 44.5107L26.1309 45.0231L26.131 45.0234L27.5407 44.5107ZM44.9314 16H46.4314C46.4314 15.1716 45.7598 14.5 44.9314 14.5V16ZM36.9314 16V14.5C36.1029 14.5 35.4314 15.1716 35.4314 16H36.9314ZM36.9314 29.3333H35.4314C35.4314 30.1618 36.1029 30.8333 36.9314 30.8333V29.3333ZM44.9314 29.3333V30.8333C45.7598 30.8333 46.4314 30.1618 46.4314 29.3333H44.9314ZM44.9314 21.1667C44.1029 21.1667 43.4314 21.8382 43.4314 22.6667C43.4314 23.4951 44.1029 24.1667 44.9314 24.1667V21.1667ZM58.2647 24.1667C59.0931 24.1667 59.7647 23.4951 59.7647 22.6667C59.7647 21.8382 59.0931 21.1667 58.2647 21.1667V24.1667ZM36.9313 10.5H10.6673V13.5H36.9313V10.5ZM10.6675 10.5C9.72836 10.4999 8.79924 10.6934 7.93817 11.0684L9.13604 13.8188C9.61908 13.6085 10.1403 13.4999 10.6671 13.5L10.6675 10.5ZM7.93817 11.0684C7.07711 11.4434 6.30259 11.9918 5.66297 12.6796L7.8597 14.7227C8.21852 14.3369 8.653 14.0292 9.13604 13.8188L7.93817 11.0684ZM5.66297 12.6796C5.02334 13.3673 4.53235 14.1795 4.22065 15.0654L7.0506 16.0611C7.22546 15.5641 7.50089 15.1085 7.8597 14.7227L5.66297 12.6796ZM4.22065 15.0654C3.90894 15.9513 3.78321 16.892 3.8513 17.8288L6.8434 17.6113C6.8052 17.0858 6.87574 16.5581 7.0506 16.0611L4.22065 15.0654ZM3.85133 17.8292L4.63 28.4959L7.62203 28.2775L6.84337 17.6108L3.85133 17.8292ZM4.62996 28.4954C4.75515 30.2176 5.52767 31.8285 6.7922 33.0043L8.83503 30.8073C8.12566 30.1477 7.69229 29.244 7.62207 28.2779L4.62996 28.4954ZM6.7922 33.0043C8.05673 34.1801 9.71951 34.8336 11.4462 34.8333L11.4458 31.8333C10.4772 31.8335 9.5444 31.4669 8.83503 30.8073L6.7922 33.0043ZM11.446 34.8333H36.9313V31.8333H11.446V34.8333ZM38.4314 33.3333V12H35.4313V33.3333H38.4314ZM23.478 31.8333H11.598V34.8333H23.478V31.8333ZM10.1883 33.846L15.6403 48.838L18.4597 47.8127L13.0077 32.8207L10.1883 33.846ZM15.6403 48.8378C16.1369 50.204 17.0419 51.3843 18.2325 52.2184L19.9538 49.7614C19.2676 49.2806 18.746 48.6003 18.4598 47.8129L15.6403 48.8378ZM18.2325 52.2184C19.4231 53.0525 20.8416 53.4999 22.2953 53.5L22.2954 50.5C21.4576 50.5 20.64 50.2421 19.9538 49.7614L18.2325 52.2184ZM22.2954 53.5C27.2097 53.5 30.6302 48.6163 28.9503 43.9979L26.131 45.0234C27.0992 47.6851 25.1277 50.5 22.2954 50.5V53.5ZM28.9504 43.9983L24.8878 32.8209L22.0683 33.8457L26.1309 45.0231L28.9504 43.9983ZM44.9314 14.5H36.9314V17.5H44.9314V14.5ZM35.4314 16V29.3333H38.4314V16H35.4314ZM36.9314 30.8333H44.9314V27.8333H36.9314V30.8333ZM46.4314 29.3333V16H43.4314V29.3333H46.4314ZM44.9314 24.1667H58.2647V21.1667H44.9314V24.1667Z\" fill=\"#26375F\"><\/path>\n<\/svg>",
+            "heading": "Install",
+            "text": "<p><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "1661322064bec0a71f-0",
+        "1661322064bec0a71f-1",
+        "1661322064bec0a71f-2",
+        "d4ac55b6-c908-4f54-b409-e4afcfefef36"
+      ],
+      "settings": {
+        "heading": "Create your new blind in 4 easy steps",
+        "description": "<p>Explore our product pages to find the right blind for your individual needs. Follow the simple \"How to<br\/>Measure\" videos on that product page. Go to the \"Design your Own\" to build, customise and price your blind. We will manufacture your custom premium product and deliver it to your door, all installation instructions are supplied with your product with simple step by step detail. <\/p><p>All of our products are designed to be easily installed.<\/p>",
+        "text_alignment": "center",
+        "icon_position": "top",
+        "icon_size": "xlarge",
+        "heading_size": "large",
+        "mobile_swipe": true,
+        "button_text": "Shop Now",
+        "button_link": "shopify:\/\/pages\/shop-now",
+        "color_bg": "#26375f",
+        "color_heading": "#ffffff",
+        "color_text": "#ffffff",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "16614289645834d11f",
+    "new-text-with-icons",
+    "16614296825157a982",
+    "16614908512f6c828f",
+    "1661493513cfc6db99",
+    "16614978243030a390",
+    "16614980005b9ac455",
+    "1661498095a262b0b4",
+    "multi-steps"
+  ]
+}

@@ -1,0 +1,29 @@
+<div class="spaced-section okendo-product-review-widget">
+  <div class="container">
+  {% if section.settings.title != blank %}
+    <h2 class="h2">
+      {{ section.settings.title | upcase }}
+    </h2>
+  {% endif %}
+  {% render 'okendo-reviews-widget', product: product %}
+  </div>
+</div>
+  
+{% schema %}
+{
+  "name":"Product Okendo Widget",
+  "class": "okendo-widget-section",
+  "settings":[
+    {
+      "type":"text",
+      "id":"title",
+      "label":"Title"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Okendo Widget"
+    }
+  ]
+}
+{% endschema %}

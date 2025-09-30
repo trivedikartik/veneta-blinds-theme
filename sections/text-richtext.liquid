@@ -1,0 +1,60 @@
+{%-liquid
+  assign disable_top_spacing = section.settings.disable_top_spacing
+  assign disable_bottom_spacing = section.settings.disable_bottom_spacing
+-%}
+<section class="text-and-richtext-wrapper">
+  <div class="container text-and-richtext">
+    {% if section.settings.title != blank %}
+      <div class="title new-text-with-icon text-with-icons section-header" >
+        <h2 class="h2">{{ section.settings.title }}</h2>
+      </div>
+      {% if section.settings.content != blank %}
+        <div class="content new-text-with-icon text-with-icons rte">
+            {{ section.settings.content }}
+        </div>
+      {% endif %}
+    {% endif %}
+  </div>
+</section>
+{% schema %}
+  {
+    "name": "Text and RichText",
+    "settings": [
+       {
+            "type": "text",
+            "label": "Title",
+            "id": "title",
+            "default": "Title"
+        },
+        {
+            "type": "textarea",
+            "label": "Content",
+            "id": "content",
+            "default": "Content"
+        },
+       {
+          "type": "checkbox",
+          "id": "disable_top_spacing",
+          "default": false,
+          "label": "Remove top spacing"
+      },
+      {
+          "type": "checkbox",
+          "id": "disable_bottom_spacing",
+          "default": false,
+          "label": "Remove bottom spacing"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Text and RichText"
+      }
+    ]
+  }
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

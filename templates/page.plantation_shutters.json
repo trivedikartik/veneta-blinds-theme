@@ -1,0 +1,758 @@
+{
+  "sections": {
+    "16479477632637c9a7": {
+      "type": "slideshow",
+      "blocks": {
+        "164794776393e76b8e-0": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/resize.jpg",
+            "banner_link": "",
+            "subheading": "",
+            "heading": "Plantation Shutters",
+            "content": "<p>Add a touch of luxury to your home, Veneta® Plantation Shutters offer the ultimate control over light, privacy and air flow. Our plantation shutters offer full customisation options including multiple panel configurations, and our revolutionary    InvisibleTilt™ (clear view) tilt system.<\/p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--primary",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "164794776393e76b8e-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "desktop-height-650",
+        "mobile_height": "mobile-height-500",
+        "content_position": "middle-left",
+        "text_alignment": "left",
+        "content_size": "medium",
+        "full_width": true,
+        "fade": true,
+        "hide_mobile": false,
+        "autoplay": false,
+        "autoplay_length": 5,
+        "overlay_opacity": 0,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "166149921468298dde": {
+      "type": "new-text-with-icons",
+      "blocks": {
+        "11d54465-2738-4d37-9ebf-f476d5badead": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg width=\"132\" height=\"80\" viewbox=\"0 0 132 80\" fill=\"none\" xmlns=\"http:\/\/www.w3.org\/2000\/svg\">\n<g clip-path=\"url(#clip0_3830_2329)\">\n<path d=\"M11.3185 0.724091H120.725V78.3621H11.3185V0.724091Z\" fill=\"#E9E9EA\"><\/path>\n<path d=\"M120.725 79.0862H11.3185C10.9175 79.0862 10.5966 78.7644 10.5966 78.3621V0.724085C10.5966 0.321816 10.9175 0 11.3185 0H120.725C121.126 0 121.447 0.321816 121.447 0.724085V78.3621C121.447 78.7644 121.126 79.0862 120.725 79.0862V79.0862ZM12.0404 77.638H120.003V1.44817H12.0404V77.638Z\" fill=\"#E9E9EA\"><\/path>\n<path d=\"M11.3185 0.724091H120.725V78.3621H11.3185V0.724091Z\" fill=\"#E9E9EA\"><\/path>\n<path d=\"M120.725 79.0862H11.3185C10.9175 79.0862 10.5966 78.7644 10.5966 78.3621V0.724085C10.5966 0.321816 10.9175 0 11.3185 0H120.725C121.126 0 121.447 0.321816 121.447 0.724085V78.3621C121.447 78.7644 121.126 79.0862 120.725 79.0862V79.0862ZM12.0404 77.638H120.003V1.44817H12.0404V77.638Z\" fill=\"#E9E9EA\"><\/path>\n<path d=\"M16.4247 5.84418H115.564V73.2646H16.4247V5.84418Z\" fill=\"#E9E9EA\"><\/path>\n<path d=\"M115.564 73.9886H16.4247C16.0236 73.9886 15.7028 73.6668 15.7028 73.2646V5.84417C15.7028 5.4419 16.0236 5.12009 16.4247 5.12009H115.564C115.965 5.12009 116.286 5.4419 116.286 5.84417V73.2646C116.286 73.6668 115.965 73.9886 115.564 73.9886V73.9886ZM17.1466 72.5405H114.922V6.56826H17.1466V72.5405Z\" fill=\"#E9E9EA\"><\/path>\n<path d=\"M126.238 79.0057H5.76238C5.36133 79.0057 5.1207 78.6839 5.1207 78.3621C5.1207 77.9598 5.44154 77.7185 5.76238 77.7185H126.238C126.639 77.7185 126.879 78.0403 126.879 78.3621C126.879 78.7644 126.558 79.0057 126.238 79.0057Z\" fill=\"#E9E9EA\"><\/path>\n<path d=\"M11.884 1.52058H65.1434V77.1473H11.884V1.52058Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M65.9455 77.9518H11.1621V0.796494H65.9455V77.9518ZM12.6861 76.4232H64.4215V2.32512H12.6861V76.4232Z\" fill=\"white\"><\/path>\n<path d=\"M17.6062 9.56758H59.8768V15.0384H17.6062V9.56758Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M60.1976 15.3603H17.2051V9.16531H60.1976V15.3603ZM18.0072 14.6362H59.4757V9.96985H18.0072V14.6362Z\" fill=\"white\"><\/path>\n<path d=\"M17.6062 15.0095H59.8768V20.4803H17.6062V15.0095Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M60.1976 20.8022H17.2051V14.6072H60.1976V20.8022ZM18.0072 20.0781H59.4757V15.4117H18.0072V20.0781Z\" fill=\"white\"><\/path>\n<path d=\"M17.6062 20.4514H59.8768V25.9223H17.6062V20.4514Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M60.1976 26.2441H17.2051V20.0491H60.1976V26.2441ZM18.0072 25.52H59.4757V20.8537H18.0072V25.52Z\" fill=\"white\"><\/path>\n<path d=\"M17.6062 25.9359H59.8768V31.4068H17.6062V25.9359Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M60.1976 31.7286H17.2051V25.5337H60.1976V31.7286ZM18.0072 31.0045H59.4757V26.3382H18.0072V31.0045Z\" fill=\"white\"><\/path>\n<path d=\"M17.6062 31.3786H59.8768V36.8495H17.6062V31.3786Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M60.1976 37.1713H17.2051V30.9764H60.1976V37.1713ZM18.0072 36.4472H59.4757V31.7809H18.0072V36.4472Z\" fill=\"white\"><\/path>\n<path d=\"M17.6062 36.8205H59.8768V42.2914H17.6062V36.8205Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M60.1976 42.6132H17.2051V36.4183H60.1976V42.6132ZM18.0072 41.8891H59.4757V37.2228H18.0072V41.8891Z\" fill=\"white\"><\/path>\n<path d=\"M17.6062 42.2624H59.8768V47.7333H17.6062V42.2624Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M60.1976 48.0551H17.2051V41.8602H60.1976V48.0551ZM18.0072 47.331H59.4757V42.6647H18.0072V47.331Z\" fill=\"white\"><\/path>\n<path d=\"M17.6062 47.7059H59.8768V53.1768H17.6062V47.7059Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M60.1976 53.4986H17.2051V47.3037H60.1976V53.4986ZM18.0072 52.7745H59.4757V48.1082H18.0072V52.7745Z\" fill=\"white\"><\/path>\n<path d=\"M17.6062 53.1487H59.8768V58.6195H17.6062V53.1487Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M60.1976 58.9414H17.2051V52.7464H60.1976V58.9414ZM18.0072 58.2173H59.4757V53.5509H18.0072V58.2173Z\" fill=\"white\"><\/path>\n<path d=\"M17.6062 58.6316H59.8768V64.1025H17.6062V58.6316Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M60.1976 64.4243H17.2051V58.2293H60.1976V64.4243ZM18.0072 63.7002H59.4757V59.0339H18.0072V63.7002Z\" fill=\"white\"><\/path>\n<path d=\"M17.6062 64.0735H59.8768V69.5444H17.6062V64.0735Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M60.1976 69.8662H17.2051V63.6712H60.1976V69.8662ZM18.0072 69.1421H59.4757V64.4758H18.0072V69.1421Z\" fill=\"white\"><\/path>\n<path d=\"M37.5512 9.56596H40.2783V69.5041H37.5512V9.56596Z\" fill=\"#F7F9FB\"><\/path>\n<path d=\"M65.9679 1.52058H119.227V77.1473H65.9679V1.52058Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M120.029 77.9518H65.246V0.796494H120.029V77.9518ZM66.77 76.4232H118.505V2.32512H66.77V76.4232Z\" fill=\"white\"><\/path>\n<path d=\"M71.6901 9.56758H113.961V15.0384H71.6901V9.56758Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M114.362 15.3603H71.289V9.16531H114.362V15.3603ZM72.0911 14.6362H113.56V9.96985H72.0911V14.6362Z\" fill=\"white\"><\/path>\n<path d=\"M71.6901 15.0095H113.961V20.4803H71.6901V15.0095Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M114.362 20.8022H71.289V14.6072H114.362V20.8022ZM72.0911 20.0781H113.56V15.4117H72.0911V20.0781Z\" fill=\"white\"><\/path>\n<path d=\"M71.6901 20.4514H113.961V25.9223H71.6901V20.4514Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M114.362 26.2441H71.289V20.0491H114.362V26.2441ZM72.0911 25.52H113.56V20.8537H72.0911V25.52Z\" fill=\"white\"><\/path>\n<path d=\"M71.6901 25.9359H113.961V31.4068H71.6901V25.9359Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M114.362 31.7286H71.289V25.5337H114.362V31.7286ZM72.0911 31.0045H113.56V26.3382H72.0911V31.0045Z\" fill=\"white\"><\/path>\n<path d=\"M71.6901 31.3786H113.961V36.8495H71.6901V31.3786Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M114.362 37.1713H71.289V30.9764H114.362V37.1713ZM72.0911 36.4472H113.56V31.7809H72.0911V36.4472Z\" fill=\"white\"><\/path>\n<path d=\"M71.6901 36.8205H113.961V42.2914H71.6901V36.8205Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M114.362 42.6132H71.289V36.4183H114.362V42.6132ZM72.0911 41.8891H113.56V37.2228H72.0911V41.8891Z\" fill=\"white\"><\/path>\n<path d=\"M71.6901 42.2624H113.961V47.7333H71.6901V42.2624Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M114.362 48.0551H71.289V41.8602H114.362V48.0551ZM72.0911 47.331H113.56V42.6647H72.0911V47.331Z\" fill=\"white\"><\/path>\n<path d=\"M71.6901 47.7059H113.961V53.1768H71.6901V47.7059Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M114.362 53.4986H71.289V47.3037H114.362V53.4986ZM72.0911 52.7745H113.56V48.1082H72.0911V52.7745Z\" fill=\"white\"><\/path>\n<path d=\"M71.6901 53.1487H113.961V58.6195H71.6901V53.1487Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M114.362 58.9414H71.289V52.7464H114.362V58.9414ZM72.0911 58.2173H113.56V53.5509H72.0911V58.2173Z\" fill=\"white\"><\/path>\n<path d=\"M71.6901 58.6316H113.961V64.1025H71.6901V58.6316Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M114.362 64.4243H71.289V58.2293H114.362V64.4243ZM72.0911 63.7002H113.56V59.0339H72.0911V63.7002Z\" fill=\"white\"><\/path>\n<path d=\"M71.6901 64.0735H113.961V69.5444H71.6901V64.0735Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M114.362 69.8662H71.289V63.6712H114.362V69.8662ZM72.0911 69.1421H113.56V64.4758H72.0911V69.1421Z\" fill=\"white\"><\/path>\n<path d=\"M91.6351 9.56596H94.3622V69.5041H91.6351V9.56596Z\" fill=\"white\"><\/path>\n<\/g>\n<defs>\n<clippath id=\"clip0_3830_2329\">\n<rect width=\"121.759\" height=\"79.0862\" fill=\"white\" transform=\"translate(5.1207)\"><\/rect>\n<\/clippath>\n<\/defs>\n<\/svg>",
+            "heading": "TecWood Plantation Shutters",
+            "text": "",
+            "block_link": "#plantation-timber-shutters"
+          }
+        }
+      },
+      "block_order": [
+        "11d54465-2738-4d37-9ebf-f476d5badead"
+      ],
+      "settings": {
+        "class_name": "product-svg-icons",
+        "heading": "",
+        "description": "",
+        "text_alignment": "center",
+        "icon_position": "top",
+        "icon_size": "xlarge",
+        "heading_size": "large",
+        "mobile_swipe": true,
+        "color_bg": "#f0f0f0",
+        "color_heading": "#333333",
+        "color_text": "#333333",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "7ea06e44-7675-4469-a275-ad8f87db6f64": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15942692700333__7ea06e44-7675-4469-a275-ad8f87db6f64-1669951337d1a4e10d-0": {
+          "type": "subheading",
+          "settings": {
+            "text": ""
+          }
+        },
+        "text_n4mRgy": {
+          "type": "text",
+          "settings": {
+            "text": "<h1>Plantation Shutters<\/h1>",
+            "size": "text-size-regular"
+          }
+        },
+        "template--15942692700333__7ea06e44-7675-4469-a275-ad8f87db6f64-1669951337d1a4e10d-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Distinguished by their unique and wide horizontal louvres, we offer a collection of premium plantation shutters available to personally design and order via our website. From pure silk to pearl white plantation shutters, our louvres come in a variety of colours and styles to suit your specific decor. Characterised by their elegant style and versatility, shutter blinds also provide exceptional light control and privacy. Design and order your personalised plantation shutters online with Veneta today.<\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15942692700333__7ea06e44-7675-4469-a275-ad8f87db6f64-1669951337d1a4e10d-0",
+        "text_n4mRgy",
+        "template--15942692700333__7ea06e44-7675-4469-a275-ad8f87db6f64-1669951337d1a4e10d-2"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "16629552975405cd5c": {
+      "type": "product-list-collection-page",
+      "settings": {
+        "heading": "",
+        "collection": "",
+        "product_list": [
+          "plantation-timber-shutters"
+        ],
+        "columns_desktop": 3,
+        "full_width": false,
+        "mobile_swipe": false,
+        "image_ratio": "adapt",
+        "content_position": "bottom-left",
+        "text_alignment": "left",
+        "column_spacing": "large",
+        "heading_size": "h4",
+        "overlay_opacity": 70,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "166151115714eb06e2": {
+      "type": "blinds-type-content",
+      "blocks": {
+        "1661511157ff6bdb40-0": {
+          "type": "image",
+          "settings": {
+            "collection_link_id": "plantation-shutters",
+            "title": "Timber Shutters",
+            "text": "custom diy shutters for every window",
+            "price_text": "<p>Starts at <strong> $243.40<\/strong><\/p>",
+            "link_label1": "MORE INFORMATION",
+            "link1": "shopify:\/\/products\/plantation-timber-shutters",
+            "link_label2": "DESIGN & ORDER",
+            "link2": "shopify:\/\/products\/plantation-timber-shutters"
+          }
+        }
+      },
+      "block_order": [
+        "1661511157ff6bdb40-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Product Highlights",
+        "description": "<p>Shop from the widest range of made to measure door & window blinds.<\/p>",
+        "columns_desktop": 2,
+        "full_width": false,
+        "mobile_swipe": false,
+        "image_ratio": "adapt",
+        "content_position": "bottom-left",
+        "text_alignment": "left",
+        "column_spacing": "large",
+        "heading_size": "h4",
+        "overlay_opacity": 70,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "16618585308f993a3c": {
+      "type": "roller-blinds-page-extra-buttons",
+      "disabled": true,
+      "settings": {
+        "btn_title_1": "HOW TO MEASURE",
+        "btn_link_1": "",
+        "btn_title_2": "HOW TO INSTALL",
+        "btn_link_2": ""
+      }
+    },
+    "166150486279beafd1": {
+      "type": "honeycomb-blinds-page-product-highlights",
+      "blocks": {
+        "ac8b85e7-44ce-4abc-9ca9-025e5b123ee3": {
+          "type": "content",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Cordless.gif",
+            "step_link": "https:\/\/venetablinds.com.au\/pages\/shop-now?step=0&current=honeycomb-blinds",
+            "step_heading": "Cordless"
+          }
+        },
+        "7171219b-956f-47f4-a7e3-eda3563b2044": {
+          "type": "content",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Cordloop.gif",
+            "step_link": "https:\/\/venetablinds.com.au\/pages\/shop-now?step=0&current=honeycomb-blinds",
+            "step_heading": "Cordloop"
+          }
+        },
+        "bb86c5cb-8c0c-48db-8b51-778ed8e9bbf7": {
+          "type": "content",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Cell_Options.gif",
+            "step_link": "https:\/\/venetablinds.com.au\/pages\/shop-now?step=0&current=honeycomb-blinds",
+            "step_heading": "Multiple Cell"
+          }
+        },
+        "9b7b242d-9a7a-4682-a06c-6c8852d1a620": {
+          "type": "content",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Smartfit.gif",
+            "step_link": "https:\/\/venetablinds.com.au\/collections\/honeycomb-smartfit",
+            "step_heading": "Smartfit"
+          }
+        },
+        "fd1201eb-db24-48aa-9a96-fff984867be2": {
+          "type": "content",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Vertical.gif",
+            "step_link": "https:\/\/venetablinds.com.au\/collections\/honeycomb-vertical",
+            "step_heading": "Vertical"
+          }
+        }
+      },
+      "block_order": [
+        "ac8b85e7-44ce-4abc-9ca9-025e5b123ee3",
+        "7171219b-956f-47f4-a7e3-eda3563b2044",
+        "bb86c5cb-8c0c-48db-8b51-778ed8e9bbf7",
+        "9b7b242d-9a7a-4682-a06c-6c8852d1a620",
+        "fd1201eb-db24-48aa-9a96-fff984867be2"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Quick features - highlights",
+        "summry": "<p>Shop from widest range of made to measure door and window blinds.<\/p>"
+      }
+    },
+    "9a85ad98-3b0e-4a92-9832-caba6dba551e": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15942692700333__9a85ad98-3b0e-4a92-9832-caba6dba551e-1669951337d1a4e10d-0": {
+          "type": "subheading",
+          "settings": {
+            "text": ""
+          }
+        },
+        "template--15942692700333__9a85ad98-3b0e-4a92-9832-caba6dba551e-1669951337d1a4e10d-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Industry Leader On Shutter Blinds",
+            "size": "h2"
+          }
+        },
+        "template--15942692700333__9a85ad98-3b0e-4a92-9832-caba6dba551e-1669951337d1a4e10d-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We’ve been proudly serving Australians with premium window treatments for over 40 years. Our decades worth of industry experience is reflected in the quality of our high-grade shutters. As pioneers in the industry, we’re always at the forefront of introducing design innovations that enhance the functionality and style of your blinds. You can be certain when shopping premium plantation shutters online with Veneta that your order is going to meet your standards.<\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15942692700333__9a85ad98-3b0e-4a92-9832-caba6dba551e-1669951337d1a4e10d-0",
+        "template--15942692700333__9a85ad98-3b0e-4a92-9832-caba6dba551e-1669951337d1a4e10d-1",
+        "template--15942692700333__9a85ad98-3b0e-4a92-9832-caba6dba551e-1669951337d1a4e10d-2"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "1661333812b9a5407e": {
+      "type": "cust-testimonials",
+      "blocks": {
+        "16613338112f33a461-0": {
+          "type": "testimonial",
+          "settings": {
+            "featuedImg": "shopify:\/\/shop_images\/MG_7617.jpg",
+            "authheading": "<p>Great product<\/p>",
+            "authsubheading": "<p><strong>Really impressed by the quality<\/strong><\/p>",
+            "authdesc": "<p>\"Good quality product. Easy to order and customize myself online, arrived on time as they said it would...\"<\/p>",
+            "authImg": "shopify:\/\/shop_images\/veneta-testimonial-1.png",
+            "authName": "Craig L.",
+            "authtimecontent": "2 days ago",
+            "reviewsStart": 100,
+            "show_ratings": true
+          }
+        },
+        "16613338112f33a461-1": {
+          "type": "testimonial",
+          "settings": {
+            "featuedImg": "shopify:\/\/shop_images\/vd_Belt_33.jpg",
+            "authheading": "<p>Super easy<\/p>",
+            "authsubheading": "<p><strong>Video consultation answered all of our questions<\/strong><\/p>",
+            "authdesc": "<p>\"Received a quote from a local retailer for PVC plantation shutters and also 2 side windows for venetians. Their price was heavily discounted which made me worry about the quality of their products. I found Veneta online and got some samples online, using their website. Plenty of custom options which the local place did not have and great customer service and follow up. We did a video call we booked with them and everything was explained and very easy to understand...\"<\/p>",
+            "authImg": "shopify:\/\/shop_images\/circle-7.png",
+            "authName": "Lionel Y.",
+            "authtimecontent": "6 days ago",
+            "reviewsStart": 100,
+            "show_ratings": true
+          }
+        }
+      },
+      "block_order": [
+        "16613338112f33a461-0",
+        "16613338112f33a461-1"
+      ],
+      "settings": {
+        "ContainerWidth": "1148px",
+        "title": "",
+        "summry": "",
+        "secBgColor": "",
+        "testimonial_bg": "",
+        "backgroundPositionDesk": "bottom right",
+        "backgroundPositionMob": "bottom right",
+        "testimonial_icon1": "shopify:\/\/shop_images\/Satisfaction_guarantee.svg",
+        "icon_link1": "shopify:\/\/pages\/100-satisfaction-guarantee",
+        "testimonial_icon_title1": "<p>100% Satisfaction Guarantee<\/p>",
+        "testimonial_icon2": "shopify:\/\/shop_images\/Free_samples.svg",
+        "icon_link2": "shopify:\/\/collections\/colour-samples",
+        "testimonial_icon_title2": "<p><strong>Free Samples<\/strong><\/p>",
+        "testimonial_icon3": "shopify:\/\/shop_images\/Video_consult.svg",
+        "icon_link3": "shopify:\/\/pages\/book-consultation",
+        "testimonial_icon_title3": "<p><strong>Video Consult<\/strong><\/p>",
+        "autoplay": true,
+        "autoplay_length": 5,
+        "pTopDesk": 60,
+        "pBotDesk": 60,
+        "pTopMob": 50,
+        "pBotMob": 50
+      }
+    },
+    "4762268d-1fc5-465e-8921-3465887e4ab3": {
+      "type": "custom-html",
+      "settings": {
+        "custom_html": "<div class=\"section-header\">\n  <h2 class=\"h2\">Plantation Shutters Reviews<\/h2>\n<\/div>\n<div class=\"okeReviews-widget-holder\" data-oke-reviews-widget=\"\" data-oke-reviews-collection-id=\"08a72cac-708c-4789-be24-7459c8ea15de\"><\/div>"
+      }
+    },
+    "17450580416e140b07": {
+      "type": "apps",
+      "blocks": {
+        "attrac_app_block_RjyCGx": {
+          "type": "shopify:\/\/apps\/attrac\/blocks\/app-block\/b783956d-47a9-4434-91ad-4ec960bd74b0",
+          "settings": {
+            "aph_code": "<div style=\"max-width: 500px; margin: 0 auto; text-align: center;\" id=\"aph_embed_wrapper_312525\"><\/div>"
+          }
+        }
+      },
+      "block_order": [
+        "attrac_app_block_RjyCGx"
+      ],
+      "settings": {}
+    },
+    "d949a903-0de4-4d75-b911-60ba9be7b7b0": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15942692700333__d949a903-0de4-4d75-b911-60ba9be7b7b0-1669951337d1a4e10d-0": {
+          "type": "subheading",
+          "settings": {
+            "text": ""
+          }
+        },
+        "template--15942692700333__d949a903-0de4-4d75-b911-60ba9be7b7b0-1669951337d1a4e10d-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Premium Plantation Shutters Online",
+            "size": "h2"
+          }
+        },
+        "template--15942692700333__d949a903-0de4-4d75-b911-60ba9be7b7b0-1669951337d1a4e10d-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our online approach conveniently saves you time from visiting a physical retailer in person. We’ve made it simple to order made to measure plantation shutters via our website from the comfort of your own home. You can be certain that when you design your order with Veneta, it will be manufactured exactly to your requested specifications. <br\/><br\/>Additionally, our internal window shutters are produced and dispatched directly from the factory. This allows us to pass huge savings directly onto you by avoiding expensive showrooms and middlemen. We believe that a hassle-free shopping experience and an even greater customer support team, makes our custom shutters stand out amongst the rest.<\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15942692700333__d949a903-0de4-4d75-b911-60ba9be7b7b0-1669951337d1a4e10d-0",
+        "template--15942692700333__d949a903-0de4-4d75-b911-60ba9be7b7b0-1669951337d1a4e10d-1",
+        "template--15942692700333__d949a903-0de4-4d75-b911-60ba9be7b7b0-1669951337d1a4e10d-2"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "16613191338b0f7662": {
+      "type": "new-image-with-text-slideshow",
+      "settings": {
+        "title": "Some Ideas &amp; Inspiration",
+        "summry": "<p>Explore some commonly asked questions and find inspiration for your home window furnishings. Veneta products offer full customization options for you so you can design it exactly how you would like it to be, the choice is yours. <\/p><p>If you would like some help or ideas with a tricky window, our product<br\/>specialists are available by phone or video consultation to assist you and<br\/>provide some inspirational options for your home.<\/p>",
+        "image": "shopify:\/\/shop_images\/IMG_0368_1.jpg",
+        "testimonial_bg": "#f0f0f0",
+        "heading": "Veneta® TecWood Plantation Shutters",
+        "sub_heading": "",
+        "content": "Veneta® TecWood Plantation Shutters have a high resistance to heat damage such as warping and sagging, perfect for our harsh Australian climate.",
+        "button_type": "btn--primary",
+        "button_text": "Design your plantation shutter",
+        "button_link": "shopify:\/\/collections\/tecwood-plantation-shutter",
+        "mobile_height": "mobile-height-350",
+        "desktop_height": "desktop-height-650",
+        "desktop_image_width": "large",
+        "layout": "text_first",
+        "content_position": "text-left",
+        "full_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "931c5ae9-39a1-487d-9af0-951a6103b394": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15942692700333__931c5ae9-39a1-487d-9af0-951a6103b394-1669951337d1a4e10d-0": {
+          "type": "subheading",
+          "settings": {
+            "text": ""
+          }
+        },
+        "template--15942692700333__931c5ae9-39a1-487d-9af0-951a6103b394-1669951337d1a4e10d-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Custom Plantation Shutters To Last A Lifetime",
+            "size": "h2"
+          }
+        },
+        "template--15942692700333__931c5ae9-39a1-487d-9af0-951a6103b394-1669951337d1a4e10d-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>It’s never been easier to bring your dream window treatments to life. Our full collection of shutters and blinds are exclusively manufactured using high quality materials. We also offer interactive design features that allow you to fully customise your made to measure plantation shutters so that they perfectly complement the aesthetic qualities of your space. <br\/><br\/>As highlighted, our range of shutters are available in three hues; pure white, silk white, and pearl. Please see our <a href=\"https:\/\/venetablinds.com.au\/collections\/colour-samples\" title=\"https:\/\/venetablinds.com.au\/collections\/colour-samples\">Colour Samples<\/a> page to browse our options in detail.<br\/><br\/>Not only can you tweak the cosmetic qualities of your custom shutters, but you can also personalise them to feature desirable functionality options. This includes selecting your preferred blade size, the fitting of your frame, tilt control system, the number of panels, and panel configuration.<br\/><br\/>All of our window fittings are produced using premium materials; specifically, TecWood. This high quality substrate is manufactured using ABS blades that are reinforced with LVL inserts. TecWood offers great durability, and closely mimics the aesthetics of natural hardwood, making it perfect for shutter blinds.<\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15942692700333__931c5ae9-39a1-487d-9af0-951a6103b394-1669951337d1a4e10d-0",
+        "template--15942692700333__931c5ae9-39a1-487d-9af0-951a6103b394-1669951337d1a4e10d-1",
+        "template--15942692700333__931c5ae9-39a1-487d-9af0-951a6103b394-1669951337d1a4e10d-2"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "166132132844d089ca": {
+      "type": "new-collection-gallery",
+      "blocks": {
+        "1662115844cdf9e5fe-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/apu_3576.jpg",
+            "title": "Honeycomb Blinds",
+            "button_link": "shopify:\/\/pages\/honeycomb-blinds-collection"
+          }
+        },
+        "d92a99cd-92df-4588-94a0-2b00547ce54a": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/F0657_1c3cc0fc-e2dc-4d83-9a10-55e0cc9de0d6.jpg",
+            "title": "Roller Blinds",
+            "button_link": "shopify:\/\/pages\/roller-blinds-collection"
+          }
+        },
+        "1662115844cdf9e5fe-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/vd_Belt_25.jpg",
+            "title": "Plantation Shutters",
+            "button_link": "shopify:\/\/pages\/plantation-shutters-collection"
+          }
+        },
+        "0449ae6e-5152-415c-8b9a-be9442498ae0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/VenetianBlinds-PVC-other-61.jpg",
+            "title": "Venetian Blinds",
+            "button_link": "shopify:\/\/pages\/venetian-blinds-collection"
+          }
+        },
+        "f1a60cef-4995-48cb-ab1f-4e003b3d6ce4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/romans_1.jpg",
+            "title": "Roman Blinds",
+            "button_link": "shopify:\/\/pages\/roman-blinds-collection"
+          }
+        },
+        "1662115844cdf9e5fe-2": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/image_7.webp",
+            "title": "Wave Sheer",
+            "button_link": "#"
+          }
+        }
+      },
+      "block_order": [
+        "1662115844cdf9e5fe-1",
+        "d92a99cd-92df-4588-94a0-2b00547ce54a",
+        "1662115844cdf9e5fe-0",
+        "0449ae6e-5152-415c-8b9a-be9442498ae0",
+        "f1a60cef-4995-48cb-ab1f-4e003b3d6ce4",
+        "1662115844cdf9e5fe-2"
+      ],
+      "settings": {
+        "heading": "Premium Quality Blinds & Shutters",
+        "description": "<p>Shop safe online like never before in the window coverings industry with Veneta.  We know our premium quality and we back that up with our 100% Satisfaction Guarantee included on your order.<\/p>",
+        "columns_desktop": 3,
+        "full_width": false,
+        "mobile_swipe": true,
+        "image_ratio": "landscape",
+        "column_spacing": "large",
+        "heading_size": "h4",
+        "overlay_opacity": 70,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "cc49feea-5423-43aa-b56b-c029a868080a": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15942692700333__cc49feea-5423-43aa-b56b-c029a868080a-1669951337d1a4e10d-0": {
+          "type": "subheading",
+          "settings": {
+            "text": ""
+          }
+        },
+        "template--15942692700333__cc49feea-5423-43aa-b56b-c029a868080a-1669951337d1a4e10d-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Saving You Money With Our Easy DIY Measure & Install Approach",
+            "size": "h2"
+          }
+        },
+        "template--15942692700333__cc49feea-5423-43aa-b56b-c029a868080a-1669951337d1a4e10d-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>One of the benefits of ordering plantation shutters online with us is that we swiftly deliver your shutters directly from the factory. Our online approach can save you up to 70% on custom plantation shutters! As the industry leader in Australian blinds and shutters, we are the more affordable choice compared to other in-home visit, measure and install business models. With Veneta, our DIY approach saves you from paying exorbitant prices on measurement and installation services. Not only do we provide premium quality and savings, our unique, custom and DIY service grants you full control during the design phase. In the comfort of your own home, you’ll be able to choose styles and colours to match the room, and customise your blinds to meet your specific needs. Worried about making a measuring mistake? As part of our <a href=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-guarantee\" title=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-guarantee\">100% Satisfaction Guarantee<\/a> shop safe as we provide free Measure Insurance on every order.<\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15942692700333__cc49feea-5423-43aa-b56b-c029a868080a-1669951337d1a4e10d-0",
+        "template--15942692700333__cc49feea-5423-43aa-b56b-c029a868080a-1669951337d1a4e10d-1",
+        "template--15942692700333__cc49feea-5423-43aa-b56b-c029a868080a-1669951337d1a4e10d-2"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "0f1c3d19-49a8-49a3-ad28-39f5781d265b": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15942692700333__0f1c3d19-49a8-49a3-ad28-39f5781d265b-1669951337d1a4e10d-1": {
+          "type": "heading",
+          "settings": {
+            "text": "100% Satisfaction Guarantee For All Internal Window Shutters",
+            "size": "h2"
+          }
+        },
+        "template--15942692700333__0f1c3d19-49a8-49a3-ad28-39f5781d265b-1669951337d1a4e10d-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>What sets us apart? Our <a href=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-guarantee\" title=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-guarantee\">100% Satisfaction <span style=\"text-decoration:underline\">Guarantee<\/span><\/a> is industry leading, and not offered anywhere other than Veneta. Unlike other providers, this includes a free and comprehensive video or phone consultation that guides you through the easy measurement process, unbeatable 8 year warranty, and much more.<\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15942692700333__0f1c3d19-49a8-49a3-ad28-39f5781d265b-1669951337d1a4e10d-1",
+        "template--15942692700333__0f1c3d19-49a8-49a3-ad28-39f5781d265b-1669951337d1a4e10d-2"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "1661315249fbd75939": {
+      "type": "new-text-with-icons",
+      "blocks": {
+        "166131524913af15ea-0": {
+          "type": "icon",
+          "settings": {
+            "icon": "none",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" version=\"1.1\" id=\"Laag_1\" x=\"0px\" y=\"0px\" viewbox=\"0 0 65.2 60.8\" style=\"enable-background:new 0 0 65.2 60.8;\" xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\" xml:space=\"preserve\">\n<style type=\"text\/css\">\n\t.st0{fill:#3C3C3B;}\n<\/style>\n<g>\n\t<path class=\"st0\" d=\"M27,21.2c-0.6,0.2-1.2,0.4-1.8,0.6c-2.1,0.9-4,2.2-5.6,3.8c-1.6,1.6-2.9,3.5-3.8,5.6c-0.9,2.2-1.4,4.5-1.4,6.9   c0,2.4,0.5,4.7,1.4,6.9c0.9,2.1,2.2,4,3.8,5.6c1.6,1.6,3.5,2.9,5.6,3.8c2.2,0.9,4.5,1.4,6.9,1.4c2.4,0,4.7-0.5,6.9-1.4   c2.1-0.9,4-2.2,5.6-3.8c1.6-1.6,2.9-3.5,3.8-5.6c0.9-2.2,1.4-4.5,1.4-6.9c0-2.4-0.5-4.7-1.4-6.9c-0.4-1-0.9-1.9-1.5-2.8l-1.1,0.1   l-2.6-0.7L42.8,28c2.5,2.7,4.1,6.2,4.1,10.2c0,8.1-6.6,14.8-14.8,14.8s-14.8-6.6-14.8-14.8c0-7.7,6-14.1,13.5-14.7l-2-1L27,21.2z\"><\/path>\n\t<path class=\"st0\" d=\"M27,33.7c1.2,0,2.2-1,2.2-2.2s-1-2.2-2.2-2.2c-1.2,0-2.2,1-2.2,2.2S25.7,33.7,27,33.7 M27,30.8   c0.4,0,0.7,0.3,0.7,0.7s-0.3,0.7-0.7,0.7s-0.7-0.3-0.7-0.7S26.6,30.8,27,30.8\"><\/path>\n\t<path class=\"st0\" d=\"M37.3,33.7c1.2,0,2.2-1,2.2-2.2s-1-2.2-2.2-2.2c-1.2,0-2.2,1-2.2,2.2S36.1,33.7,37.3,33.7 M37.3,30.8   c0.4,0,0.7,0.3,0.7,0.7s-0.3,0.7-0.7,0.7s-0.7-0.3-0.7-0.7S36.9,30.8,37.3,30.8\"><\/path>\n\t<path class=\"st0\" d=\"M20.3,38.9c0,2.8,1.3,5.6,3.5,7.7c2.3,2.2,5.2,3.4,8.3,3.4s6.1-1.2,8.3-3.4c2.2-2.1,3.5-4.9,3.5-7.7   c0-0.4-0.3-0.7-0.7-0.7H21.1C20.6,38.2,20.3,38.5,20.3,38.9 M42.4,39.6c-0.4,4.8-5.1,8.9-10.3,8.9s-9.9-4.1-10.3-8.9H42.4z\"><\/path>\n\t<path class=\"st0\" d=\"M55.9,13.9c0.4-0.9-0.1-1.9-1-2.3c-0.9-0.4-1.9,0.1-2.3,1c-0.1,0.3-0.1,0.7-0.1,1c-0.2,0.1-0.4,0.1-0.5,0.2   c-2.4,1-4.1,1.7-6.4,1.6c-0.5-2.2-0.8-5-0.8-8.3c0.7-0.2,1.2-0.7,1.5-1.4c0.5-1.2-0.1-2.6-1.4-3.1c-1.2-0.5-2.6,0.1-3.1,1.4   c-0.3,0.7-0.2,1.4,0.2,2c-2.2,2.5-4.3,4.4-6.1,5.6c-1.7-1.5-2.5-3.1-3.6-5.4c-0.1-0.2-0.2-0.3-0.3-0.5c0.3-0.2,0.5-0.5,0.6-0.8   C33,4,32.5,3,31.6,2.6c-0.9-0.4-1.9,0.1-2.3,1c-0.3,0.7-0.1,1.5,0.5,2c-0.1,0.2-0.1,0.3-0.1,0.5c0,3.6-0.6,7.2-1.5,10.4l-0.5,1.5   c-0.2,0.4,0,0-0.2,0.4c-0.7,0-1.5,0.4-1.8,1.1c-0.4,0.9,0.1,1.9,1,2.3l18.8,7.2c0.9,0.4,1.9-0.1,2.3-1c0.3-0.7,0-1.5-0.5-2   c0.1-0.4,0,0,0.1-0.4l0.6-1.4c1.4-3,3.5-6.1,5.8-8.8c0.1-0.1,0.2-0.3,0.3-0.5C54.9,15,55.6,14.6,55.9,13.9L55.9,13.9z M44.5,3.8   c0.6,0.2,0.9,0.9,0.7,1.5C45,5.9,44.3,6.2,43.7,6C43.1,5.7,42.8,5,43,4.4C43.2,3.8,43.9,3.5,44.5,3.8 M31.2,3.7   c0.3,0.1,0.5,0.5,0.3,0.8c-0.1,0.3-0.5,0.5-0.8,0.3c-0.3-0.1-0.5-0.5-0.3-0.8C30.5,3.8,30.9,3.6,31.2,3.7 M46,28l-18.8-7.2   c-0.3-0.1-0.5-0.5-0.3-0.8c0.1-0.3,0.5-0.5,0.8-0.3l18.8,7.2c0.3,0.1,0.5,0.5,0.3,0.8C46.7,28,46.3,28.1,46,28 M30.4,17.4   c0.7-2.2,1.1-4.5,1.4-6.9c0.8,1.3,1.8,2.5,3.3,3.6c0.4,0.3,0.9,0.3,1.3,0.1c1.9-1.2,3.9-2.9,6-5.1c0.1,3.1,0.4,5.7,1.1,7.8   c0.1,0.5,0.5,0.8,1,0.9c1.9,0.2,3.4,0,4.9-0.5c-1.4,2-2.6,4-3.6,6.1l-0.6,1.4c-0.1,0.4,0,0-0.1,0.3l0,0l-15.4-5.9   c0.2-0.4,0,0.1,0.2-0.3L30.4,17.4z M54,13.8c-0.3-0.1-0.5-0.5-0.3-0.8c0.1-0.3,0.5-0.5,0.8-0.3c0.3,0.1,0.5,0.5,0.3,0.8   C54.7,13.7,54.3,13.9,54,13.8\"><\/path>\n\t<path class=\"st0\" d=\"M37.3,19.3c-0.1,0.3-0.5,0.5-0.8,0.3c-0.3-0.1-0.5-0.5-0.3-0.8c0.1-0.3,0.5-0.5,0.8-0.3S37.4,19,37.3,19.3\"><\/path>\n\t<path class=\"st0\" d=\"M40.6,20.6c-0.1,0.3-0.5,0.5-0.8,0.3c-0.3-0.1-0.5-0.5-0.3-0.8c0.1-0.3,0.5-0.5,0.8-0.3S40.7,20.3,40.6,20.6\"><\/path>\n\t<path class=\"st0\" d=\"M43.9,21.8c-0.1,0.3-0.5,0.5-0.8,0.3c-0.3-0.1-0.5-0.5-0.3-0.8c0.1-0.3,0.5-0.5,0.8-0.3   C43.9,21.2,44.1,21.5,43.9,21.8\"><\/path>\n\t<path class=\"st0\" d=\"M34,18c-0.1,0.3-0.5,0.5-0.8,0.3c-0.3-0.1-0.5-0.5-0.3-0.8c0.1-0.3,0.5-0.5,0.8-0.3C33.9,17.4,34.1,17.7,34,18   \"><\/path>\n\t<path class=\"st0\" d=\"M39.9,15.8c-0.6-0.2-1.3,0.1-1.5,0.7c-0.2,0.6,0.1,1.3,0.7,1.5c0.6,0.2,1.3-0.1,1.5-0.7   C40.8,16.8,40.5,16.1,39.9,15.8\"><\/path>\n<\/g>\n<\/svg>",
+            "heading": "100% Satisfaction Guarantee",
+            "text": "",
+            "block_link": "shopify:\/\/pages\/100-satisfaction-guarantee"
+          }
+        },
+        "166131524913af15ea-1": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" version=\"1.1\" id=\"Laag_1\" x=\"0px\" y=\"0px\" viewbox=\"0 0 65.2 60.8\" style=\"enable-background:new 0 0 65.2 60.8;\" xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\" xml:space=\"preserve\">\n<style type=\"text\/css\">\n\t.st0{fill:#3C3C3B;}\n<\/style>\n<g>\n\t<path class=\"st0\" d=\"M37.9,20.6c-1.6,0-3,1.3-3,3c0,1.6,1.3,3,3,3c1.6,0,3-1.3,3-3C40.8,21.9,39.5,20.6,37.9,20.6 M37.9,25   c-0.8,0-1.5-0.7-1.5-1.5c0-0.8,0.7-1.5,1.5-1.5s1.5,0.7,1.5,1.5C39.4,24.3,38.7,25,37.9,25\"><\/path>\n\t<path class=\"st0\" d=\"M51,31.2l-4.8-6.4l-0.9-3c0-0.1-0.1-0.1-0.1-0.2v-2.5c0-1.6-1.3-3-3-3H18.7c-1.6,0-3,1.3-3,3v8.9   c0,1.6,1.3,3,3,3h0.5l2.5,8.3c0.1,0.3,0.4,0.5,0.7,0.5c0.1,0,0.1,0,0.2,0l4.3-1.3l5.2,6.9c0.1,0.2,0.4,0.3,0.6,0.3   c0.2,0,0.3,0,0.4-0.2l17.7-13.3C51.2,32,51.3,31.5,51,31.2 M18.7,19.1h23.6v8.9H18.7V19.1z M20.8,30.9h21.6c1.6,0,3-1.3,3-3v-1.2   l1.3,4.4l-23.7,7L20.8,30.9z M32.9,43.9L28.4,38l19.2-5.7c0.2-0.1,0.3-0.2,0.4-0.4c0.1-0.2,0.1-0.4,0.1-0.6l-0.8-2.5l2,2.6   L32.9,43.9z\"><\/path>\n<\/g>\n<\/svg>",
+            "heading": "20 Free Samples",
+            "text": "",
+            "block_link": "shopify:\/\/collections\/colour-samples"
+          }
+        },
+        "166131524913af15ea-2": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" version=\"1.1\" id=\"Laag_1\" x=\"0px\" y=\"0px\" viewbox=\"0 0 65.2 60.8\" style=\"enable-background:new 0 0 65.2 60.8;\" xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\" xml:space=\"preserve\">\n<style type=\"text\/css\">\n\t.st0{fill:#3C3C3B;}\n<\/style>\n<path class=\"st0\" d=\"M49.1,23.4c-0.4-0.2-0.8-0.2-1.2,0l-6.3,4.1v-3.2c0-1.9-1.5-3.4-3.4-3.4H20.7c-1.9,0-3.4,1.5-3.4,3.4v13.1  c0,1.9,1.5,3.4,3.4,3.4h17.6c1.9,0,3.4-1.5,3.4-3.4v-3.2l6.3,4.1c0.2,0.1,0.4,0.2,0.6,0.2c0.2,0,0.4,0,0.5-0.1  c0.4-0.2,0.6-0.6,0.6-1V24.4C49.7,24,49.5,23.6,49.1,23.4z M39,37.4c0,0.4-0.3,0.7-0.7,0.7H20.7c-0.4,0-0.7-0.3-0.7-0.7V24.4  c0-0.4,0.3-0.7,0.7-0.7h17.6c0.4,0,0.7,0.3,0.7,0.7V37.4z M47.4,35.2l-5.7-3.8v-1.2l5.7-3.8V35.2z\"><\/path>\n<\/svg>",
+            "heading": "Free Video Consult",
+            "text": "",
+            "block_link": "shopify:\/\/pages\/book-consultation"
+          }
+        },
+        "2069abba-afd3-45be-b3db-8a0dbc0282b5": {
+          "type": "icon",
+          "disabled": true,
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg width=\"80\" height=\"80\" viewbox=\"0 0 80 80\" fill=\"none\" xmlns=\"http:\/\/www.w3.org\/2000\/svg\">\n<rect x=\"21\" y=\"49\" width=\"39.617\" height=\"12.9186\" rx=\"3\" transform=\"rotate(-45 21 49)\" stroke=\"#343133\" stroke-width=\"2\"><\/rect>\n<path d=\"M24.9584 45.0416L29.8303 49.9135M29.8303 40.1697L34.7023 45.0416M34.7023 35.2978L39.5742 40.1697M39.5742 30.4259L44.4461 35.2978M44.4461 25.554L49.318 30.4259M27.3944 42.6057L30.4393 45.6506M32.2663 37.7338L35.3112 40.7787M37.1382 32.8619L40.1831 35.9068M42.0101 27.9899L45.0551 31.0349\" stroke=\"#343133\"><\/path>\n<\/svg>",
+            "heading": "Free Measure Insurance",
+            "text": "",
+            "block_link": "shopify:\/\/pages\/veneta-measure-insurance"
+          }
+        }
+      },
+      "block_order": [
+        "166131524913af15ea-0",
+        "166131524913af15ea-1",
+        "166131524913af15ea-2",
+        "2069abba-afd3-45be-b3db-8a0dbc0282b5"
+      ],
+      "settings": {
+        "class_name": "",
+        "heading": "",
+        "description": "",
+        "text_alignment": "center",
+        "icon_position": "top",
+        "icon_size": "large",
+        "heading_size": "large",
+        "mobile_swipe": true,
+        "color_bg": "#f0f0f0",
+        "color_heading": "#103a3a",
+        "color_text": "#103a3a",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "how-to-install-faq-section": {
+      "type": "how-to-install-faq-section",
+      "blocks": {
+        "edfd16c8-87b0-4599-8169-bb3dd7db1708": {
+          "type": "faq-accordion",
+          "settings": {
+            "faq_questions": "<p>What are Plantation Shutters?<\/p>",
+            "faq_answers": "<p>They’re a popular window treatment that feature distinctive wide louvres or slats. Our shutters are all manufactured with TecWood. This premium material features a veneer, which mimics hardwood and provides additional durability. Our interactive website allows you to pick from a variety of styles and colours to suit your specific decor. They make for an attractive, and functional addition to any home.<\/p>"
+          }
+        },
+        "97e236c1-7fd3-42cc-924f-4da3a8cf457c": {
+          "type": "faq-accordion",
+          "settings": {
+            "faq_questions": "<p>What are the benefits of plantation shutters?<\/p>",
+            "faq_answers": "<p>Like most other blinds and shutters, indoor shutters are used to control the amount of light and air that enters a room. They are also helpful with providing additional privacy and security. Our website furthermore allows you to order window treatments which are made to measure. This way, your shutters will arrive perfectly fitted to your specific window. <\/p>"
+          }
+        },
+        "f5904ba7-3c19-4449-9a05-68924304ef69": {
+          "type": "faq-accordion",
+          "settings": {
+            "faq_questions": "<p>Do internal window shutters keep the heat out?<\/p>",
+            "faq_answers": "<p>Shutters are becoming increasingly popular due to their rustic aesthetic appeal, but can also provide great protection from the sun's harmful UV rays. They are also an effective way to keep heat out of a home or building if they are properly installed. When shut, the frame and louvres prevent warmer air from the window covering’s exterior from entering the room.<\/p>"
+          }
+        },
+        "f4251032-3ecc-4ce9-b305-8a1dfdb8cc13": {
+          "type": "faq-accordion",
+          "settings": {
+            "faq_questions": "<p>How wide can shutter blinds be?<\/p>",
+            "faq_answers": "<p>At Veneta, our range of shutters that feature a single panel can reach a maximum span of 960mm in width, and bi-fold panels can reach a maximum span of 600mm in width; with options to include multiple panels in the overall design. Our shutters with 4 bi-folded panels can reach a max overall width of 2,200mm. However, if you add in “T” posts, you can achieve an overall width of up to 3,760mm with 4 panels. Furthermore, our shutter blinds also have louvres coming in two sizes, 76mm and 89mm. Larger louvres generally provide a better view of the exterior. Although, they may look disproportionate and jarring on smaller windows.<\/p>"
+          }
+        },
+        "bba3fdd1-8fb9-4f38-8b2a-b0141928ea52": {
+          "type": "faq-accordion",
+          "settings": {
+            "faq_questions": "<p>How to select the right frame for shutter blinds?<\/p>",
+            "faq_answers": "<p>At Veneta, we offer two different frames to choose from when ordering your personalised shutters; the Reveal Fit and Face Fit frames. Reveal Fit frames sit within the reveal of your window. The reveal is the term used to describe the section of your frame adjacent to the window. If your reveal lacks sufficient depth to install your frame, you may be required to order a Face Fit frame. These are generally mounted onto the architrave of your window. If you have the depth to accommodate a Reveal Fit, you have the option to choose between either frames based on your stylistic preferences. <\/p>"
+          }
+        },
+        "ebc65431-96da-4335-810b-dfae240271b8": {
+          "type": "faq-accordion",
+          "settings": {
+            "faq_questions": "<p>Do plantation shutters come in different colours?<\/p>",
+            "faq_answers": "<p>They do indeed come in a range of colours. Our shutters are available in three hues: pure white, silk white, and pearl. To inspect these options, please see our <a href=\"https:\/\/venetablinds.com.au\/collections\/colour-samples\" target=\"_blank\" title=\"https:\/\/venetablinds.com.au\/collections\/colour-samples\">Colour Samples<\/a> page.<\/p>"
+          }
+        },
+        "fbd595b3-98eb-4d26-b45c-cb06fefa75bb": {
+          "type": "faq-accordion",
+          "settings": {
+            "faq_questions": "<p>How to open and close plantation shutters?<\/p>",
+            "faq_answers": "<p>There are two ways to operate our custom plantation shutters; we offer Control Bar and Clear View controllers. <br\/><\/p><ul><li>Control Bars are attached to the front of the louvres, and are adjusted to operate all louvres simultaneously. Control Bars feature a traditional operating style.<\/li><\/ul><p><\/p><ul><li>Clear View controllers feature a hidden gear system that allows you to tilt one louvre by hand to adjust all louvres. Clear View controllers remove all obstructions from the shutter, which improves your view when the louvres are open.<\/li><\/ul>"
+          }
+        },
+        "ae060c9d-106d-49e4-b30a-0e9aeb6c9c74": {
+          "type": "faq-accordion",
+          "settings": {
+            "faq_questions": "<p>What is the best way to clean shutters?<\/p>",
+            "faq_answers": "<p>One additional benefit of owning louvre shutters is that they’re relatively easy to clean and maintain. To clean your shutters, simply use a duster to sweep away any dust or detritus that has accumulated on your louvres. The frame of your window may also be wiped down with a damp rag. From time to time, you may furthermore want to check the frame for rust.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "edfd16c8-87b0-4599-8169-bb3dd7db1708",
+        "97e236c1-7fd3-42cc-924f-4da3a8cf457c",
+        "f5904ba7-3c19-4449-9a05-68924304ef69",
+        "f4251032-3ecc-4ce9-b305-8a1dfdb8cc13",
+        "bba3fdd1-8fb9-4f38-8b2a-b0141928ea52",
+        "ebc65431-96da-4335-810b-dfae240271b8",
+        "fbd595b3-98eb-4d26-b45c-cb06fefa75bb",
+        "ae060c9d-106d-49e4-b30a-0e9aeb6c9c74"
+      ],
+      "settings": {
+        "main_title": "Have any questions?",
+        "sub_title": "We're here to guide you to our products"
+      }
+    }
+  },
+  "order": [
+    "16479477632637c9a7",
+    "166149921468298dde",
+    "7ea06e44-7675-4469-a275-ad8f87db6f64",
+    "16629552975405cd5c",
+    "166151115714eb06e2",
+    "16618585308f993a3c",
+    "166150486279beafd1",
+    "9a85ad98-3b0e-4a92-9832-caba6dba551e",
+    "1661333812b9a5407e",
+    "4762268d-1fc5-465e-8921-3465887e4ab3",
+    "17450580416e140b07",
+    "d949a903-0de4-4d75-b911-60ba9be7b7b0",
+    "16613191338b0f7662",
+    "931c5ae9-39a1-487d-9af0-951a6103b394",
+    "166132132844d089ca",
+    "cc49feea-5423-43aa-b56b-c029a868080a",
+    "0f1c3d19-49a8-49a3-ad28-39f5781d265b",
+    "1661315249fbd75939",
+    "how-to-install-faq-section"
+  ]
+}

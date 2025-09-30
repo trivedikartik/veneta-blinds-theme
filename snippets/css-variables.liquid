@@ -1,0 +1,177 @@
+{%- style -%}
+/* @font-face {
+    font-family: 'SofiaPro';
+    src: url({{ 'SofiaPro-Bold.eot' | asset_url }});
+    src: url({{ 'SofiaPro-Bold.eot?#iefix' | asset_url }}) format('embedded-opentype'),
+        url({{ 'SofiaPro-Bold.woff2' | asset_url }}) format('woff2'),
+        url({{ 'SofiaPro-Bold.woff' | asset_url }}) format('woff'),
+        url({{ 'SofiaPro-Bold.ttf' | asset_url }}) format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SofiaPro';
+    src: url({{ 'SofiaProSoftRegular.eot' | asset_url }});
+    src: url({{ 'SofiaProSoftRegular.eot?#iefix' | asset_url }}) format('embedded-opentype'),
+        url({{ 'SofiaProSoftRegular.woff2' | asset_url }}) format('woff2'),
+        url({{ 'SofiaProSoftRegular.woff' | asset_url }}) format('woff'),
+        url({{ 'SofiaProSoftRegular.ttf' | asset_url }}) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+} */
+
+@font-face {
+    font-family: 'Titillium Web';
+    src: url('https://cdn.shopify.com/s/files/1/0283/1053/6227/files/TitilliumWeb-Bold.eot?v=1692783573');
+    src: url('https://cdn.shopify.com/s/files/1/0283/1053/6227/files/TitilliumWeb-Bold.eot?v=1692783573?#iefix') format('embedded-opentype'),
+        url('https://cdn.shopify.com/s/files/1/0283/1053/6227/files/TitilliumWeb-Bold.woff2?v=1692783731') format('woff2'),
+        url('https://cdn.shopify.com/s/files/1/0283/1053/6227/files/TitilliumWeb-Bold.woff?v=1692783721') format('woff'),
+        url('https://cdn.shopify.com/s/files/1/0283/1053/6227/files/TitilliumWeb-Bold.ttf?v=1692783721') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Titillium Web';
+    src: url('https://cdn.shopify.com/s/files/1/0283/1053/6227/files/TitilliumWeb-Regular.eot?v=1692783941');
+    src: url('https://cdn.shopify.com/s/files/1/0283/1053/6227/files/TitilliumWeb-Regular.eot?v=1692783941?#iefix') format('embedded-opentype'),
+        url('https://cdn.shopify.com/s/files/1/0283/1053/6227/files/TitilliumWeb-Regular.woff2?v=1692783942') format('woff2'),
+        url('https://cdn.shopify.com/s/files/1/0283/1053/6227/files/TitilliumWeb-Regular.woff?v=1692783942') format('woff'),
+        url('https://cdn.shopify.com/s/files/1/0283/1053/6227/files/TitilliumWeb-Regular.ttf?v=1692783942') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Titillium Web';
+    src: url('https://cdn.shopify.com/s/files/1/0283/1053/6227/files/TitilliumWeb-SemiBold.eot?v=1692786785');
+    src: url('https://cdn.shopify.com/s/files/1/0283/1053/6227/files/TitilliumWeb-SemiBold.eot?v=1692786785?#iefix') format('embedded-opentype'),
+        url('https://cdn.shopify.com/s/files/1/0283/1053/6227/files/TitilliumWeb-SemiBold.woff2?v=1692786785') format('woff2'),
+        url('https://cdn.shopify.com/s/files/1/0283/1053/6227/files/TitilliumWeb-SemiBold.woff?v=1692786785') format('woff'),
+        url('https://cdn.shopify.com/s/files/1/0283/1053/6227/files/TitilliumWeb-SemiBold.ttf?v=1692786785') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --bs-p-color: #333333;
+    --bs-s-color: #F0F1F4;
+    --bs-t-color: #F7F4FA;
+
+    --bs-p-dark-color: #202F53;
+    --bs-s-dark-color: #F2F2F2;
+    --bs-t-dark-color: #D9D9D9;
+    --bs-yellow: #ffd900;
+
+    --bs-p-light-color: #F6F8FA;
+    --bs-s-light-color: #ECECEC;
+    --bs-t-light-color: #5B6477;
+
+    --bs-p-30-color: #F2F2F2;
+    --bs-p-40-color: #8991A3;
+  
+    --bs-bg: #FFFFFF;
+    --bs-s-bg: #C4C4C4;
+
+    --bs-text: #333333;
+    --bs-s-text: #333333;
+    --bs-t-text: #FFFFFF;
+    --color-black: #242424;
+    
+    --count-color: #6A5C0C;
+
+    --slid-nav-color: #DEDEDD;
+  
+    --bs-border: #ffd900;
+    --bs-s-border: #D0D6E5;
+  
+    --bs-font: 'Titillium Web';
+	--bs-font-weight: 400;
+	--bs-font-style: normal;
+
+    --heading-font: 'Titillium Web';
+	--heading-font-weight: 600;
+	--heading-font-style: normal;
+  
+    --weight-regular: 400;
+    --weight-medium: 500;
+    --weight-semibold: 600;
+    --weight-bold: 600;
+
+    --bs-h1: 40px;
+    --bs-h2: 34px;
+    --bs-h3: 28px;
+    --bs-h4: 25px;
+    --bs-h5: 21px;
+    --bs-h6: 18px;
+
+    --bs-xs-font-size: 12px;
+	--bs-sm-font-size: 14px;
+	--bs-md-font-size: 16px;
+
+    --bs-btn-size: 20px;
+	--bs-sm-btn-size: 14px;
+	--bs-xs-btn-size: 12px;
+
+    --bs-btn-small: 232px;
+	--bs-btn-medium: 278px;
+	--bs-btn-large: 283px;
+  
+    --bs-btn-font-weight: 600;
+
+    --bs-p-btn-bg: #FFD900;
+	--bs-p-btn-border: #FFD900;
+	--bs-p-btn-text: #333333;
+
+    --bs-p-btn-bg-hover: #333333;
+	--bs-p-btn-border-hover: #333333;
+	--bs-p-btn-text-hover: #ffffff;
+
+    --bs-s-btn-bg: #333333;
+	--bs-s-btn-border: #333333;
+	--bs-s-btn-text: #ffffff;
+
+    --bs-s-btn-bg-hover: #FBD402;
+	--bs-s-btn-border-hover: #26375F;
+	--bs-s-btn-text-hover: #26375F;
+
+    --bs-p-navy-btn-bg: #FFD900;
+    --bs-p-navy-btn-border: #FFD900;
+    --bs-p-navy-btn-text: #333333;
+
+    --bs-p-yellow-btn-bg: #ffd900;
+    --bs-p-yellow-btn-border: #ffd900;
+    --bs-p-yellow-btn-text: #FFFFFF;
+
+    --bs-p-white-btn-bg: #FFFFFF;
+    --bs-p-white-btn-border: #ffd900;
+    --bs-p-white-btn-text: #26375F;
+  
+    --bs-small-radius: 3px;
+    --bs-regular-radius: 6px;
+    --bs-medium-radius: 10px;
+    --bs-pill-radius: 3px;
+    --bs-rounded-radius: 50%;
+
+    --star-color: #FFAB01;
+
+    --scrollbar: #EAEAEA;
+}
+@media (max-width: 767px) {
+  :root {
+    --bs-h1: 32px;
+    --bs-h2: 30px;
+    --bs-h3: 25px;
+    --bs-h4: 20px;
+    --bs-h5: 18px;
+    --bs-h6: 16px;
+  }
+} 
+
+{%- endstyle -%}

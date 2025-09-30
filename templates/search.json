@@ -1,0 +1,31 @@
+{
+  "sections": {
+    "template-header": {
+      "type": "template-header",
+      "settings": {
+        "full_width": false,
+        "overlay_opacity": 30,
+        "display_description": true,
+        "hide_page_title": false
+      }
+    },
+    "main-search": {
+      "type": "main-search",
+      "settings": {
+        "products_per_page": 12,
+        "columns_desktop": 4,
+        "enable_filtering": false,
+        "enable_sorting": false,
+        "image_ratio": "square",
+        "show_image": true,
+        "use_shapes": true,
+        "show_date": true,
+        "show_excerpt": false
+      }
+    }
+  },
+  "order": [
+    "template-header",
+    "main-search"
+  ]
+}

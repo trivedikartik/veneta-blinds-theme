@@ -1,0 +1,12 @@
+{% if product.metafields.accentuate.breadcrumbs != blank %}
+{{ 'breadcrumbs.css' | asset_url | stylesheet_tag }}
+<div class="breadcrumbs-wrapper">
+  <div class="container">
+<scroll-shadow>
+	<nav class="breadcrumbs" aria-label="breadcrumbs">
+	  {{ product.metafields.accentuate.breadcrumbs }}
+	</nav>
+</scroll-shadow>
+  </div>
+</div>
+{% endif %}

@@ -1,0 +1,68 @@
+{% if section.blocks.size > 0 %}
+  <div class="text-with-icons-metafield-wrapper">
+    <div class="container">
+      <div class="pdp-icon-slider swiper" id="pdpTextIconSlider">
+        <div class="text-with-icons__inner swiper-wrapper">
+          {% for block in section.blocks %}
+            <div class="text-with-icons__block swiper-slide">
+              <div class="text-with-icons__icon">
+                {%- if block.settings.icon != blank -%}
+                  <div class="svg_image_block">
+                    {{ block.settings.icon }}
+                  </div>
+                {%- endif -%}
+              </div>
+              <div class="text-with-icons__block-content">
+                {% if block.settings.icon_title != blank %}
+                  <h3>{{ block.settings.icon_title }}</h3>
+                {% endif %}
+                {% if block.settings.icon_content != blank %}
+                  <div class="block-content-wrapper rte">
+                    {{ block.settings.icon_content }}
+                  </div>
+                {% endif %}
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+
+        <div class="swiper-button-prev">{% render 'arrow-left' %}</div>
+        <div class="swiper-button-next">{% render 'arrow-right' %}</div>
+      </div>
+    </div>
+  </div>
+{% endif %}
+{% schema %}
+  {
+    "name": "Advance Text With Icons",
+    "settings": [],
+    "blocks":[
+    {
+      "type":"textwithicon",
+      "name":"Text With Icon",
+      "settings":[
+        {
+          "type":"html",
+          "id":"icon",
+          "label":"Icon"
+        },
+        {
+          "type":"text",
+          "id":"icon_title",
+          "label":"Icon Heading"
+        },
+        {
+          "type":"text",
+          "id":"icon_content",
+          "label":"Icon Content"
+        }
+      ]
+    }
+    ],
+    "presets": [
+      {
+        "name": "Advance With Icon Metafield"
+      }
+    ]
+  }
+{% endschema %}

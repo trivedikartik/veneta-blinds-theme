@@ -1,0 +1,218 @@
+   {% if product.metafields.accentuate.specification_section_title != blank %}
+      {% assign section_heading = product.metafields.accentuate.specification_section_title %}
+   {% elsif section.settings.heading != blank %}
+	  {% assign section_heading = section.settings.heading %}
+   {% endif %}
+   {% if product.metafields.accentuate.specification_section_description != blank %}
+      {% assign section_description = product.metafields.accentuate.specification_section_description %}
+   {% elsif section.settings.description != blank %}
+	  {% assign section_description = section.settings.description %}
+   {% endif %}
+
+{% if product.metafields.accentuate.materials_icon_with_content != blank or product.metafields.accentuate.material_option_image != blank or product.metafields.accentuate.material_option_image_title != blank or product.metafields.accentuate.material_option_image_content != blank or product.metafields.accentuate.materials_content != blank or product.metafields.accentuate.material_option_button_link != blank or product.metafields.accentuate.cell_size_icon_with_content != blank or product.metafields.accentuate.cell_size_image != blank or product.metafields.accentuate.cell_size_image_title != blank or product.metafields.accentuate.cell_size_image_content != blank or product.metafields.accentuate.cell_size_content != blank or product.metafields.accentuate.cell_size_option_button_link != blank or product.metafields.accentuate.drive_control_icon_with_conten != blank or product.metafields.accentuate.drive_control_specification_co != blank or product.metafields.accentuate.drive_control_specification_ta != blank %}
+<section class="specification-metafield-wrapper">
+  <div class="container">
+    {% render 'section-header', section_heading: section_heading, section_description: section_description %}
+    <div class="specification-wrapper">
+	    <div class="specification-tab-wrapper">
+        <ul class="specification-tab">
+          {% if product.metafields.accentuate.materials_icon_with_content != blank or product.metafields.accentuate.materials_content != blank %}
+            <li class="btn-wrapper material-option active">
+              <div class="button">Material options</div>
+            </li>
+          {% endif %}
+          {% if product.metafields.accentuate.cell_size_icon_with_content != blank or product.metafields.accentuate.cell_size_content != blank %}
+            <li class="btn-wrapper cell-size {% if product.metafields.accentuate.materials_icon_with_content == blank and product.metafields.accentuate.materials_content == blank %}active{% endif %}">
+              <div class="button">Cell Size options</div>
+            </li>
+          {% endif %}
+          {% if product.metafields.accentuate.drive_control_icon_with_conten != blank or product.metafields.accentuate.drive_control_specification_co != blank or product.metafields.accentuate.drive_control_specification_ta != blank %}
+            <li class="btn-wrapper drive-control {% if product.metafields.accentuate.materials_icon_with_content == blank and product.metafields.accentuate.materials_content == blank and product.metafields.accentuate.cell_size_icon_with_content == blank and product.metafields.accentuate.cell_size_content == blank %}active{% endif %}">
+              <div class="button">Drive Control options</div>
+            </li>
+          {% endif %}
+        </ul>
+	    </div>
+
+      {% if product.metafields.accentuate.materials_icon_with_content != blank or product.metafields.accentuate.materials_content != blank %}
+        <div class="specification-detail-wrapper specification-material-option active">
+		      <div class="specifications">
+            {% if product.metafields.accentuate.materials_icon_with_content != blank %}
+			        <div class="specifications-icon-wrapper">
+				        <h5>{{ 'Material' | capitalize }}</h5>
+				        <div class="material-icon-block-wrapper">
+                  {% for icon_value in product.metafields.accentuate.materials_icon_with_content %}
+                    <div class="material-wrapper icon-value-wrapper-{{ forloop.index }}">
+        				      {{ icon_value }}
+                    </div>
+                  {% endfor %}
+				        </div>
+			        </div>
+            {% endif %}
+            {% if product.metafields.accentuate.materials_icon_with_content.size > 0 %}
+              {% for materials_content in product.metafields.accentuate.materials_icon_with_content  %}
+                <div class="material-icon-detail material-wrapper icon-detail-wrapper-{{ forloop.index }}">
+			            <div class="material-icon-detail-wrapper">
+                    {% if product.metafields.accentuate.material_option_image[forloop.index0] != blank or product.metafields.accentuate.material_option_image_title[forloop.index0] != blank or product.metafields.accentuate.material_option_image_content[forloop.index0] != blank %}
+				              <div class="detail-heading-img">
+                        {% if product.metafields.accentuate.material_option_image[forloop.index0] != blank %}
+                          <img src="{{ product.metafields.accentuate.material_option_image[forloop.index0] }}" alt="{{ product.metafields.accentuate.material_option_image[forloop.index0].alt }}">
+                        {% endif %}
+                        <div class="detail-heading-wrapper">
+                          {% if product.metafields.accentuate.material_option_image_title[forloop.index0] != blank %}
+                            <h5>{{ product.metafields.accentuate.material_option_image_title[forloop.index0] }}</h5>
+                          {% endif %}
+                          {% if product.metafields.accentuate.material_option_image_content[forloop.index0] != blank %}
+                            <div class="detail-heading">{{ product.metafields.accentuate.material_option_image_content[forloop.index0] }}</div>
+                          {% endif %}
+                        </div>
+                      </div>
+                    {% endif %}
+                    {% if product.metafields.accentuate.materials_content[forloop.index0] != blank %}
+    				          <div class="detail-content">
+                        {{ product.metafields.accentuate.materials_content[forloop.index0] }}
+                      </div>
+                    {% endif %}
+                    {% if product.metafields.accentuate.material_option_button_link[forloop.index0] != blank %}
+                      <div class="specification-section-btn">
+                        <a href="{{ product.metafields.accentuate.material_option_button_link[forloop.index0] }}" class="btn  btn--primary">
+                          <span>{{ 'Design & Order' }}</span>
+                        </a>
+                      </div>
+                    {% endif %}
+			            </div>
+                </div>
+              {% endfor %}
+            {% endif %}
+		      </div>
+	      </div>
+    {% endif %}
+
+    {% if product.metafields.accentuate.cell_size_icon_with_content != blank or product.metafields.accentuate.cell_size_content != blank %}
+      <div class="specification-detail-wrapper specification-cell-size-option {% if product.metafields.accentuate.materials_icon_with_content == blank and product.metafields.accentuate.materials_content == blank %}active{% endif %}">
+		    <div class="specifications">
+          {% if product.metafields.accentuate.cell_size_icon_with_content != blank %}
+			      <div class="specifications-icon-wrapper">
+				      <h5>{{ 'cell size' | capitalize }}</h5>
+				      <div class="material-icon-block-wrapper">
+                {% for icon_value in product.metafields.accentuate.cell_size_icon_with_content  %}
+                  <div class="cell-wrapper icon-value-wrapper-{{ forloop.index }}">
+        				    {{ icon_value }}
+                  </div>
+                {% endfor %}
+				      </div>
+			      </div>
+          {% endif %}
+          {% if product.metafields.accentuate.cell_size_icon_with_content.size > 0 %}
+            {% for cell_size_content in product.metafields.accentuate.cell_size_icon_with_content %}
+              <div class="material-icon-detail cell-wrapper icon-detail-wrapper-{{ forloop.index }}">
+    			      <div class="material-icon-detail-wrapper">
+                  {% if product.metafields.accentuate.cell_size_image[forloop.index0] != blank or product.metafields.accentuate.cell_size_image_title[forloop.index0] != blank or product.metafields.accentuate.cell_size_image_content[forloop.index0] %}
+                    <div class="detail-heading-img">
+                      {% if product.metafields.accentuate.cell_size_image[forloop.index0] != blank %}
+                        <img src="{{ product.metafields.accentuate.cell_size_image[forloop.index0] }}" alt="{{ product.metafields.accentuate.cell_size_image[forloop.index0].alt }}">
+                      {% endif %}
+                      <div class="detail-heading-wrapper">
+                        {% if product.metafields.accentuate.cell_size_image_title[forloop.index0] != blank %}
+                          <h5>{{ product.metafields.accentuate.cell_size_image_title[forloop.index0] }}</h5>
+                        {% endif %}
+                        {% if product.metafields.accentuate.cell_size_image_content[forloop.index0] != blank %}
+                          <div class="detail-heading">{{ product.metafields.accentuate.cell_size_image_content[forloop.index0] }}</div>
+                        {% endif %}
+                      </div>
+                    </div>
+                  {% endif %}
+                  {% if product.metafields.accentuate.cell_size_content[forloop.index0] != blank %}
+        			      <div class="detail-content">
+                        {{ product.metafields.accentuate.cell_size_content[forloop.index0] }}
+                    </div>
+                  {% endif %}
+                  {% if product.metafields.accentuate.cell_size_option_button_link[forloop.index0] != blank %}
+                    <div class="specification-section-btn">
+                        <a href="{{ product.metafields.accentuate.cell_size_option_button_link[forloop.index0] }}" class="btn  btn--primary">
+                            <span>{{ 'Design & Order' }}</span>
+                        </a>
+                    </div>
+                  {% endif %}
+    			      </div>
+              </div>
+            {% endfor %}
+          {% endif %}
+		    </div>
+	    </div>
+    {% endif %}
+
+    {% if product.metafields.accentuate.drive_control_icon_with_conten != blank or product.metafields.accentuate.drive_control_specification_co != blank or product.metafields.accentuate.drive_control_specification_ta != blank %}
+	    <div class="specification-detail-wrapper specification-drive-controller-option {% if product.metafields.accentuate.materials_icon_with_content == blank and product.metafields.accentuate.materials_content == blank and product.metafields.accentuate.cell_size_icon_with_content == blank and product.metafields.accentuate.cell_size_content == blank %}active{% endif %}">
+		  <div class="specifications">
+        {% if product.metafields.accentuate.drive_control_icon_with_conten != blank %}
+			    <div class="specifications-icon-wrapper">
+				    <h5>{{ 'Specifications' | capitalize }}</h5>
+				    <div class="material-icon-block-wrapper">
+              {% for icon_value in product.metafields.accentuate.drive_control_icon_with_conten  %}
+                <div class="drive-wrapper icon-value-wrapper-{{ forloop.index }}">
+        			    {{ icon_value }}
+                </div>
+              {% endfor %}
+				    </div>
+			    </div>
+        {% endif %}
+        {% if product.metafields.accentuate.drive_control_specification_co != blank %}
+			    <div class="material-icon-detail">
+				    <h5>Points to note</h5>
+				    <div class="detail-content">
+              {% for content in product.metafields.accentuate.drive_control_specification_co %} 
+                <div class="drive-wrapper icon-detail-wrapper-{{ forloop.index }}">
+                  {{ content }}
+                </div>
+              {% endfor %}
+            </div>
+			    </div>
+        {% endif %}
+      {% if product.metafields.accentuate.drive_control_options_button_link != blank %}
+               <div class="specification-section-btn">
+                        <a href="{{ product.metafields.accentuate.drive_control_options_button_link }}" class="btn  btn--primary">
+                            <span>{{ 'Design & Order' }}</span>
+                        </a>
+                    </div>
+                  {% endif %}
+		  </div>
+
+		  <div class="material-detail-table ">
+      {% for table in product.metafields.accentuate.drive_control_specification_ta  %}
+        <div class="drive-wrapper icon-table-wrapper-{{ forloop.index }}">
+			    {{ table }}
+        </div>
+      {% endfor %}
+		  </div>
+	    </div>
+    {% endif %}
+  </div>
+</div>
+</section>
+{% endif %}
+
+{% schema %}
+  {
+    "name": "Specification Metafield",
+    "settings": [
+      {
+		"type": "text",
+		"id": "heading",
+		"label": "Heading",
+		"default": "Gallery"
+	  },
+	  {
+		"type": "richtext",
+		"id": "description",
+		"label": "Description",
+		"default": "<p>Add a short description for your gallery</p>"
+	  }
+    ],
+    "presets":[
+      {
+        "name":"Specification Metafield"
+      }
+    ]
+  }
+{% endschema %}

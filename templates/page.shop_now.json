@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "shop-now-page": {
+      "type": "shop-now-page",
+      "settings": {}
+    }
+  },
+  "order": [
+    "shop-now-page"
+  ]
+}

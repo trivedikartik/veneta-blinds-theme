@@ -1,0 +1,25 @@
+{% if section.settings.custom_html != blank %}
+  <div class="container">
+    {{ section.settings.custom_html }}
+  </div>
+{% endif %}
+{% schema %}
+{
+  "name": "Custom HTML",
+  "tag": "section",
+  "class": "spaced-section",
+  "settings": [
+    {
+      "type": "html",
+      "id": "custom_html",
+      "label": "Custom HTML",
+      "info": "Add html content to diplay,"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom HTML"
+    }
+  ]
+}
+{% endschema %}

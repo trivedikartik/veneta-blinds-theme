@@ -1,0 +1,107 @@
+{
+  "sections": {
+    "ae450aeb-b0f6-4936-8531-343301237c36": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "823b0344-3dbb-4ff1-8a39-540978b1beda": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Colour Samples",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "823b0344-3dbb-4ff1-8a39-540978b1beda"
+      ],
+      "settings": {
+        "custom-class": "",
+        "image": "shopify:\/\/shop_images\/SEP_New_Season_Sample_Order_pg_Banner_4922x1171px.png",
+        "desktop_height": "desktop-height-450",
+        "mobile_height": "mobile-height-auto",
+        "content_position": "bottom-left",
+        "text_alignment": "center",
+        "parallax_img": true,
+        "full_width": true,
+        "overlay_opacity": 0,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true,
+        "Enable-banner-scrolling-bottom-section": false,
+        "Banner-scrolling-bottom-section-id": ""
+      }
+    },
+    "1660280173753a6234": {
+      "type": "rich-text",
+      "blocks": {
+        "16602801735961fd11-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Order free colour samples",
+            "size": "h2"
+          }
+        },
+        "16602801735961fd11-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Rather than providing small colour swatches, Veneta provides the actual colour sample cuttings of the final product material, so you can choose the perfect window decoration for your home. <\/p><p>Select up to <strong>20 FREE colour<\/strong> samples to be shipped Express post to your door within 2-3 business days, for most areas Australia wide.<\/p><p><strong>All Veneta window decorations are covered by our <\/strong><a href=\"https:\/\/venetablinds.com.au\/pages\/100-satisfaction-guarantee\" title=\"https:\/\/venetablinds.com.au\/pages\/100-satisfaction-guarantee\"><strong>100% Satisfaction Guarantee<\/strong><\/a><strong> and have an unbeatable 8 Year Warranty.<\/strong><\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "16602801735961fd11-1",
+        "16602801735961fd11-2"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "custom_html_FbeWYf": {
+      "type": "custom-html",
+      "custom_css": [
+        "{padding-block: 5px;}",
+        " {background-color: #ffffff;}"
+      ],
+      "name": "Custom HTML",
+      "settings": {
+        "custom_html": "<div style=\"text-align: center;\">\n<a href=\"https:\/\/venetablinds.com.au\/pages\/new-season-new-savings\" style=\"display: inline-block; padding: 10px 55px; background-color: #ffd900; color: #333333; font-size: 18px; text-decoration: none; border-radius: 8px; font-weight: bold; text-align: center;\" target=\"_blank\"> ➮   See Spring Sale details <\/a>\n<\/div>"
+      }
+    },
+    "collection-sample-filter": {
+      "type": "collection-sample-filter",
+      "settings": {}
+    },
+    "collection-sample-products": {
+      "type": "collection-sample-products",
+      "settings": {}
+    },
+    "174469293840f91dc1": {
+      "type": "apps",
+      "blocks": {
+        "attrac_app_block_4AWJq6": {
+          "type": "shopify:\/\/apps\/attrac\/blocks\/app-block\/b783956d-47a9-4434-91ad-4ec960bd74b0",
+          "settings": {
+            "aph_code": "<div style=\"max-width: 500px; margin: 0 auto; text-align: center;\" id=\"aph_embed_wrapper_965045\"><\/div>"
+          }
+        }
+      },
+      "block_order": [
+        "attrac_app_block_4AWJq6"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "ae450aeb-b0f6-4936-8531-343301237c36",
+    "1660280173753a6234",
+    "custom_html_FbeWYf",
+    "collection-sample-filter",
+    "collection-sample-products",
+    "174469293840f91dc1"
+  ]
+}

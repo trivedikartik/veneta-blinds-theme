@@ -1,0 +1,859 @@
+{
+  "sections": {
+    "16479477632637c9a7": {
+      "type": "slideshow",
+      "blocks": {
+        "164794776393e76b8e-0": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/127-Barbarella-Dr-5.jpg",
+            "subheading": "",
+            "heading": "DIY Blinds",
+            "content": "<p>Effortlessly design and install your own premium DIY Blinds. We manufacture your blinds to match your window's specifications, and personal stylistic preferences.<\/p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--primary",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "164794776393e76b8e-0"
+      ],
+      "settings": {
+        "desktop_height": "desktop-height-650",
+        "mobile_height": "mobile-height-500",
+        "content_position": "middle-left",
+        "text_alignment": "left",
+        "content_size": "medium",
+        "full_width": true,
+        "fade": true,
+        "hide_mobile": false,
+        "autoplay": false,
+        "autoplay_length": 5,
+        "overlay_opacity": 0,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "166149921468298dde": {
+      "type": "new-text-with-icons",
+      "blocks": {
+        "16614992141cdd0c6b-0": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" version=\"1.1\" id=\"Layer_1\" x=\"0\" y=\"0\" viewbox=\"0 0 152.3 100.5\" width=\"150\" height=\"100\" xml:space=\"preserve\">\n          <style>\n              #Layer_1 .st0{fill:#fff}#Layer_1 .st1{fill:#dbd8d5}#Layer_1 .st2{fill:#256277}\n          <\/style>\n          <g id=\"Group_1051\" transform=\"translate(-72 -156)\">\n              <g id=\"Honeycomb_-_Standard\" transform=\"translate(72 156)\">\n              <g id=\"Group_75\" transform=\"translate(2264.366 -628.124)\">\n                  <g id=\"Group_37\">\n                  <g id=\"Group_892\" transform=\"translate(-2293.971 792.752)\">\n                      <g id=\"Group_75-2\">\n                      <g id=\"Group_37-2\">\n                          <g id=\"Group_615\">\n                          <path id=\"Rectangle_111\" class=\"st0\" d=\"M38.1-160.9h135.5V-65H38.1z\"><\/path>\n                          <path id=\"Path_2469\" class=\"st1\" d=\"M173.7-64.1H38.1c-.5 0-.9-.4-.9-.9v-95.9c0-.5.4-.9.9-.9h135.5c.5 0 .9.4.9.9V-65c.1.5-.3.9-.8.9zM39-65.9h133.7V-160H39v94.1z\"><\/path>\n                          <\/g>\n                          <g id=\"Group_616\">\n                          <path id=\"Rectangle_112\" class=\"st0\" d=\"M38.1-160.9h135.5V-65H38.1z\"><\/path>\n                          <path id=\"Path_2470\" class=\"st1\" d=\"M173.7-64.1H38.1c-.5 0-.9-.4-.9-.9v-95.9c0-.5.4-.9.9-.9h135.5c.5 0 .9.4.9.9V-65c.1.5-.3.9-.8.9zM39-65.9h133.7V-160H39v94.1z\"><\/path>\n                          <\/g>\n                          <g id=\"Group_617\">\n                          <path id=\"Rectangle_113\" class=\"st1\" d=\"M44.5-154.6h122.9v83.3H44.5z\"><\/path>\n                          <path id=\"Path_2471\" class=\"st1\" d=\"M167.3-70.4H44.5c-.5 0-.9-.4-.9-.9v-83.3c0-.5.4-.9.9-.9h122.9c.5 0 .9.4.9.9v83.3c-.1.5-.5.9-1 .9zM45.4-72.2h121.1v-81.5H45.4v81.5z\"><\/path>\n                          <\/g>\n                          <path id=\"Path_2472\" class=\"st1\" d=\"M180.5-64.2H31.3c-.5 0-.8-.4-.8-.8 0-.5.4-.8.8-.8h149.2c.5 0 .8.4.8.8 0 .5-.3.8-.8.8z\"><\/path>\n                      <\/g>\n                      <\/g>\n                      <g id=\"Group_918\">\n                      <g id=\"Group_917\">\n                          <g id=\"Group_892-2\">\n                          <path id=\"Rectangle_274\" class=\"st2\" d=\"M30-164.2h149.2v5.9H30z\"><\/path>\n                          <path id=\"Path_2767\" class=\"st0\" d=\"M178.8-163.8v5.1H30.4v-5.1h148.4m.8-.8h-150v6.7h150v-6.7z\"><\/path>\n                          <\/g>\n                          <g id=\"Group_893\">\n                          <path id=\"Rectangle_275\" class=\"st2\" d=\"M30.1-105.1h149.5v3.1H30.1z\"><\/path>\n                          <path id=\"Path_2768\" class=\"st0\" d=\"M179.3-104.8v2.5H30.4v-2.5h148.9m.6-.6h-150v3.7h150v-3.7z\"><\/path>\n                          <\/g>\n                          <g id=\"Group_896\">\n                          <g id=\"Group_894\">\n                              <path id=\"Path_2769\" class=\"st2\" d=\"M30.9-142.5l1.3-4.9h148.6l-2.3 4.9H30.9z\"><\/path>\n                              <path id=\"Path_2770\" class=\"st0\" d=\"M180.1-147l-1.9 4.1H31.4l1-4.1h147.7m1.3-.8H31.9l-.2.6-1 4.1-.3 1h148.3l.2-.5 1.9-4.1.6-1.1z\"><\/path>\n                          <\/g>\n                          <g id=\"Group_895\">\n                              <path id=\"Path_2771\" class=\"st2\" d=\"M32.2-137.1l-1.3-4.9h147.5l2.3 4.9H32.2z\"><\/path>\n                              <path id=\"Path_2772\" class=\"st0\" d=\"M178.2-141.5l1.9 4.1H32.5l-1-4.1h146.7m.5-.8H30.4l.3 1 1 4.1.2.6h149.5l-.6-1.2-1.9-4.1-.2-.4z\"><\/path>\n                          <\/g>\n                          <\/g>\n                          <g id=\"Group_899\">\n                          <g id=\"Group_897\">\n                              <path id=\"Path_2773\" class=\"st2\" d=\"M30.9-153.1l1.3-4.9h148.6l-2.3 4.9H30.9z\"><\/path>\n                              <path id=\"Path_2774\" class=\"st0\" d=\"M180.1-157.6l-1.9 4.1H31.4l1-4.1h147.7m1.3-.8H31.9l-.2.6-1 4.1-.3 1h148.3l.2-.5 1.9-4.1.6-1.1z\"><\/path>\n                          <\/g>\n                          <g id=\"Group_898\">\n                              <path id=\"Path_2775\" class=\"st2\" d=\"M32.2-147.6l-1.3-4.9h147.5l2.3 4.9H32.2z\"><\/path>\n                              <path id=\"Path_2776\" class=\"st0\" d=\"M178.2-152.1l1.9 4.1H32.5l-1-4.1h146.7m.5-.8H30.4l.3 1 1 4.1.2.6h149.5l-.6-1.2-1.9-4.1-.2-.4z\"><\/path>\n                          <\/g>\n                          <\/g>\n                          <g id=\"Group_902\">\n                          <g id=\"Group_900\">\n                              <path id=\"Path_2777\" class=\"st2\" d=\"M30.9-132l1.3-4.9h148.6l-2.3 4.9H30.9z\"><\/path>\n                              <path id=\"Path_2778\" class=\"st0\" d=\"M180.1-136.4l-1.9 4.1H31.4l1-4.1h147.7m1.3-.9H31.9l-.2.6-1 4.1-.3 1h148.3l.2-.5 1.9-4.1.6-1.1z\"><\/path>\n                          <\/g>\n                          <g id=\"Group_901\">\n                              <path id=\"Path_2779\" class=\"st2\" d=\"M32.2-126.5l-1.3-4.9h147.5l2.3 4.9H32.2z\"><\/path>\n                              <path id=\"Path_2780\" class=\"st0\" d=\"M178.2-131l1.9 4.1H32.5l-1-4.1h146.7m.5-.8H30.4l.3 1 1 4.1.2.6h149.5l-.6-1.2-1.9-4.1-.2-.4z\"><\/path>\n                          <\/g>\n                          <\/g>\n                          <g id=\"Group_905\">\n                          <g id=\"Group_903\">\n                              <path id=\"Path_2781\" class=\"st2\" d=\"M30.9-121.4l1.3-4.9h148.6l-2.3 4.9H30.9z\"><\/path>\n                              <path id=\"Path_2782\" class=\"st0\" d=\"M180.1-125.9l-1.9 4.1H31.4l1-4.1h147.7m1.3-.8H31.9l-.2.6-1 4.1-.3 1h148.3l.2-.5 1.9-4.1.6-1.1z\"><\/path>\n                          <\/g>\n                          <g id=\"Group_904\">\n                              <path id=\"Path_2783\" class=\"st2\" d=\"M32.2-116l-1.3-4.9h147.5l2.3 4.9H32.2z\"><\/path>\n                              <path id=\"Path_2784\" class=\"st0\" d=\"M178.2-120.4l1.9 4.1H32.5l-1-4.1h146.7m.5-.8H30.4l.3 1 1 4.1.2.6h149.5l-.6-1.2-1.9-4.1-.2-.4z\"><\/path>\n                          <\/g>\n                          <\/g>\n                          <g id=\"Group_908\">\n                          <g id=\"Group_906\">\n                              <path id=\"Path_2785\" class=\"st2\" d=\"M30.9-110.9l1.3-4.9h148.6l-2.3 4.9H30.9z\"><\/path>\n                              <path id=\"Path_2786\" class=\"st0\" d=\"M180.1-115.3l-1.9 4.1H31.4l1-4.1h147.7m1.3-.8H31.9l-.2.6-1 4.1-.3 1h148.3l.2-.5 1.9-4.1.6-1.1z\"><\/path>\n                          <\/g>\n                          <g id=\"Group_907\">\n                              <path id=\"Path_2787\" class=\"st2\" d=\"M32.2-105.4l-1.3-4.9h147.5l2.3 4.9H32.2z\"><\/path>\n                              <path id=\"Path_2788\" class=\"st0\" d=\"M178.2-109.9l1.9 4.1H32.5l-1-4.1h146.7m.5-.8H30.4l.3 1 1 4.1.2.6h149.5l-.6-1.2-1.9-4.1-.2-.4z\"><\/path>\n                          <\/g>\n                          <\/g>\n                          <g id=\"Group_916\">\n                          <g id=\"Group_909\">\n                              <path id=\"Path_2789\" class=\"st2\" d=\"M179.2-147.3l-.6-5.2.7-4.9 1.8.8.6 5-.7 4.7-1.8-.4z\"><\/path>\n                              <path id=\"Path_2790\" class=\"st0\" d=\"M180.7-156.5l.6 4.8-.7 4.4-1.2-.2-.6-5 .6-4.6 1.3.6m.5-.3l-.5-.2-1.3-.6-.5-.2-.1.5-.6 4.6v.2l.6 5 .1.5.5.1 1.2.2.5.1.1-.4.7-4.3v-.2l-.6-4.7-.1-.6z\"><\/path>\n                          <\/g>\n                          <g id=\"Group_910\">\n                              <path id=\"Path_2791\" class=\"st2\" d=\"M179.1-137.1l-.6-5.1.7-5.1 1.7.3.6 4.8-.7 4.8-1.7.3z\"><\/path>\n                              <path id=\"Path_2792\" class=\"st0\" d=\"M180.6-146.8l.6 4.6-.6 4.6-1.2.1-.6-4.8.6-4.7 1.2.2m.5-.4l-.5-.1-1.2-.2-.5-.1-.1.5-.6 4.8v.2l.6 4.9.1.5.5-.1 1.2-.1.5-.1.1-.5.6-4.5v-.2l-.6-4.6-.1-.4z\"><\/path>\n                          <\/g>\n                          <g id=\"Group_911\">\n                              <path id=\"Path_2793\" class=\"st2\" d=\"M179.1-126.6l-.6-4.9.6-5.3 1.7-.2.6 4.6-.7 5-1.6.8z\"><\/path>\n                              <path id=\"Path_2794\" class=\"st0\" d=\"M180.6-136.6l.6 4.4-.6 4.8-1.2.5-.6-4.6.6-4.9 1.2-.2m.5-.6h-.5l-1.2.1-.5.1-.1.5-.6 5v.2l.6 4.7.1.5.5-.2 1.2-.5.5-.2.1-.5.6-4.7v-.2l-.6-4.4-.1-.4z\"><\/path>\n                          <\/g>\n                          <g id=\"Group_912\">\n                              <path id=\"Path_2795\" class=\"st2\" d=\"M179.1-116l-.6-4.7.6-5.5 1.6-.7.6 4.4-.6 5.2-1.6 1.3z\"><\/path>\n                              <path id=\"Path_2796\" class=\"st0\" d=\"M180.5-126.4l.6 4.3-.6 4.9-1.2.8-.6-4.4.6-5.1 1.2-.5m.5-.8l-.5.2-1.2.5-.5.2-.1.5-.6 5.2v.2l.6 4.5.1.4.5-.3 1.2-.9.5-.3.1-.5.6-4.9v-.2l-.6-4.2-.1-.4z\"><\/path>\n                          <\/g>\n                          <g id=\"Group_913\">\n                              <path id=\"Path_2797\" class=\"st2\" d=\"M179.1-105.4l-.6-4.5.6-5.7 1.6-1.2.6 4.2-.6 5.4-1.6 1.8z\"><\/path>\n                              <path id=\"Path_2798\" class=\"st0\" d=\"M180.5-116.3l.5 4.1-.6 5.1-1.1 1.2-.6-4.2.6-5.3 1.2-.9m.4-.9l-.5.3-1.2.9-.5.3-.1.5-.6 5.3v.2l.6 4.3.1.4.4-.5 1.1-1.2.4-.5.1-.5.6-5v-.2l-.5-4 .1-.3z\"><\/path>\n                          <\/g>\n                          <g id=\"Group_914\">\n                              <path id=\"Path_2799\" class=\"st2\" d=\"M179.2-157.9v-5.7l1.8 1.1v5.4l-1.8-.8z\"><\/path>\n                              <path id=\"Path_2800\" class=\"st0\" d=\"M180.8-162.4v5l-1.3-.6v-5.2l1.3.8m.5-.2l-.5-.3-1.3-.8-.5-.3v6.3l.5.2 1.3.6.5.2v-5.9z\"><\/path>\n                          <\/g>\n                          <g id=\"Group_915\">\n                              <path id=\"Path_2801\" class=\"st2\" d=\"M179-101.4v-3.6l1.7-1.9v3.4l-1.7 2.1z\"><\/path>\n                              <path id=\"Path_2802\" class=\"st0\" d=\"M180.6-106.5v3l-1.4 1.6v-3.1l1.4-1.5m.3-.7l-.4.4-1.4 1.5-.4.4v4l.4-.4 1.4-1.6.4-.4v-3.9z\"><\/path>\n                          <\/g>\n                          <\/g>\n                      <\/g>\n                      <\/g>\n                  <\/g>\n                  <\/g>\n              <\/g>\n              <\/g>\n          <\/g>\n    <\/svg>",
+            "heading": "Honeycomb Blinds",
+            "text": "",
+            "block_link": "#bottom-up-honeycomb-blinds"
+          }
+        },
+        "16614992141cdd0c6b-1": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" version=\"1.1\" id=\"Layer_1\" x=\"0\" y=\"0\" viewbox=\"0 0 142.4 97\" width=\"150\" height=\"100\" xml:space=\"preserve\">\n        <style>\n            .st0{fill:#fff}.st1{fill:#dbd8d5}.st2{fill:#256277}\n        <\/style>\n        <g id=\"Group_1053\" transform=\"translate(-1000 -158)\">\n            <g id=\"Venetian\" transform=\"translate(-3.47 76.594)\">\n            <g id=\"Group_55\">\n                <g id=\"Group_638\">\n                <path id=\"Rectangle_149\" class=\"st0\" d=\"M1010.9 87.3h127.5v90.3h-127.5z\"><\/path>\n                <path id=\"Path_2495\" class=\"st1\" d=\"M1138.4 178.4h-127.5c-.5 0-.9-.4-.9-.9V87.3c0-.5.4-.9.9-.9h127.5c.5 0 .9.4.9.9v90.2c0 .5-.4.9-.9.9zm-126.6-1.7h125.8V88.2h-125.8v88.5z\"><\/path>\n                <\/g>\n                <g id=\"Group_639\">\n                <path id=\"Rectangle_150\" class=\"st0\" d=\"M1010.9 87.3h127.5v90.3h-127.5z\"><\/path>\n                <path id=\"Path_2496\" class=\"st1\" d=\"M1138.4 178.4h-127.5c-.5 0-.9-.4-.9-.9V87.3c0-.5.4-.9.9-.9h127.5c.5 0 .9.4.9.9v90.2c0 .5-.4.9-.9.9zm-126.6-1.7h125.8V88.2h-125.8v88.5z\"><\/path>\n                <\/g>\n                <g id=\"Group_640\">\n                <path id=\"Rectangle_151\" class=\"st1\" d=\"M1016.9 93.2h115.6v78.3h-115.6z\"><\/path>\n                <path id=\"Path_2497\" class=\"st1\" d=\"M1132.5 172.5h-115.6c-.5 0-.9-.4-.9-.9V93.2c0-.5.4-.9.9-.9h115.6c.5 0 .9.4.9.9v78.3c0 .6-.4 1-.9 1zm-114.7-1.8h113.9V94.1h-113.9v76.6z\"><\/path>\n                <\/g>\n                <path id=\"Path_2498\" class=\"st1\" d=\"M1144.9 178.4h-140.4c-.5 0-.8-.4-.8-.8s.4-.8.8-.8h140.4c.5 0 .8.4.8.8s-.4.8-.8.8z\"><\/path>\n            <\/g>\n            <g id=\"Group_65\">\n                <g id=\"Group_56\">\n                <g id=\"Group_641\">\n                    <path id=\"Path_1837\" class=\"st2\" d=\"M1008.7 133.8h131.9l4.3 7.7h-140.4l4.2-7.7z\"><\/path>\n                    <path id=\"Path_2499\" class=\"st0\" d=\"M1145.9 142h-142.4l4.9-8.9H1141l4.9 8.9zm-140.4-1.2h138.4l-3.6-6.5h-131.2l-3.6 6.5z\"><\/path>\n                <\/g>\n                <\/g>\n                <g id=\"Group_57\">\n                <g id=\"Group_642\">\n                    <path id=\"Path_1838\" class=\"st2\" d=\"M1008.7 128.1h131.9l4.3 7.7h-140.4l4.2-7.7z\"><\/path>\n                    <path id=\"Path_2500\" class=\"st0\" d=\"M1145.9 136.3h-142.4l4.9-8.9H1141l4.9 8.9zm-140.4-1.2h138.4l-3.6-6.5h-131.2l-3.6 6.5z\"><\/path>\n                <\/g>\n                <\/g>\n                <g id=\"Group_58\">\n                <g id=\"Group_643\">\n                    <path id=\"Path_1839\" class=\"st2\" d=\"M1008.7 122.3h131.9l4.3 7.7h-140.4l4.2-7.7z\"><\/path>\n                    <path id=\"Path_2501\" class=\"st0\" d=\"M1145.9 130.6h-142.4l4.9-8.9H1141l4.9 8.9zm-140.4-1.2h138.4l-3.6-6.5h-131.2l-3.6 6.5z\"><\/path>\n                <\/g>\n                <\/g>\n                <g id=\"Group_59\">\n                <g id=\"Group_644\">\n                    <path id=\"Path_1840\" class=\"st2\" d=\"M1008.7 116.6h131.9l4.3 7.7h-140.4l4.2-7.7z\"><\/path>\n                    <path id=\"Path_2502\" class=\"st0\" d=\"M1145.9 124.9h-142.4l4.9-8.9H1141l4.9 8.9zm-140.4-1.2h138.4l-3.6-6.5h-131.2l-3.6 6.5z\"><\/path>\n                <\/g>\n                <\/g>\n                <g id=\"Group_60\">\n                <g id=\"Group_645\">\n                    <path id=\"Path_1841\" class=\"st2\" d=\"M1008.7 110.9h131.9l4.3 7.7h-140.4l4.2-7.7z\"><\/path>\n                    <path id=\"Path_2503\" class=\"st0\" d=\"M1145.9 119.2h-142.4l4.9-8.9H1141l4.9 8.9zm-140.4-1.2h138.4l-3.6-6.5h-131.2l-3.6 6.5z\"><\/path>\n                <\/g>\n                <\/g>\n                <g id=\"Group_61\">\n                <g id=\"Group_646\">\n                    <path id=\"Path_1842\" class=\"st2\" d=\"M1008.7 105.2h131.9l4.3 7.7h-140.4l4.2-7.7z\"><\/path>\n                    <path id=\"Path_2504\" class=\"st0\" d=\"M1145.9 113.5h-142.4l4.9-8.9H1141l4.9 8.9zm-140.4-1.2h138.4l-3.6-6.5h-131.2l-3.6 6.5z\"><\/path>\n                <\/g>\n                <\/g>\n                <g id=\"Group_62\">\n                <g id=\"Group_647\">\n                    <path id=\"Path_1843\" class=\"st2\" d=\"M1008.7 99.5h131.9l4.3 7.7h-140.4l4.2-7.7z\"><\/path>\n                    <path id=\"Path_2505\" class=\"st0\" d=\"M1145.9 107.8h-142.4l4.9-8.9H1141l4.9 8.9zm-140.4-1.2h138.4l-3.6-6.5h-131.2l-3.6 6.5z\"><\/path>\n                <\/g>\n                <\/g>\n                <g id=\"Group_63\">\n                <g id=\"Group_648\">\n                    <path id=\"Path_1844\" class=\"st2\" d=\"M1008.7 93.8h131.9l4.3 7.7h-140.4l4.2-7.7z\"><\/path>\n                    <path id=\"Path_2506\" class=\"st0\" d=\"M1145.9 102.1h-142.4l4.9-8.9H1141l4.9 8.9zm-140.4-1.2h138.4l-3.6-6.5h-131.2l-3.6 6.5z\"><\/path>\n                <\/g>\n                <\/g>\n                <g id=\"Group_64\">\n                <g id=\"Group_649\">\n                    <path id=\"Path_1845\" class=\"st2\" d=\"M1008.7 88.1h131.9l4.3 7.7h-140.4l4.2-7.7z\"><\/path>\n                    <path id=\"Path_2507\" class=\"st0\" d=\"M1145.9 96.4h-142.4l4.9-8.9H1141l4.9 8.9zm-140.4-1.2h138.4l-3.6-6.5h-131.2l-3.6 6.5z\"><\/path>\n                <\/g>\n                <\/g>\n                <g id=\"Group_650\">\n                <path id=\"Rectangle_152\" class=\"st2\" d=\"M1004.5 81.9h140.4V89h-140.4z\"><\/path>\n                <path id=\"Path_2508\" class=\"st0\" d=\"M1145.4 89.5H1004v-8.1h141.4v8.1zm-140.4-1h139.4v-6.1H1005v6.1z\"><\/path>\n                <\/g>\n                <g id=\"Group_651\">\n                <path id=\"Rectangle_153\" class=\"st2\" d=\"M1138.3 86c.6 0 1.1.5 1.1 1.1v61.3c0 .6-.5 1.1-1.1 1.1-.6 0-1.1-.5-1.1-1.1V87.1c0-.6.5-1.1 1.1-1.1z\"><\/path>\n                <path id=\"Path_2509\" class=\"st0\" d=\"M1138.3 150c-.9 0-1.6-.7-1.6-1.6V87.1c0-.9.7-1.6 1.6-1.6s1.6.7 1.6 1.6v61.3c-.1.8-.8 1.6-1.6 1.6zm0-63.5c-.3 0-.6.3-.6.6v61.3c0 .3.3.6.6.6s.6-.3.6-.6V87.1c-.1-.4-.3-.6-.6-.6z\"><\/path>\n                <\/g>\n            <\/g>\n            <\/g>\n        <\/g>\n    <\/svg>",
+            "heading": "Venetian Blinds",
+            "text": "",
+            "block_link": "#top-down-bottom-up-honeycomb-blinds"
+          }
+        },
+        "16614992141cdd0c6b-2": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" version=\"1.1\" id=\"Layer_1\" x=\"0\" y=\"0\" viewbox=\"0 0 150.9 99.6\" width=\"150\" height=\"100\" xml:space=\"preserve\">\n        <style>\n            .st0{fill:#fff}.st1{fill:#dbd8d5}.st2{fill:#256277}\n        <\/style>\n        <g id=\"Group_1050\" transform=\"translate(-304 -156)\">\n            <g id=\"Roller_Blind\" transform=\"translate(-10.508 77.552)\">\n            <g id=\"Group_72\">\n                <g id=\"Group_630\">\n                <path id=\"Rectangle_158\" class=\"st0\" d=\"M325.5 85.7h129.2v91.5H325.5z\"><\/path>\n                <path id=\"Path_2485\" class=\"st1\" d=\"M454.7 178H325.5c-.5 0-.9-.4-.9-.9V85.7c0-.5.4-.9.9-.9h129.2c.5 0 .9.4.9.9v91.5c0 .4-.4.8-.9.8zm-128.3-1.7h127.5V86.6H326.4v89.7z\"><\/path>\n                <\/g>\n                <g id=\"Group_631\">\n                <path id=\"Rectangle_159\" class=\"st0\" d=\"M325.5 85.7h129.2v91.5H325.5z\"><\/path>\n                <path id=\"Path_2486\" class=\"st1\" d=\"M454.7 178H325.5c-.5 0-.9-.4-.9-.9V85.7c0-.5.4-.9.9-.9h129.2c.5 0 .9.4.9.9v91.5c0 .4-.4.8-.9.8zm-128.3-1.7h127.5V86.6H326.4v89.7z\"><\/path>\n                <\/g>\n                <g id=\"Group_632\">\n                <path id=\"Rectangle_160\" class=\"st1\" d=\"M331.5 91.7h117.2v79.4H331.5z\"><\/path>\n                <path id=\"Path_2487\" class=\"st1\" d=\"M448.7 172H331.5c-.5 0-.9-.4-.9-.9V91.7c0-.5.4-.9.9-.9h117.2c.5 0 .9.4.9.9v79.4c0 .5-.4.9-.9.9zm-116.3-1.8h115.4V92.6H332.4v77.6z\"><\/path>\n                <\/g>\n                <path id=\"Path_2488\" class=\"st1\" d=\"M461.2 178H319c-.5 0-.8-.4-.8-.8 0-.5.4-.8.8-.8h142.3c.5 0 .8.4.8.8s-.4.8-.9.8z\"><\/path>\n            <\/g>\n            <g id=\"Group_73\">\n                <g id=\"Group_633\">\n                <path id=\"Rectangle_161\" class=\"st2\" d=\"M320.8 80.9h138.4v61.2H320.8z\"><\/path>\n                <path id=\"Path_2489\" class=\"st0\" d=\"M459.7 142.6H320.3V80.4h139.4v62.2zm-138.4-1h137.3V81.5H321.3v60.1z\"><\/path>\n                <\/g>\n                <g id=\"Group_634\">\n                <path id=\"Rectangle_162\" class=\"st2\" d=\"M320.1 141.1h139.7v2.1H320.1z\"><\/path>\n                <path id=\"Path_2490\" class=\"st0\" d=\"M460.1 143.4H319.8v-2.6h140.3v2.6zm-139.7-.6h139.1v-1.5H320.4v1.5z\"><\/path>\n                <\/g>\n                <path id=\"Path_2491\" class=\"st2\" d=\"M462.4 156.4c-.3 0-.5-.2-.5-.5v-1.7c0-.3.2-.5.5-.5s.5.2.5.5v1.7c0 .3-.2.5-.5.5zm0-3.7c-.3 0-.5-.2-.5-.5v-2c0-.3.2-.5.5-.5s.5.2.5.5v2c0 .3-.2.5-.5.5zm0-4c-.3 0-.5-.2-.5-.5v-2c0-.3.2-.5.5-.5s.5.2.5.5v2c0 .3-.2.5-.5.5zm0-4c-.3 0-.5-.2-.5-.5v-2c0-.3.2-.5.5-.5s.5.2.5.5v2c0 .3-.2.5-.5.5zm0-4c-.3 0-.5-.2-.5-.5v-2c0-.3.2-.5.5-.5s.5.2.5.5v2c0 .3-.2.5-.5.5zm0-4c-.3 0-.5-.2-.5-.5v-2c0-.3.2-.5.5-.5s.5.2.5.5v2c0 .3-.2.5-.5.5zm0-4c-.3 0-.5-.2-.5-.5v-2c0-.3.2-.5.5-.5s.5.2.5.5v2c0 .3-.2.5-.5.5zm0-4c-.3 0-.5-.2-.5-.5v-2c0-.3.2-.5.5-.5s.5.2.5.5v2c0 .3-.2.5-.5.5zm0-4c-.3 0-.5-.2-.5-.5v-2c0-.3.2-.5.5-.5s.5.2.5.5v2c0 .3-.2.5-.5.5zm0-4c-.3 0-.5-.2-.5-.5v-2c0-.3.2-.5.5-.5s.5.2.5.5v2c0 .3-.2.5-.5.5zm0-4c-.3 0-.5-.2-.5-.5v-2c0-.3.2-.5.5-.5s.5.2.5.5v2c0 .3-.2.5-.5.5zm0-4c-.3 0-.5-.2-.5-.5v-2c0-.3.2-.5.5-.5s.5.2.5.5v2c0 .3-.2.5-.5.5zm0-4c-.3 0-.5-.2-.5-.5v-2c0-.3.2-.5.5-.5s.5.2.5.5v2c0 .3-.2.5-.5.5zm0-4c-.3 0-.5-.2-.5-.5v-2c0-.3.2-.5.5-.5s.5.2.5.5v2c0 .3-.2.5-.5.5zm0-4c-.3 0-.5-.2-.5-.5v-2c0-.3.2-.5.5-.5s.5.2.5.5v2c0 .3-.2.5-.5.5zm0-4c-.3 0-.5-.2-.5-.5v-2c0-.3.2-.5.5-.5s.5.2.5.5v2c0 .3-.2.5-.5.5zm0-4c-.3 0-.5-.2-.5-.5v-2c0-.3.2-.5.5-.5s.5.2.5.5v2c0 .3-.2.5-.5.5zm0-4c-.3 0-.5-.2-.5-.5v-2c0-.3.2-.5.5-.5s.5.2.5.5v2c0 .3-.2.5-.5.5z\"><\/path>\n                <g id=\"Group_635\">\n                <path id=\"Rectangle_163\" class=\"st2\" d=\"M317.6 80.9h146.7v6.5H317.6z\"><\/path>\n                <path id=\"Path_2492\" class=\"st0\" d=\"M464.8 88H317v-7.6h147.8V88zm-146.7-1.1h145.6v-5.5H318.1v5.5z\"><\/path>\n                <\/g>\n                <g id=\"Group_636\">\n                <path id=\"Rectangle_164\" class=\"st2\" d=\"M462.4 78.9c1.4 0 2.6 1.2 2.6 2.6v5.4c0 1.4-1.2 2.6-2.6 2.6-1.4 0-2.6-1.2-2.6-2.6v-5.4c0-1.4 1.2-2.6 2.6-2.6z\"><\/path>\n                <path id=\"Path_2493\" class=\"st0\" d=\"M462.4 89.9c-1.7 0-3-1.4-3-3v-5.4c0-1.7 1.4-3 3-3s3 1.4 3 3v5.4c0 1.6-1.3 3-3 3zm0-10.5c-1.2 0-2.1 1-2.1 2.1v5.4c0 1.2 1 2.1 2.1 2.1 1.2 0 2.1-1 2.1-2.1v-5.4c0-1.2-.9-2.1-2.1-2.1z\"><\/path>\n                <\/g>\n                <g id=\"Group_637\">\n                <path id=\"Rectangle_165\" class=\"st2\" d=\"M317.6 78.9c1.4 0 2.6 1.2 2.6 2.6v5.4c0 1.4-1.2 2.6-2.6 2.6-1.4 0-2.6-1.2-2.6-2.6v-5.4c0-1.4 1.1-2.6 2.6-2.6z\"><\/path>\n                <path id=\"Path_2494\" class=\"st0\" d=\"M317.6 89.9c-1.7 0-3-1.4-3-3v-5.4c0-1.7 1.4-3 3-3s3 1.4 3 3v5.4c0 1.6-1.4 3-3 3zm0-10.5c-1.2 0-2.1 1-2.1 2.1v5.4c0 1.2 1 2.1 2.1 2.1 1.2 0 2.1-1 2.1-2.1v-5.4c0-1.2-1-2.1-2.1-2.1z\"><\/path>\n                <\/g>\n            <\/g>\n            <\/g>\n        <\/g>\n    <\/svg>",
+            "heading": "Roller Blinds",
+            "text": "",
+            "block_link": "#day-night-honeycomb-blinds"
+          }
+        },
+        "2e53a8c1-312e-42c6-9743-bc52d129bcd0": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" version=\"1.1\" id=\"Layer_15\" x=\"0\" y=\"0\" viewbox=\"0 0 151.8 98.3\" width=\"150\" height=\"100\" xml:space=\"preserve\">\n        <style>\n            #Layer_15 .st0{fill:#fff}#Layer_15 .st1{fill:#dbd8d5}#Layer_15 .st2{fill:#256277}\n        <\/style>\n        <g id=\"Group_1052\" transform=\"translate(-771 -158)\">\n            <g id=\"Shutters\" transform=\"translate(771 158)\">\n            <g id=\"Group_83\">\n                <g id=\"Group_656\" transform=\"translate(6.827)\">\n                <path id=\"Rectangle_166\" class=\"st0\" d=\"M.9.9h136.4v96.5H.9z\"><\/path>\n                <path id=\"Path_2521\" class=\"st1\" d=\"M137.3 98.3H.9c-.5 0-.9-.4-.9-.9V.9C0 .4.4 0 .9 0h136.4c.5 0 .9.4.9.9v96.5c0 .5-.4.9-.9.9zM1.8 96.5h134.6V1.8H1.8v94.7z\"><\/path>\n                <\/g>\n                <g id=\"Group_657\" transform=\"translate(6.827)\">\n                <path id=\"Rectangle_167\" class=\"st0\" d=\"M.9.9h136.4v96.5H.9z\"><\/path>\n                <path id=\"Path_2522\" class=\"st1\" d=\"M137.3 98.3H.9c-.5 0-.9-.4-.9-.9V.9C0 .4.4 0 .9 0h136.4c.5 0 .9.4.9.9v96.5c0 .5-.4.9-.9.9zM1.8 96.5h134.6V1.8H1.8v94.7z\"><\/path>\n                <\/g>\n                <g id=\"Group_658\" transform=\"translate(13.193 6.364)\">\n                <path id=\"Rectangle_168\" class=\"st1\" d=\"M.9.9h123.6v83.8H.9z\"><\/path>\n                <path id=\"Path_2523\" class=\"st1\" d=\"M124.5 85.6H.9c-.5 0-.9-.4-.9-.9V.9C0 .4.4 0 .9 0h123.6c.5 0 .9.4.9.9v83.8c0 .5-.4.9-.9.9zM1.8 83.8h121.9v-82H1.8v82z\"><\/path>\n                <\/g>\n                <path id=\"Path_2524\" class=\"st1\" d=\"M151 98.2H.8c-.5 0-.8-.4-.8-.8 0-.5.4-.8.8-.8H151c.5 0 .8.4.8.8 0 .5-.4.8-.8.8z\"><\/path>\n            <\/g>\n            <g id=\"Group_84\" transform=\"translate(7.532 .99)\">\n                <g id=\"Group_659\">\n                <path id=\"Rectangle_169\" class=\"st2\" d=\"M.9.9h66.4v94H.9z\"><\/path>\n                <path id=\"Path_2525\" class=\"st0\" d=\"M68.3 95.9H0V0h68.3v95.9zM1.9 94h64.5V1.9H1.9V94z\"><\/path>\n                <\/g>\n                <g id=\"Group_660\" transform=\"translate(7.534 10.402)\">\n                <path id=\"Rectangle_170\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2526\" class=\"st0\" d=\"M53.6 7.7H0V0h53.6v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <g id=\"Group_661\" transform=\"translate(7.534 17.166)\">\n                <path id=\"Rectangle_171\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2527\" class=\"st0\" d=\"M53.6 7.7H0V0h53.6v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <g id=\"Group_662\" transform=\"translate(7.534 23.93)\">\n                <path id=\"Rectangle_172\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2528\" class=\"st0\" d=\"M53.6 7.7H0V0h53.6v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <g id=\"Group_663\" transform=\"translate(7.534 30.747)\">\n                <path id=\"Rectangle_173\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2529\" class=\"st0\" d=\"M53.6 7.7H0V0h53.6v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <g id=\"Group_664\" transform=\"translate(7.534 37.512)\">\n                <path id=\"Rectangle_174\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2530\" class=\"st0\" d=\"M53.6 7.7H0V0h53.6v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <g id=\"Group_665\" transform=\"translate(7.534 44.276)\">\n                <path id=\"Rectangle_175\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2531\" class=\"st0\" d=\"M53.6 7.7H0V0h53.6v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <g id=\"Group_666\" transform=\"translate(7.534 51.04)\">\n                <path id=\"Rectangle_176\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2532\" class=\"st0\" d=\"M53.6 7.7H0V0h53.6v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <g id=\"Group_667\" transform=\"translate(7.534 57.806)\">\n                <path id=\"Rectangle_177\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2533\" class=\"st0\" d=\"M53.6 7.7H0V0h53.6v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <g id=\"Group_668\" transform=\"translate(7.534 64.571)\">\n                <path id=\"Rectangle_178\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2534\" class=\"st0\" d=\"M53.6 7.7H0V0h53.6v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <g id=\"Group_669\" transform=\"translate(7.534 71.386)\">\n                <path id=\"Rectangle_179\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2535\" class=\"st0\" d=\"M53.6 7.7H0V0h53.6v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <g id=\"Group_670\" transform=\"translate(7.534 78.15)\">\n                <path id=\"Rectangle_180\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2536\" class=\"st0\" d=\"M53.6 7.7H0V0h53.6v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <path id=\"Rectangle_181\" class=\"st0\" d=\"M32.9 10.9h3.4v74.5h-3.4z\"><\/path>\n            <\/g>\n            <g id=\"Group_85\" transform=\"translate(74.96 .99)\">\n                <g id=\"Group_671\">\n                <path id=\"Rectangle_182\" class=\"st2\" d=\"M.9.9h66.4v94H.9z\"><\/path>\n                <path id=\"Path_2537\" class=\"st0\" d=\"M68.3 95.9H0V0h68.3v95.9zM1.9 94h64.5V1.9H1.9V94z\"><\/path>\n                <\/g>\n                <g id=\"Group_672\" transform=\"translate(7.534 10.402)\">\n                <path id=\"Rectangle_183\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2538\" class=\"st0\" d=\"M53.7 7.7H0V0h53.7v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <g id=\"Group_673\" transform=\"translate(7.534 17.166)\">\n                <path id=\"Rectangle_184\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2539\" class=\"st0\" d=\"M53.7 7.7H0V0h53.7v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <g id=\"Group_674\" transform=\"translate(7.534 23.93)\">\n                <path id=\"Rectangle_185\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2540\" class=\"st0\" d=\"M53.7 7.7H0V0h53.7v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <g id=\"Group_675\" transform=\"translate(7.534 30.747)\">\n                <path id=\"Rectangle_186\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2541\" class=\"st0\" d=\"M53.7 7.7H0V0h53.7v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <g id=\"Group_676\" transform=\"translate(7.534 37.512)\">\n                <path id=\"Rectangle_187\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2542\" class=\"st0\" d=\"M53.7 7.7H0V0h53.7v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <g id=\"Group_677\" transform=\"translate(7.534 44.276)\">\n                <path id=\"Rectangle_188\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2543\" class=\"st0\" d=\"M53.7 7.7H0V0h53.7v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <g id=\"Group_678\" transform=\"translate(7.534 51.04)\">\n                <path id=\"Rectangle_189\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2544\" class=\"st0\" d=\"M53.7 7.7H0V0h53.7v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <g id=\"Group_679\" transform=\"translate(7.534 57.806)\">\n                <path id=\"Rectangle_190\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2545\" class=\"st0\" d=\"M53.7 7.7H0V0h53.7v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <g id=\"Group_680\" transform=\"translate(7.534 64.571)\">\n                <path id=\"Rectangle_191\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2546\" class=\"st0\" d=\"M53.7 7.7H0V0h53.7v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <g id=\"Group_681\" transform=\"translate(7.534 71.386)\">\n                <path id=\"Rectangle_192\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2547\" class=\"st0\" d=\"M53.7 7.7H0V0h53.7v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <g id=\"Group_682\" transform=\"translate(7.534 78.15)\">\n                <path id=\"Rectangle_193\" class=\"st2\" d=\"M.5.5h52.7v6.8H.5z\"><\/path>\n                <path id=\"Path_2548\" class=\"st0\" d=\"M53.7 7.7H0V0h53.7v7.7zM1 6.8h51.7V1H1v5.8z\"><\/path>\n                <\/g>\n                <path id=\"Rectangle_194\" class=\"st0\" d=\"M32.9 10.9h3.4v74.5h-3.4z\"><\/path>\n            <\/g>\n            <\/g>\n        <\/g>\n    <\/svg>",
+            "heading": "Plantation Shutters",
+            "text": "",
+            "block_link": "#vertical-honeycomb-blinds"
+          }
+        },
+        "11d54465-2738-4d37-9ebf-f476d5badead": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" version=\"1.1\" id=\"Layer_1\" x=\"0\" y=\"0\" viewbox=\"0 0 143.2 96.8\" width=\"150\" height=\"100\" xml:space=\"preserve\">\n        <style>\n            .st0{fill:#fff}.st1{fill:#dbd8d5}.st2,.st3{fill:#256277}.st3{stroke:#bbbdbf;stroke-width:1.19;stroke-linecap:round;stroke-linejoin:round}\n        <\/style>\n        <g id=\"Group_1054\" transform=\"translate(-1223 -161)\">\n            <g id=\"Roman_Blind\" transform=\"translate(-9.471 79.594)\">\n            <g id=\"Group_49\">\n                <g id=\"Group_652\">\n                <path id=\"Rectangle_145\" class=\"st0\" d=\"M1241.1 87.3h127.3v90.1h-127.3z\"><\/path>\n                <path id=\"Path_2510\" class=\"st1\" d=\"M1368.4 178.2h-127.3c-.5 0-.9-.4-.9-.9v-90c0-.5.4-.9.9-.9h127.3c.5 0 .9.4.9.9v90.1c0 .4-.4.8-.9.8zm-126.4-1.7h125.5V88.2H1242v88.3z\"><\/path>\n                <\/g>\n                <g id=\"Group_653\">\n                <path id=\"Rectangle_146\" class=\"st0\" d=\"M1241.1 87.3h127.3v90.1h-127.3z\"><\/path>\n                <path id=\"Path_2511\" class=\"st1\" d=\"M1368.4 178.2h-127.3c-.5 0-.9-.4-.9-.9v-90c0-.5.4-.9.9-.9h127.3c.5 0 .9.4.9.9v90.1c0 .4-.4.8-.9.8zm-126.4-1.7h125.5V88.2H1242v88.3z\"><\/path>\n                <\/g>\n                <g id=\"Group_654\">\n                <path id=\"Rectangle_147\" class=\"st1\" d=\"M1247 93.2h115.4v78.2H1247z\"><\/path>\n                <path id=\"Path_2512\" class=\"st1\" d=\"M1362.5 172.3h-115.4c-.5 0-.9-.4-.9-.9V93.2c0-.5.4-.9.9-.9h115.4c.5 0 .9.4.9.9v78.2c-.1.5-.5.9-.9.9zm-114.6-1.8h113.7V94.1h-113.7v76.4z\"><\/path>\n                <\/g>\n                <path id=\"Path_2513\" class=\"st1\" d=\"M1374.8 178.2h-140.1c-.5 0-.8-.4-.8-.8 0-.5.4-.8.8-.8h140.1c.5 0 .8.4.8.8s-.3.8-.8.8z\"><\/path>\n            <\/g>\n            <g id=\"Group_53\">\n                <g id=\"Group_655\">\n                <path id=\"Rectangle_148\" class=\"st2\" d=\"M1234.7 81.9h140.1V89h-140.1z\"><\/path>\n                <path id=\"Path_2514\" class=\"st0\" d=\"M1375.3 89.5h-141.1v-8.1h141.1v8.1zm-140.1-1h139.1v-6.1h-139.1v6.1z\"><\/path>\n                <\/g>\n                <path id=\"Path_1822\" class=\"st2\" d=\"M1235.1 109.6h139c-4-4.3-1.1-16.8 0-20.1h-138.7c-1.9 5.3-5.3 18.1-.3 20.1z\"><\/path>\n                <g id=\"Group_50\">\n                <path id=\"Path_2515\" class=\"st0\" d=\"M1265.2 110.7h-.2c-.8-.3-1.5-.8-2-1.5-.2-.2-.1-.6.1-.8.2-.2.6-.1.8.1.4.5.9.9 1.5 1.1.3.1.4.4.3.7-.1.3-.3.4-.5.4zm-2.7-3.3c-.3 0-.5-.2-.5-.4-.2-.8-.3-1.5-.4-2.3-.1-.3.1-.6.4-.6.3-.1.6.1.6.4v.1c0 .7.2 1.4.3 2.1.1.3-.1.6-.4.7.1 0 0 0 0 0zm-.4-4.4c-.3 0-.6-.3-.6-.6 0-.7.1-1.5.2-2.3 0-.3.3-.5.6-.5s.5.3.5.6v.1c-.1.8-.2 1.5-.2 2.2.1.3-.2.5-.5.5zm.6-4.4s-.1 0 0 0c-.4-.1-.6-.4-.5-.7.1-.7.3-1.5.5-2.2.1-.3.4-.5.7-.4s.5.4.4.7c-.2.7-.3 1.4-.5 2.2-.1.2-.3.4-.6.4zm1-4.3h-.1c-.3-.1-.5-.4-.4-.7.2-.8.4-1.5.6-2.2.1-.3.4-.5.7-.4.3.1.5.4.4.7-.2.6-.4 1.3-.6 2.1-.1.3-.4.5-.6.5zm1.3-4.3c-.3 0-.6-.2-.6-.5v-.2l.2-.5c.1-.3.4-.4.7-.3.3.1.4.4.3.7l-.2.5c0 .2-.2.3-.4.3z\"><\/path>\n                <path id=\"Path_2516\" class=\"st0\" d=\"M1344.6 110.7h-.2c-.8-.3-1.5-.8-2-1.5-.2-.2-.1-.6.1-.8.2-.2.6-.1.8.1.4.5.9.9 1.5 1.1.3.1.4.4.3.7-.1.3-.3.4-.5.4zm-2.7-3.3c-.3 0-.5-.2-.5-.4-.2-.8-.3-1.5-.4-2.3 0-.3.2-.6.5-.6s.6.2.6.5c0 .7.2 1.4.3 2.1.1.3-.1.6-.4.7h-.1zm-.3-4.4c-.3 0-.6-.3-.6-.6 0-.7.1-1.5.2-2.3 0-.3.3-.5.6-.5s.5.3.5.6v.1c-.1.8-.2 1.5-.2 2.2 0 .3-.2.5-.5.5zm.5-4.4c-.4-.1-.6-.4-.5-.7.1-.7.3-1.5.5-2.2.1-.3.4-.5.7-.4s.5.4.4.7c-.2.7-.3 1.4-.5 2.2-.1.2-.3.4-.6.4zm1-4.3h-.1c-.3-.1-.5-.4-.4-.7.2-.8.4-1.5.6-2.2.1-.3.4-.4.7-.3.3.1.4.4.4.7-.2.6-.4 1.3-.6 2.1-.1.2-.3.4-.6.4zm1.3-4.3c-.3 0-.6-.2-.6-.6v-.2l.2-.5c.1-.3.4-.5.7-.4s.5.4.4.7l-.2.5c0 .4-.2.5-.5.5z\"><\/path>\n                <\/g>\n                <path id=\"Path_1826\" class=\"st2\" d=\"M1235.1 130.8h139c-4-4.3-1.1-16.8 0-20.1h-138.7c-1.9 5.3-5.3 18.1-.3 20.1z\"><\/path>\n                <g id=\"Group_51\">\n                <path id=\"Path_2517\" class=\"st0\" d=\"M1265.2 131.9h-.2c-.8-.3-1.5-.8-2-1.5-.2-.2-.1-.6.1-.8.2-.2.6-.1.8.1.4.5.9.9 1.5 1.1.3.1.4.4.3.7-.1.3-.3.4-.5.4zm-2.7-3.3c-.3 0-.5-.2-.5-.4-.2-.8-.3-1.5-.4-2.3-.1-.3.1-.6.4-.6.3-.1.6.1.6.4v.1c0 .7.2 1.4.3 2.1.1.3-.1.6-.4.7.1 0 0 0 0 0zm-.4-4.4c-.3 0-.6-.3-.6-.6 0-.7.1-1.5.2-2.3.1-.3.4-.5.7-.4.3.1.5.3.4.6-.1.8-.2 1.5-.2 2.2.1.3-.2.5-.5.5zm.6-4.4c-.3 0-.6-.2-.6-.6v-.1c.1-.7.3-1.5.5-2.2.1-.3.4-.5.7-.4s.5.4.4.7c-.2.7-.3 1.4-.5 2.2 0 .2-.2.4-.5.4zm1-4.4h-.1c-.3-.1-.5-.4-.4-.7.2-.8.4-1.5.6-2.2.1-.3.4-.5.7-.4.3.1.5.4.4.7-.2.6-.4 1.3-.6 2.1-.1.4-.4.6-.6.5zm1.3-4.2h-.2c-.3-.1-.4-.4-.3-.7l.2-.5c.1-.3.4-.4.7-.3.3.1.4.4.3.7l-.2.5c-.1.2-.3.3-.5.3z\"><\/path>\n                <path id=\"Path_2518\" class=\"st0\" d=\"M1344.6 131.9h-.2c-.8-.3-1.5-.8-2-1.5-.2-.2-.1-.6.1-.8.2-.2.6-.1.8.1.4.5.9.9 1.5 1.1.3.1.4.4.3.7-.1.3-.3.4-.5.4zm-2.7-3.3c-.3 0-.5-.2-.5-.4-.2-.8-.3-1.5-.4-2.3 0-.3.2-.6.5-.6s.6.2.6.5c0 .7.2 1.4.3 2.1.1.3-.1.6-.4.7h-.1zm-.3-4.4c-.3 0-.6-.3-.6-.6 0-.7.1-1.5.2-2.3.1-.3.3-.5.6-.5s.5.3.5.6c-.1.8-.2 1.5-.2 2.2 0 .4-.2.6-.5.6zm.5-4.4c-.4-.1-.6-.4-.5-.7.1-.7.3-1.5.5-2.2.1-.3.4-.5.7-.4s.5.4.4.7c-.2.7-.3 1.4-.5 2.2-.1.2-.3.4-.6.4zm1-4.4c-.3 0-.6-.2-.6-.6v-.1c.2-.8.4-1.5.6-2.2.1-.3.4-.5.7-.4.3.1.5.4.4.7-.2.6-.4 1.3-.6 2.1 0 .4-.2.6-.5.5zm1.3-4.2h-.2c-.3-.1-.4-.4-.3-.7l.2-.5c.1-.3.4-.5.7-.4s.5.4.4.7l-.2.5c-.1.3-.3.4-.6.4z\"><\/path>\n                <\/g>\n                <path id=\"Path_1830\" class=\"st2\" d=\"M1235.1 152h139c-4-4.3-1.1-16.8 0-20.1h-138.7c-1.9 5.3-5.3 18.1-.3 20.1z\"><\/path>\n                <g id=\"Group_52\">\n                <path id=\"Path_2519\" class=\"st0\" d=\"M1265.2 153.1h-.2c-.8-.3-1.5-.8-2-1.5-.2-.2-.1-.6.1-.8.2-.2.6-.1.8.1.4.5.9.9 1.5 1.1.3.1.4.4.3.7-.1.3-.3.4-.5.4zm-2.7-3.3c-.3 0-.5-.2-.5-.4-.2-.8-.3-1.5-.4-2.3-.1-.3.1-.6.4-.6s.6.1.6.4v.1c0 .7.2 1.4.3 2.1.1.3-.1.6-.4.7.1 0 0 0 0 0zm-.4-4.4c-.3 0-.6-.3-.6-.6 0-.7.1-1.5.2-2.3 0-.3.3-.5.6-.5s.5.3.5.6c-.1.8-.2 1.5-.2 2.2.1.3-.2.6-.5.6zm.6-4.4s-.1 0 0 0c-.4-.1-.6-.4-.5-.7.1-.7.3-1.5.5-2.2.1-.3.4-.5.7-.4.3.1.5.4.4.7-.2.7-.3 1.4-.5 2.2-.1.2-.3.4-.6.4zm1-4.4h-.1c-.3-.1-.5-.4-.4-.7.2-.8.4-1.5.6-2.2.1-.3.4-.5.7-.4.3.1.5.4.4.7-.2.6-.4 1.3-.6 2.1-.1.4-.4.5-.6.5zm1.3-4.2c-.3 0-.6-.2-.6-.5v-.2l.2-.5c.1-.3.4-.4.7-.3.3.1.4.4.3.7l-.2.5c0 .1-.2.3-.4.3z\"><\/path>\n                <path id=\"Path_2520\" class=\"st0\" d=\"M1344.6 153.1h-.2c-.8-.3-1.5-.8-2-1.5-.2-.2-.1-.6.1-.8.2-.2.6-.1.8.1.4.5.9.9 1.5 1.1.3.1.4.4.3.7-.1.3-.3.4-.5.4zm-2.7-3.3c-.3 0-.5-.2-.5-.4-.2-.8-.3-1.5-.4-2.3 0-.3.2-.6.5-.6s.6.2.6.5c0 .7.2 1.4.3 2.1.1.3-.1.6-.4.7h-.1zm-.3-4.4c-.3 0-.6-.3-.6-.6 0-.7.1-1.5.2-2.3 0-.3.3-.5.6-.5s.5.3.5.6c-.1.8-.2 1.5-.2 2.2 0 .3-.2.6-.5.6zm.5-4.4c-.4-.1-.6-.4-.5-.7.1-.7.3-1.5.5-2.2.1-.3.4-.5.7-.4.3.1.5.4.4.7-.2.7-.3 1.4-.5 2.2-.1.2-.3.4-.6.4zm1-4.4h-.1c-.3-.1-.5-.4-.4-.7.2-.8.4-1.5.6-2.2.1-.3.4-.4.7-.3.3.1.4.4.4.7-.2.6-.4 1.3-.6 2.1-.1.3-.3.4-.6.4zm1.3-4.2c-.3 0-.6-.2-.6-.6v-.2l.2-.5c.1-.3.4-.4.7-.3.3.1.4.4.3.7l-.2.5c.1.2-.1.4-.4.4z\"><\/path>\n                <\/g>\n                <path id=\"Rectangle_231\" class=\"st2\" d=\"M1373.9 88h.5v63.9h-.5z\"><\/path>\n                <path id=\"Path_1833\" class=\"st0\" d=\"M1235.1 109.6l.3 1.1H1374v-1.1h-138.9z\"><\/path>\n                <path id=\"Path_1834\" class=\"st0\" d=\"M1235.1 130.8l.3 1.1H1374v-1.1h-138.9z\"><\/path>\n                <path id=\"Path_1835\" class=\"st0\" d=\"M1235.1 152l.3 1.1H1374V152h-138.9z\"><\/path>\n                <path id=\"Path_1836\" class=\"st0\" d=\"M1235.1 88.4l.3 1.1H1374v-1.1h-138.9z\"><\/path>\n            <\/g>\n            <\/g>\n        <\/g>\n    <\/svg>",
+            "heading": "Roman Blinds",
+            "text": "",
+            "block_link": "#smartfit™-honeycomb-blinds"
+          }
+        }
+      },
+      "block_order": [
+        "16614992141cdd0c6b-0",
+        "16614992141cdd0c6b-1",
+        "16614992141cdd0c6b-2",
+        "2e53a8c1-312e-42c6-9743-bc52d129bcd0",
+        "11d54465-2738-4d37-9ebf-f476d5badead"
+      ],
+      "settings": {
+        "class_name": "product-svg-icons",
+        "heading": "",
+        "description": "",
+        "text_alignment": "center",
+        "icon_position": "top",
+        "icon_size": "xlarge",
+        "heading_size": "large",
+        "mobile_swipe": true,
+        "color_bg": "#eff2fa",
+        "color_heading": "#103a3a",
+        "color_text": "#103a3a",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "207dde71-db5b-4d76-a9a8-0d283638bde3": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15949306069165__207dde71-db5b-4d76-a9a8-0d283638bde3-16699500442f9b2cff-1": {
+          "type": "heading",
+          "settings": {
+            "text": "",
+            "size": "h2"
+          }
+        },
+        "template--15949306069165__207dde71-db5b-4d76-a9a8-0d283638bde3-16699500442f9b2cff-0": {
+          "type": "subheading",
+          "settings": {
+            "text": ""
+          }
+        },
+        "template--15949306069165__207dde71-db5b-4d76-a9a8-0d283638bde3-16699500442f9b2cff-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our collection of DIY blinds has made it easier than ever to update your rooms with premium window treatments that tick all of your boxes. The most prevalent challenge held by those who are refurbishing their space is the balancing act between style and substance. These concerns are now a thing of the past. We offer extensive customisation options that enable you to freely design your ideal DIY shutters and blinds online. Not only can you adjust their cosmetic qualities to meet your stylistic preferences, but you can also fine tune your desired model to ensure that it functions to your exact liking. <\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15949306069165__207dde71-db5b-4d76-a9a8-0d283638bde3-16699500442f9b2cff-1",
+        "template--15949306069165__207dde71-db5b-4d76-a9a8-0d283638bde3-16699500442f9b2cff-0",
+        "template--15949306069165__207dde71-db5b-4d76-a9a8-0d283638bde3-16699500442f9b2cff-2"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "9655f8d2-3031-4859-b8b3-f52dcda283ae": {
+      "type": "multi-steps",
+      "blocks": {
+        "template--16060133802157__9655f8d2-3031-4859-b8b3-f52dcda283ae-16787501783ce137f3-0": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"64\" height=\"64\" viewbox=\"0 0 64 64\" fill=\"none\">\n<path d=\"M42 28V25C42 23.6739 41.4732 22.4021 40.5355 21.4645C39.5978 20.5268 38.3261 20 37 20C35.6739 20 34.4021 20.5268 33.4645 21.4645C32.5268 22.4021 32 23.6739 32 25V9C32 7.67392 31.4732 6.40215 30.5355 5.46447C29.5978 4.52678 28.3261 4 27 4C25.6739 4 24.4021 4.52678 23.4645 5.46447C22.5268 6.40215 22 7.67392 22 9V39.325L16.525 29.825C15.8619 28.6746 14.7691 27.8348 13.4868 27.4902C12.2045 27.1456 10.8379 27.3245 9.68749 27.9875C8.53711 28.6505 7.69725 29.7434 7.35265 31.0257C7.00805 32.308 7.18695 33.6746 7.84999 34.825C16 52 20.95 58 32 58C34.6264 58 37.2271 57.4827 39.6537 56.4776C42.0802 55.4725 44.285 53.9993 46.1421 52.1421C47.9993 50.285 49.4725 48.0802 50.4776 45.6537C51.4827 43.2272 52 40.6264 52 38V28C52 26.6739 51.4732 25.4021 50.5355 24.4645C49.5978 23.5268 48.3261 23 47 23C45.6739 23 44.4021 23.5268 43.4645 24.4645C42.5268 25.4021 42 26.6739 42 28V28Z\" stroke=\"#26375F\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<\/svg>",
+            "heading": "Heading",
+            "text": ""
+          }
+        },
+        "template--16060133802157__9655f8d2-3031-4859-b8b3-f52dcda283ae-16787501783ce137f3-1": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"48\" height=\"48\" viewbox=\"0 0 48 48\" fill=\"none\">\n<path d=\"M30.4339 5.55782L5.56139 30.4303C4.97561 31.0161 4.97561 31.9658 5.56139 32.5516L15.4401 42.4304C16.0259 43.0161 16.9757 43.0161 17.5614 42.4304L42.4339 17.5579C43.0197 16.9721 43.0197 16.0223 42.4339 15.4365L32.5552 5.55782C31.9694 4.97204 31.0197 4.97204 30.4339 5.55782Z\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M24.75 11.25L30.75 17.25\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M18 18L24 24\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M11.25 24.75L17.25 30.75\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<\/svg>",
+            "heading": "Measure",
+            "text": ""
+          }
+        },
+        "template--16060133802157__9655f8d2-3031-4859-b8b3-f52dcda283ae-16787501783ce137f3-2": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"64\" height=\"65\" viewbox=\"0 0 64 65\" fill=\"none\">\n<path d=\"M22.5 54.0222C22.5 55.4029 21.3807 56.5222 20 56.5222C18.6193 56.5222 17.5 55.4029 17.5 54.0222C17.5 52.6415 18.6193 51.5222 20 51.5222C21.3807 51.5222 22.5 52.6415 22.5 54.0222Z\" fill=\"black\" stroke=\"#26375F\" stroke-width=\"3\"><\/path>\n<path d=\"M48.5 54.0222C48.5 55.4029 47.3807 56.5222 46 56.5222C44.6193 56.5222 43.5 55.4029 43.5 54.0222C43.5 52.6415 44.6193 51.5222 46 51.5222C47.3807 51.5222 48.5 52.6415 48.5 54.0222Z\" fill=\"black\" stroke=\"#26375F\" stroke-width=\"3\"><\/path>\n<path d=\"M10.575 18.0222H55.425L48.825 41.1222C48.5895 41.9606 48.0852 42.6984 47.3897 43.2223C46.6941 43.7463 45.8458 44.0273 44.975 44.0222H21.025C20.1542 44.0273 19.3059 43.7463 18.6103 43.2223C17.9148 42.6984 17.4105 41.9606 17.175 41.1222L8.125 9.47222C8.00541 9.0541 7.75279 8.68636 7.40543 8.42471C7.05806 8.16306 6.63488 8.02176 6.2 8.02222H2\" stroke=\"#26375F\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<\/svg>",
+            "heading": "Order",
+            "text": ""
+          }
+        },
+        "1f6d61f7-69b3-480a-9ed0-c54633dd821e": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"64\" height=\"64\" viewbox=\"0 0 64 64\" fill=\"none\">\n<path d=\"M36.9313 12H38.4314C38.4314 11.1716 37.7598 10.5 36.9313 10.5V12ZM10.6673 12L10.6671 13.5H10.6673V12ZM5.34735 17.72L3.8513 17.8288L3.85133 17.8292L5.34735 17.72ZM6.12601 28.3867L7.62207 28.2779L7.62203 28.2775L6.12601 28.3867ZM11.446 33.3333V31.8333H11.4458L11.446 33.3333ZM36.9313 33.3333V34.8333C37.7598 34.8333 38.4314 34.1618 38.4314 33.3333H36.9313ZM23.478 33.3333L24.8878 32.8209C24.6723 32.228 24.1089 31.8333 23.478 31.8333V33.3333ZM11.598 33.3333V31.8333C11.1087 31.8333 10.6501 32.072 10.3694 32.4728C10.0887 32.8736 10.0211 33.3861 10.1883 33.846L11.598 33.3333ZM17.05 48.3253L18.4598 47.8129L18.4597 47.8127L17.05 48.3253ZM22.2954 52L22.2953 53.5H22.2954V52ZM27.5407 44.5107L26.1309 45.0231L26.131 45.0234L27.5407 44.5107ZM44.9314 16H46.4314C46.4314 15.1716 45.7598 14.5 44.9314 14.5V16ZM36.9314 16V14.5C36.1029 14.5 35.4314 15.1716 35.4314 16H36.9314ZM36.9314 29.3333H35.4314C35.4314 30.1618 36.1029 30.8333 36.9314 30.8333V29.3333ZM44.9314 29.3333V30.8333C45.7598 30.8333 46.4314 30.1618 46.4314 29.3333H44.9314ZM44.9314 21.1667C44.1029 21.1667 43.4314 21.8382 43.4314 22.6667C43.4314 23.4951 44.1029 24.1667 44.9314 24.1667V21.1667ZM58.2647 24.1667C59.0931 24.1667 59.7647 23.4951 59.7647 22.6667C59.7647 21.8382 59.0931 21.1667 58.2647 21.1667V24.1667ZM36.9313 10.5H10.6673V13.5H36.9313V10.5ZM10.6675 10.5C9.72836 10.4999 8.79924 10.6934 7.93817 11.0684L9.13604 13.8188C9.61908 13.6085 10.1403 13.4999 10.6671 13.5L10.6675 10.5ZM7.93817 11.0684C7.07711 11.4434 6.30259 11.9918 5.66297 12.6796L7.8597 14.7227C8.21852 14.3369 8.653 14.0292 9.13604 13.8188L7.93817 11.0684ZM5.66297 12.6796C5.02334 13.3673 4.53235 14.1795 4.22065 15.0654L7.0506 16.0611C7.22546 15.5641 7.50089 15.1085 7.8597 14.7227L5.66297 12.6796ZM4.22065 15.0654C3.90894 15.9513 3.78321 16.892 3.8513 17.8288L6.8434 17.6113C6.8052 17.0858 6.87574 16.5581 7.0506 16.0611L4.22065 15.0654ZM3.85133 17.8292L4.63 28.4959L7.62203 28.2775L6.84337 17.6108L3.85133 17.8292ZM4.62996 28.4954C4.75515 30.2176 5.52767 31.8285 6.7922 33.0043L8.83503 30.8073C8.12566 30.1477 7.69229 29.244 7.62207 28.2779L4.62996 28.4954ZM6.7922 33.0043C8.05673 34.1801 9.71951 34.8336 11.4462 34.8333L11.4458 31.8333C10.4772 31.8335 9.5444 31.4669 8.83503 30.8073L6.7922 33.0043ZM11.446 34.8333H36.9313V31.8333H11.446V34.8333ZM38.4314 33.3333V12H35.4313V33.3333H38.4314ZM23.478 31.8333H11.598V34.8333H23.478V31.8333ZM10.1883 33.846L15.6403 48.838L18.4597 47.8127L13.0077 32.8207L10.1883 33.846ZM15.6403 48.8378C16.1369 50.204 17.0419 51.3843 18.2325 52.2184L19.9538 49.7614C19.2676 49.2806 18.746 48.6003 18.4598 47.8129L15.6403 48.8378ZM18.2325 52.2184C19.4231 53.0525 20.8416 53.4999 22.2953 53.5L22.2954 50.5C21.4576 50.5 20.64 50.2421 19.9538 49.7614L18.2325 52.2184ZM22.2954 53.5C27.2097 53.5 30.6302 48.6163 28.9503 43.9979L26.131 45.0234C27.0992 47.6851 25.1277 50.5 22.2954 50.5V53.5ZM28.9504 43.9983L24.8878 32.8209L22.0683 33.8457L26.1309 45.0231L28.9504 43.9983ZM44.9314 14.5H36.9314V17.5H44.9314V14.5ZM35.4314 16V29.3333H38.4314V16H35.4314ZM36.9314 30.8333H44.9314V27.8333H36.9314V30.8333ZM46.4314 29.3333V16H43.4314V29.3333H46.4314ZM44.9314 24.1667H58.2647V21.1667H44.9314V24.1667Z\" fill=\"#26375F\"><\/path>\n<\/svg>",
+            "heading": "Install",
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16060133802157__9655f8d2-3031-4859-b8b3-f52dcda283ae-16787501783ce137f3-0",
+        "template--16060133802157__9655f8d2-3031-4859-b8b3-f52dcda283ae-16787501783ce137f3-1",
+        "template--16060133802157__9655f8d2-3031-4859-b8b3-f52dcda283ae-16787501783ce137f3-2",
+        "1f6d61f7-69b3-480a-9ed0-c54633dd821e"
+      ],
+      "settings": {
+        "heading": "Why Choose DIY?",
+        "description": "<p>Measure-and-install business models have perpetuated an idea that customised window shades are exorbitantly priced. Our online process allows us to avoid these needless expenses, and passes the savings back to you. When ordering with Veneta, your DIY custom blinds are manufactured according to the measurements you provide, which means that they are perfectly designed to fit the dimension of your specific windows. <\/p><p>Adopting a DIY approach isn’t just favourable for anyone looking for budget-friendly blinds. Our engaging design features make it possible to model your own unique window coverings precisely to your taste. Whether you’re passionate about modifying the look of your blinds to have them complement the aesthetics of your space, or have specific needs which require distinct alterations to be made to their functionality, our offering of DIY blinds guarantees that you won’t have to make any compromises when ordering your new window treatments. <\/p>",
+        "text_alignment": "center",
+        "icon_position": "top",
+        "icon_size": "xlarge",
+        "heading_size": "large",
+        "mobile_swipe": false,
+        "button_text": "Shop Now",
+        "button_link": "shopify:\/\/pages\/shop-now",
+        "color_bg": "#26375f",
+        "color_heading": "#ffffff",
+        "color_text": "#ffffff",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "166150486279beafd1": {
+      "type": "honeycomb-blinds-page-product-highlights",
+      "blocks": {
+        "ac8b85e7-44ce-4abc-9ca9-025e5b123ee3": {
+          "type": "content",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Cordless.gif",
+            "step_link": "",
+            "step_heading": "Cordless"
+          }
+        },
+        "7171219b-956f-47f4-a7e3-eda3563b2044": {
+          "type": "content",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Cordloop.gif",
+            "step_link": "",
+            "step_heading": "Cordloop"
+          }
+        },
+        "bb86c5cb-8c0c-48db-8b51-778ed8e9bbf7": {
+          "type": "content",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Cell_Options.gif",
+            "step_link": "",
+            "step_heading": "Multiple Cell Options"
+          }
+        },
+        "9b7b242d-9a7a-4682-a06c-6c8852d1a620": {
+          "type": "content",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Smartfit.gif",
+            "step_link": "",
+            "step_heading": "Smartfit"
+          }
+        },
+        "fd1201eb-db24-48aa-9a96-fff984867be2": {
+          "type": "content",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Vertical.gif",
+            "step_link": "",
+            "step_heading": "Vertical"
+          }
+        }
+      },
+      "block_order": [
+        "ac8b85e7-44ce-4abc-9ca9-025e5b123ee3",
+        "7171219b-956f-47f4-a7e3-eda3563b2044",
+        "bb86c5cb-8c0c-48db-8b51-778ed8e9bbf7",
+        "9b7b242d-9a7a-4682-a06c-6c8852d1a620",
+        "fd1201eb-db24-48aa-9a96-fff984867be2"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Honeycomb Blind - Options",
+        "summry": "<p>Build your blind how you want it - select from colours, cell sizes & fabric transparencies. You can also select your control types, cordless, corded or cordloop. Honeycomb Blinds offer many customisation options. Make your blind how you want it to look and function, the choice is yours.<\/p>"
+      }
+    },
+    "c3eeb2b5-7a1b-4951-9229-9c07c84c5df7": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15949306069165__c3eeb2b5-7a1b-4951-9229-9c07c84c5df7-1669950131b69135c6-0": {
+          "type": "subheading",
+          "settings": {
+            "text": ""
+          }
+        },
+        "template--15949306069165__c3eeb2b5-7a1b-4951-9229-9c07c84c5df7-1669950131b69135c6-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Our Premium Collection Of DIY Window Coverings",
+            "size": "h2"
+          }
+        },
+        "template--15949306069165__c3eeb2b5-7a1b-4951-9229-9c07c84c5df7-1669950131b69135c6-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>It’s easy to forget that DIY blinds aren’t simply ornamental decorations. They serve an array of practical functions too. This includes controlling exterior lighting, managing your privacy, and maintaining comfortable temperatures in your room. The list goes on. We offer a varied range of window treatments, with each model leaning towards their own distinct benefits. Furthermore, our online design features take this a step further by allowing you to calibrate your order to include additional advantages. Browse our offering below to discover the do it yourself blinds that are best suited to you. <\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15949306069165__c3eeb2b5-7a1b-4951-9229-9c07c84c5df7-1669950131b69135c6-0",
+        "template--15949306069165__c3eeb2b5-7a1b-4951-9229-9c07c84c5df7-1669950131b69135c6-1",
+        "template--15949306069165__c3eeb2b5-7a1b-4951-9229-9c07c84c5df7-1669950131b69135c6-2"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "1661333812b9a5407e": {
+      "type": "cust-testimonials",
+      "blocks": {
+        "16613338112f33a461-0": {
+          "type": "testimonial",
+          "settings": {
+            "featuedImg": "shopify:\/\/shop_images\/127-Barbarella-Dr-6.jpg",
+            "authheading": "<p><strong>Love the honeycomb texture.<\/strong><\/p>",
+            "authsubheading": "",
+            "authdesc": "<p>“I love the look of our new honeycomb blinds, we have the top down bottom up so it lets us control light and privacy at the same time, very versatile...”<\/p>",
+            "authImg": "shopify:\/\/shop_images\/circle-10.png",
+            "authName": "Rohit V.",
+            "authtimecontent": "3 days ago",
+            "reviewsStart": 100,
+            "show_ratings": true
+          }
+        },
+        "16613338112f33a461-1": {
+          "type": "testimonial",
+          "settings": {
+            "featuedImg": "shopify:\/\/shop_images\/Honeycomb-Vertical-Glacier-White.jpg",
+            "authheading": "<p><strong>Feels warmer at night when the temperature drops<\/strong><\/p>",
+            "authsubheading": "",
+            "authdesc": "<p>\"We really noticed the temperature difference when we installed the honeycomb vertical on our glass sliding doors...\"<\/p>",
+            "authImg": "shopify:\/\/shop_images\/circle-2.png",
+            "authName": "Carrie P.",
+            "authtimecontent": "12 days ago",
+            "reviewsStart": 100,
+            "show_ratings": true
+          }
+        },
+        "c2efd731-db75-4463-84fb-90c62a15b092": {
+          "type": "testimonial",
+          "settings": {
+            "featuedImg": "shopify:\/\/shop_images\/Cellular_Chocolate_3_cmyk.jpg",
+            "authheading": "<p>Smartfit solved our dilemma<\/p>",
+            "authsubheading": "",
+            "authdesc": "<p>\"We had a dilemma on how we could add some privacy to our french doors, Smartfit solved that easily just wish we had these years ago...\"<\/p>",
+            "authImg": "shopify:\/\/shop_images\/circle-5.png",
+            "authName": "Katie C.",
+            "authtimecontent": "",
+            "reviewsStart": 100,
+            "show_ratings": true
+          }
+        }
+      },
+      "block_order": [
+        "16613338112f33a461-0",
+        "16613338112f33a461-1",
+        "c2efd731-db75-4463-84fb-90c62a15b092"
+      ],
+      "disabled": true,
+      "settings": {
+        "ContainerWidth": "1148px",
+        "title": "",
+        "summry": "",
+        "secBgColor": "",
+        "backgroundPositionDesk": "bottom right",
+        "backgroundPositionMob": "bottom right",
+        "testimonial_icon1": "shopify:\/\/shop_images\/untitled.png",
+        "icon_link1": "shopify:\/\/pages\/100-satisfaction-guarantee",
+        "testimonial_icon_title1": "<p><strong>Zero Risk Guarantee<\/strong><\/p>",
+        "testimonial_icon2": "shopify:\/\/shop_images\/untitled_1.png",
+        "icon_link2": "shopify:\/\/collections\/colour-samples",
+        "testimonial_icon_title2": "<p><strong>Free Samples<\/strong><\/p>",
+        "testimonial_icon3": "shopify:\/\/shop_images\/untitled_2.png",
+        "icon_link3": "shopify:\/\/pages\/book-consultation",
+        "testimonial_icon_title3": "<p><strong>Video Consult<\/strong><\/p>",
+        "autoplay": true,
+        "autoplay_length": 5,
+        "pTopDesk": 60,
+        "pBotDesk": 120,
+        "pTopMob": 0,
+        "pBotMob": 40
+      }
+    },
+    "db4f0cd9-323b-4e6f-a55a-c904f19ee338": {
+      "type": "custom-html",
+      "disabled": true,
+      "settings": {
+        "custom_html": "<div class=\"section-header\">\n  <h2 class=\"h2\">Honeycomb Blind Reviews<\/h2>\n<\/div>\n<div class=\"okeReviews-widget-holder\" data-oke-reviews-widget=\"\" data-oke-reviews-collection-id=\"f22bf649-4812-4ef4-b189-328b1f97dc8d\"><\/div>"
+      }
+    },
+    "f657f33c-fbb0-4e8f-acae-547eea98d324": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15949306069165__f657f33c-fbb0-4e8f-acae-547eea98d324-1669950131b69135c6-1": {
+          "type": "heading",
+          "settings": {
+            "text": "DIY Honeycomb Blinds",
+            "size": "h3"
+          }
+        },
+        "template--15949306069165__f657f33c-fbb0-4e8f-acae-547eea98d324-1669950131b69135c6-0": {
+          "type": "subheading",
+          "settings": {
+            "text": ""
+          }
+        },
+        "template--15949306069165__f657f33c-fbb0-4e8f-acae-547eea98d324-1669950131b69135c6-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>DIY honeycomb blinds are also regularly referred to as cellular blinds. These names are derived from their hollow pleated cells which fold into themselves when closed. Not only does their unique design contribute to their distinctive appearance, but also innately provides effective insulative qualities that enables you to consistently maintain a pleasant temperature throughout your space. <br\/><br\/>We offer a varied collection of these cellular shades so you can be sure that you can find a model which is best suited to your home. Our variations include the Bottom Up, Top Down Bottom Up, Day Night, Vertical, Smartfit, and Skylight. While all of these options include the same insulative qualities as a standard set of DIY honeycomb blinds, some offer additional benefits, such as greater control over lighting.<\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15949306069165__f657f33c-fbb0-4e8f-acae-547eea98d324-1669950131b69135c6-1",
+        "template--15949306069165__f657f33c-fbb0-4e8f-acae-547eea98d324-1669950131b69135c6-0",
+        "template--15949306069165__f657f33c-fbb0-4e8f-acae-547eea98d324-1669950131b69135c6-2"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "16613191338b0f7662": {
+      "type": "new-image-with-text-slideshow",
+      "settings": {
+        "title": "",
+        "summry": "",
+        "image": "shopify:\/\/shop_images\/plissegordijnen_woonkamer_17_-_black_ink_c4201_-_sint_anna_parochie.jpg",
+        "heading": "Honeycomb Blinds",
+        "sub_heading": "<p><strong>Will Honeycomb Blinds reduce your power bill?<\/strong><\/p>",
+        "content": "Honeycomb blinds are the ‘cleverly simple’ solution to furnishing your windows. In fact, they are the most energy-efficient blinds on the market and help balance climate extremes, making your home warmer in winter and cooler in summer.",
+        "button_text": "Design your honeycomb blind",
+        "button_link": "https:\/\/venetablinds.com.au\/pages\/honeycomb-blinds-collection",
+        "mobile_height": "mobile-height-350",
+        "desktop_height": "desktop-height-650",
+        "desktop_image_width": "large",
+        "layout": "image_first",
+        "content_position": "text-left",
+        "full_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "7ab085e2-89d0-4516-9b13-b952d6b21464": {
+      "type": "rich-text",
+      "blocks": {
+        "289f574c-4aa3-47ac-b8ed-5c6bc6df8d94": {
+          "type": "heading",
+          "settings": {
+            "text": "DIY Venetian Blinds",
+            "size": "h3"
+          }
+        },
+        "cf3ea06e-908e-4c9b-9a57-99e829ebe531": {
+          "type": "subheading",
+          "settings": {
+            "text": ""
+          }
+        },
+        "0be66a27-3595-4965-b8be-881819614138": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Venetians are one of our most popular types of DIY blinds due to their elegant qualities. They are characterised by their charming louvres, which also offer superior control over lighting when compared to other window coverings. This is because in addition to being able to raise and lower louvres, they may also be angled to compensate for the position of the sun throughout the day. <br\/><br\/>Our collection of DIY venetian blinds are available in three different materials - Timber, PVC, and Aluminium. Each variant provides their own valuable qualities that you may be looking to get out of your blinds. Timber has a rustic appearance which lends to a natural aesthetic. PVC is water resistant, which means it is impervious to mould, and will not warp in damp environments - like a bathroom. Aluminium is our most affordable option but also presents a sleek metallic finish. <br\/><br\/>Our choice of material is just the first of many customisation options you can apply to your order. You can also modify the dimension, colour, size of slats, frame fitting, and drive control. For instance, our DIY venetian blinds come with corded and cordless options. The latter being a fitting choice for spaces that are regularly occupied by younger children. Explore our full range of personalisation options to draft your dream DIY blinds now. <\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "289f574c-4aa3-47ac-b8ed-5c6bc6df8d94",
+        "cf3ea06e-908e-4c9b-9a57-99e829ebe531",
+        "0be66a27-3595-4965-b8be-881819614138"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "6ada4542-f565-4fe3-8fd3-96e9f0ff519f": {
+      "type": "new-image-with-text-slideshow",
+      "settings": {
+        "title": "",
+        "summry": "",
+        "image": "shopify:\/\/shop_images\/Rectangle_152_1_c7d68182-cc44-4800-aae9-1bf392557f13.webp",
+        "heading": "Venetian Blinds",
+        "sub_heading": "<p><strong>Are Venetian Blinds still fashionable?<\/strong><\/p>",
+        "content": "Venetian Blinds today have advanced a lot compared with the past. Our Timber Venetian Blinds & PVC Venetian Blinds have cordless control options available, and feature SmartPrivacy® with no light leakage through slats as they do not have holes like other venetian blinds on the market.",
+        "button_text": "Design your venetian Blind",
+        "button_link": "shopify:\/\/pages\/venetian-blinds-collection",
+        "mobile_height": "mobile-height-350",
+        "desktop_height": "desktop-height-650",
+        "desktop_image_width": "large",
+        "layout": "text_first",
+        "content_position": "text-left",
+        "full_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "80d98835-32ca-430f-aa90-785a1f81ab42": {
+      "type": "rich-text",
+      "blocks": {
+        "190c1e8a-78f6-4abf-ac2f-4667e49cf7f4": {
+          "type": "heading",
+          "settings": {
+            "text": "DIY Roller Blinds",
+            "size": "h3"
+          }
+        },
+        "5094c642-89ad-42c6-82e5-91edf93116df": {
+          "type": "subheading",
+          "settings": {
+            "text": ""
+          }
+        },
+        "0e835931-a1e1-46db-89d7-ed842ba9d5b0": {
+          "type": "text",
+          "settings": {
+            "text": "<p>If you’re looking for no-nonsense window shades then DIY roller blinds are just for you. Despite their perceived simplicity, we’ve introduced a couple of innovative variations that provide must-have improvements to their functionality. <br\/><br\/>Our Designer range features our convenient Smartglide® technology, which allows you to effortlessly raise and lower your blinds with a gentle finger prompt. Our Day Night models feature the same Smartglide® technology as our Designer range, but contain two separate roller blinds on a single frame. This allows you to have separate fabrics with varying levels of opacity; either of which may be more appropriate for different times of the day. For those who want to keep it conventional, we also have our Essentials range, which includes the intuitive chain driven rollers we’ve all come to know and love.<br\/><\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "190c1e8a-78f6-4abf-ac2f-4667e49cf7f4",
+        "5094c642-89ad-42c6-82e5-91edf93116df",
+        "0e835931-a1e1-46db-89d7-ed842ba9d5b0"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "c8857a9a-c8aa-4eec-8fc7-ed587ccf1757": {
+      "type": "new-image-with-text-slideshow",
+      "settings": {
+        "title": "",
+        "summry": "",
+        "image": "shopify:\/\/shop_images\/roller_1_38911032-cc24-426b-9f12-0aa78350ab78.jpg",
+        "heading": "Roller Blinds",
+        "sub_heading": "",
+        "content": "Sustainability and reducing our footprint on the environment are also a core philosophy of all products manufactured by Veneta®",
+        "button_text": "Design your roller blind",
+        "button_link": "shopify:\/\/pages\/roller-blinds-collection",
+        "mobile_height": "mobile-height-350",
+        "desktop_height": "desktop-height-650",
+        "desktop_image_width": "large",
+        "layout": "image_first",
+        "content_position": "text-left",
+        "full_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "da21158c-f435-44d3-b0d6-5c92b61e7326": {
+      "type": "rich-text",
+      "blocks": {
+        "acc3553a-ae70-49b3-b175-7c08678bb629": {
+          "type": "heading",
+          "settings": {
+            "text": "DIY Plantation Shutters",
+            "size": "h3"
+          }
+        },
+        "5bed1cc5-05a6-4bd7-8924-a721a9763294": {
+          "type": "subheading",
+          "settings": {
+            "text": ""
+          }
+        },
+        "3bd1dc2f-0075-44c1-a5fb-c79268141256": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At first glance, DIY plantation shutters look quite similar to timber venetians. However, these shutters forgo the elegance of venetian blinds in favour of a more vigorous look. Distinguished by their sturdy louvres, our range of shutters are arguably amongst the most durable window treatments available online. <br\/><br\/>Available in various shades of white, our range DIY plantation shutters are able to match the decor of any contemporary home or workspace. Like all blinds and shutters in Veneta’s catalogue, you may modify your order to your liking. Selecting your preferred blade size, frame fitting, tilt control mechanism, sizing, orientation of the panels, and more. <\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "acc3553a-ae70-49b3-b175-7c08678bb629",
+        "5bed1cc5-05a6-4bd7-8924-a721a9763294",
+        "3bd1dc2f-0075-44c1-a5fb-c79268141256"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "e5d383f7-227a-4ca5-94eb-5ab364ea6f38": {
+      "type": "new-image-with-text-slideshow",
+      "settings": {
+        "title": "",
+        "summry": "",
+        "image": "shopify:\/\/shop_images\/Van_der_Burgt_9_218c7a97-e57c-41a1-bce6-c71024e42655.jpg",
+        "heading": "Plantation Shutters",
+        "sub_heading": "<p><strong>Why choose Plantation Shutters?<\/strong><\/p>",
+        "content": "Veneta®  Plantation Shutters will add a touch of luxury to your home. Our window shutters are fully customisable with a choice of panel configuration options and revolutionary InvisibleTilt™ (clear view) internal rack and pinion tilt mechanism gives precise light, view and privacy control.",
+        "button_text": "Design your plantation shutter",
+        "button_link": "shopify:\/\/pages\/plantation-shutters-collection",
+        "mobile_height": "mobile-height-350",
+        "desktop_height": "desktop-height-650",
+        "desktop_image_width": "large",
+        "layout": "text_first",
+        "content_position": "text-left",
+        "full_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "c68dba03-9c6c-4454-8cda-34984ad02291": {
+      "type": "rich-text",
+      "blocks": {
+        "fd35ec3d-d619-494a-ba77-660b4831f1f3": {
+          "type": "heading",
+          "settings": {
+            "text": "DIY Roman Blinds",
+            "size": "h3"
+          }
+        },
+        "3fbffb42-9622-417d-833a-b823347e6696": {
+          "type": "subheading",
+          "settings": {
+            "text": ""
+          }
+        },
+        "1a214504-5a08-4008-b3a8-fb6399d27569": {
+          "type": "text",
+          "settings": {
+            "text": "<p>DIY roman blinds offer a timeless style, with their traditional draping textures adding a layer of sophistication to any space. At Veneta, we’ve made some small changes behind the scenes to make sure our DIY roman shades have all the great features you’ve come to expect, while still maintaining its classic appearance. <br\/><br\/>If you’re interested in the cordless variation because of its inherent child safety qualities, then you’d be glad to hear that we also offer the option to include an unobtrusive extension pole. This will allow anyone who is unable to reach the full height of the shades to effortlessly operate them. <br\/><\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "fd35ec3d-d619-494a-ba77-660b4831f1f3",
+        "3fbffb42-9622-417d-833a-b823347e6696",
+        "1a214504-5a08-4008-b3a8-fb6399d27569"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "8cf50040-6dae-4be6-a698-72ba0f433e55": {
+      "type": "new-image-with-text-slideshow",
+      "settings": {
+        "title": "",
+        "summry": "",
+        "image": "shopify:\/\/shop_images\/roman-blinds-veneta-interior-lounge_1080x_66f1c39b-5331-42e1-81a2-165db134ead6.webp",
+        "heading": "Roman Blinds",
+        "sub_heading": "",
+        "content": "Custom-made Roman blinds fit perfectly within your window reveal, or mount them over the architrave. They add comfort and elegance to any room.",
+        "button_text": "Design your roman blind",
+        "button_link": "shopify:\/\/pages\/roman-blinds-collection",
+        "mobile_height": "mobile-height-350",
+        "desktop_height": "desktop-height-650",
+        "desktop_image_width": "large",
+        "layout": "image_first",
+        "content_position": "text-left",
+        "full_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "1c0fb571-e189-460c-a4d0-413f41a92ef1": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15949306069165__1c0fb571-e189-460c-a4d0-413f41a92ef1-166995021080af9217-0": {
+          "type": "subheading",
+          "settings": {
+            "text": ""
+          }
+        },
+        "template--15949306069165__1c0fb571-e189-460c-a4d0-413f41a92ef1-166995021080af9217-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Spruce Up Your Space With A Zero Risk Guarantee",
+            "size": "h2"
+          }
+        },
+        "template--15949306069165__1c0fb571-e189-460c-a4d0-413f41a92ef1-166995021080af9217-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Don’t stress if you haven’t got any experience with DIY blinds. At Veneta, our process is highly intuitive; starting from the design phase right down to installation. If you’re still worried about messing up then you’ll be glad to hear that we offer an unbeatable <a href=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-guarantee\" target=\"_blank\" title=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-guarantee\">Zero Risk Guarantee<\/a>. This includes a lenient warranty, where we will replace your order even if you were to submit inaccurate measurements or were to accidentally damage your window coverings. <br\/><br\/>If you require further assistance, you can <a href=\"https:\/\/venetablinds.com.au\/pages\/book-consultation\" target=\"_blank\" title=\"https:\/\/venetablinds.com.au\/pages\/book-consultation\">book a virtual video consultation<\/a> where you may speak with one of our experienced Product Specialists. Whether you’re struggling with collecting measurements, can’t seem to figure out how to install your order, or want to know what will best suit your space, they’ll be able to give you advice on anything you’re unsure of.  We’re here to lend a helping hand at every step of the way.<br\/><br\/>With our amazing range of window shades, paired with our comprehensive Zero Risk Guarantee, there’s no better place to shop for DIY blinds online. Make sure to browse through our full collection today, and discover the perfect model to customise to your liking.<\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15949306069165__1c0fb571-e189-460c-a4d0-413f41a92ef1-166995021080af9217-0",
+        "template--15949306069165__1c0fb571-e189-460c-a4d0-413f41a92ef1-166995021080af9217-1",
+        "template--15949306069165__1c0fb571-e189-460c-a4d0-413f41a92ef1-166995021080af9217-2"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "1661315249fbd75939": {
+      "type": "new-text-with-icons",
+      "blocks": {
+        "166131524913af15ea-0": {
+          "type": "icon",
+          "settings": {
+            "icon": "none",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"48\" height=\"48\" viewbox=\"0 0 48 48\" fill=\"none\"> <path d=\"M24 33C32.2843 33 39 26.2843 39 18C39 9.71573 32.2843 3 24 3C15.7157 3 9 9.71573 9 18C9 26.2843 15.7157 33 24 33Z\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path> <path d=\"M24 27C28.9706 27 33 22.9706 33 18C33 13.0294 28.9706 9 24 9C19.0294 9 15 13.0294 15 18C15 22.9706 19.0294 27 24 27Z\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path> <path d=\"M33 30V45L24 40.5L15 45V30\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path> <\/svg>",
+            "heading": "Zero Risk Guarantee",
+            "text": "",
+            "block_link": "shopify:\/\/pages\/100-satisfaction-guarantee"
+          }
+        },
+        "166131524913af15ea-1": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"48\" height=\"48\" viewbox=\"0 0 48 48\" fill=\"none\">\n<path d=\"M24 4L4 14L24 24L44 14L24 4Z\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M4 34L24 44L44 34\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M4 24L24 34L44 24\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<\/svg>",
+            "heading": "Free Samples",
+            "text": "",
+            "block_link": "shopify:\/\/collections\/colour-samples"
+          }
+        },
+        "166131524913af15ea-2": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"48\" height=\"48\" viewbox=\"0 0 48 48\" fill=\"none\">\n<path d=\"M30.9563 37.5H23.0438C22.6926 37.5001 22.3531 37.6265 22.0875 37.8562L13.5 45V37.5H9C8.60218 37.5 8.22064 37.342 7.93934 37.0607C7.65804 36.7794 7.5 36.3978 7.5 36V9C7.5 8.60218 7.65804 8.22064 7.93934 7.93934C8.22064 7.65804 8.60218 7.5 9 7.5H39C39.3978 7.5 39.7794 7.65804 40.0607 7.93934C40.342 8.22064 40.5 8.60218 40.5 9V29.3063C40.497 29.5248 40.4469 29.7401 40.353 29.9375C40.2592 30.1349 40.1238 30.3097 39.9563 30.45L31.9125 37.1438C31.6469 37.3735 31.3074 37.4999 30.9563 37.5V37.5Z\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M27 22L21 18V26L27 22Z\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<\/svg>",
+            "heading": "Video Consult",
+            "text": "",
+            "block_link": "shopify:\/\/pages\/book-consultation"
+          }
+        },
+        "2069abba-afd3-45be-b3db-8a0dbc0282b5": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"48\" height=\"48\" viewbox=\"0 0 48 48\" fill=\"none\">\n<path d=\"M30.4339 5.55782L5.56139 30.4303C4.97561 31.0161 4.97561 31.9658 5.56139 32.5516L15.4401 42.4304C16.0259 43.0161 16.9757 43.0161 17.5614 42.4304L42.4339 17.5579C43.0197 16.9721 43.0197 16.0223 42.4339 15.4365L32.5552 5.55782C31.9694 4.97204 31.0197 4.97204 30.4339 5.55782Z\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M24.75 11.25L30.75 17.25\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M18 18L24 24\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<path d=\"M11.25 24.75L17.25 30.75\" stroke=\"#26375F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><\/path>\n<\/svg>",
+            "heading": "Measure Insurance",
+            "text": "",
+            "block_link": "shopify:\/\/pages\/veneta-measure-insurance"
+          }
+        }
+      },
+      "block_order": [
+        "166131524913af15ea-0",
+        "166131524913af15ea-1",
+        "166131524913af15ea-2",
+        "2069abba-afd3-45be-b3db-8a0dbc0282b5"
+      ],
+      "settings": {
+        "class_name": "",
+        "heading": "",
+        "description": "",
+        "text_alignment": "center",
+        "icon_position": "top",
+        "icon_size": "large",
+        "heading_size": "large",
+        "mobile_swipe": true,
+        "color_bg": "#f0f1f4",
+        "color_heading": "#103a3a",
+        "color_text": "#103a3a",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "how-to-install-faq-section": {
+      "type": "how-to-install-faq-section",
+      "blocks": {
+        "edfd16c8-87b0-4599-8169-bb3dd7db1708": {
+          "type": "faq-accordion",
+          "settings": {
+            "faq_questions": "<p>What are the benefits of choosing DIY window shades for your home?<\/p>",
+            "faq_answers": "<p>Do it yourself blinds provides many advantages, including being:<\/p><ul><li>Cost-effective: Save money on labour costs.<\/li><li>Easy to install: Save time and money by not having to hire a professional installer as our blinds are very easy to set up in the home.<\/li><li>Customisable: Have the freedom to choose the colour, fabric, and size that best fits your window and interior decor.<br\/><\/li><\/ul>"
+          }
+        },
+        "97e236c1-7fd3-42cc-924f-4da3a8cf457c": {
+          "type": "faq-accordion",
+          "settings": {
+            "faq_questions": "<p>How to install DIY blinds?<\/p>",
+            "faq_answers": "<p>The installation process for DIY blinds will vary depending on the type of blinds you are installing. However, the general steps remain the same: <br\/><\/p><ol><li>Fit installation brackets<\/li><li>Install blinds<\/li><li>Install Valance Connector (Optional)<\/li><li>Attach the Valance (Optional)<\/li><li>Hold down brackets<\/li><li>Attach Child Safety Cleat<\/li><\/ol><p><br\/>All our blinds come with a set of easy instructions. Guides are also available for you to download on our <a href=\"https:\/\/venetablinds.com.au\/pages\/how-to-install-your-blinds\" target=\"_blank\" title=\"https:\/\/venetablinds.com.au\/pages\/how-to-install-your-blinds\">How To Install<\/a> page.<\/p>"
+          }
+        },
+        "f5904ba7-3c19-4449-9a05-68924304ef69": {
+          "type": "faq-accordion",
+          "settings": {
+            "faq_questions": "<p>Is it cheaper to install your own blinds?<\/p>",
+            "faq_answers": "<p>Choosing to install your own blinds is noticeably cheaper when compared to the outdated measure-and-install business model. By not working with middlemen, renting expensive showrooms, or requiring an in-home visitation, we can instead pass these savings directly onto you. This approach can save you up to 70% on your DIY custom blinds. <\/p>"
+          }
+        },
+        "7054ccad-886e-427e-9333-ac959f4b89cb": {
+          "type": "faq-accordion",
+          "settings": {
+            "faq_questions": "<p>What is the best DIY method to prevent heat from entering through windows?<\/p>",
+            "faq_answers": "<p>By investing in premium window blinds, you can effectively regulate the temperature in your home by blocking out excess heat. Apart from controlling natural lighting, one of the primary functions of your window blinds is to prevent your living space from becoming uncomfortably hot. It’s important to note that some window coverings are able to block out heat more effectively than others. <\/p><p>For instance, our DIY honeycomb blinds have a unique cellular structure that provides superior insulation, which can maintain a comfortable temperature in your home. This reduces the need for cooling systems like fans or air conditioning. This makes them an ideal choice for individuals who prioritise energy conservation.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "edfd16c8-87b0-4599-8169-bb3dd7db1708",
+        "97e236c1-7fd3-42cc-924f-4da3a8cf457c",
+        "f5904ba7-3c19-4449-9a05-68924304ef69",
+        "7054ccad-886e-427e-9333-ac959f4b89cb"
+      ],
+      "settings": {
+        "main_title": "Have any questions?",
+        "sub_title": "We're here to guide you to our products"
+      }
+    },
+    "b1200804-baa2-4cf6-b237-e8581fd801e6": {
+      "type": "advance-text-with-icons",
+      "disabled": true,
+      "settings": {}
+    }
+  },
+  "order": [
+    "16479477632637c9a7",
+    "166149921468298dde",
+    "207dde71-db5b-4d76-a9a8-0d283638bde3",
+    "9655f8d2-3031-4859-b8b3-f52dcda283ae",
+    "166150486279beafd1",
+    "c3eeb2b5-7a1b-4951-9229-9c07c84c5df7",
+    "1661333812b9a5407e",
+    "db4f0cd9-323b-4e6f-a55a-c904f19ee338",
+    "f657f33c-fbb0-4e8f-acae-547eea98d324",
+    "16613191338b0f7662",
+    "7ab085e2-89d0-4516-9b13-b952d6b21464",
+    "6ada4542-f565-4fe3-8fd3-96e9f0ff519f",
+    "80d98835-32ca-430f-aa90-785a1f81ab42",
+    "c8857a9a-c8aa-4eec-8fc7-ed587ccf1757",
+    "da21158c-f435-44d3-b0d6-5c92b61e7326",
+    "e5d383f7-227a-4ca5-94eb-5ab364ea6f38",
+    "c68dba03-9c6c-4454-8cda-34984ad02291",
+    "8cf50040-6dae-4be6-a698-72ba0f433e55",
+    "1c0fb571-e189-460c-a4d0-413f41a92ef1",
+    "1661315249fbd75939",
+    "how-to-install-faq-section",
+    "b1200804-baa2-4cf6-b237-e8581fd801e6"
+  ]
+}

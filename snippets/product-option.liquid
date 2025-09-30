@@ -1,0 +1,160 @@
+{%- case option_type -%}
+  {%- when 'dropdown' -%}
+    <fieldset class="product-form__input product-form__input--dropdown">
+      <legend class="form__label" for="Option-{{ section.id }}-{{ forloop.index0 }}">
+        {{ option.name }}
+      </legend>
+      <div class="select">
+        <select
+          id="Option-{{ section.id }}-{{ forloop.index0 }}"
+          name="options[{{ option.name | escape }}]"
+          form="{{ product_form_id }}"
+        >
+          {%- for value in option.values -%}
+            <option
+              value="{{ value | escape }}"
+              {% if option.selected_value == value %}
+                selected="selected"
+              {% endif %}
+            >
+              {{ value }}
+            </option>
+          {%- endfor -%}
+        </select>
+      </div>
+    </fieldset>
+  {%- when 'button' -%}
+    <fieldset class="product-form__input product-form__input--block">
+      <legend class="form__label">
+        {{ option.name }}: <span class="form__label__value">{{ option.selected_value }}</span>
+      </legend>
+      {%- for value in option.values -%}
+        <input
+          type="radio"
+          id="{{ section.id }}-{{ option.position }}-{{ forloop.index0 }}"
+          name="{{ option.name }}"
+          value="{{ value | escape }}"
+          form="{{ product_form_id }}"
+          {% if option.selected_value == value %}
+            checked
+          {% endif %}
+        >
+        <label for="{{ section.id }}-{{ option.position }}-{{ forloop.index0 }}">
+          {{ value }}
+        </label>
+      {%- endfor -%}
+    </fieldset>
+  {%- when 'color' -%}
+    {%- liquid
+      assign custom_colors = settings.color_swatches | newline_to_br | split: '<br />'
+      assign key_array = ''
+      assign val_array = ''
+
+      for color in custom_colors
+        assign key = color | split: ':' | first | rstrip
+        assign value = color | split: ':' | last | lstrip
+        assign key_array = key_array | append: ',' | append: key
+        assign val_array = val_array | append: ',' | append: value
+      endfor
+
+      assign key_array = key_array | remove_first: ',' | strip_newlines | downcase | split: ','
+      assign val_array = val_array | remove_first: ',' | split: ','
+    -%}
+    {% if canonical_url contains 'honeycomb-standard-blinds'
+      or canonical_url contains 'top-down-bottom-up-blinds'
+      or canonical_url contains 'day-night-blinds'
+      or canonical_url contains 'vertical-blinds'
+      or canonical_url contains 'honeycomb-smartfit-blinds'
+      or canonical_url contains 'smartfit-day-night-honeycomb-blinds'
+      or canonical_url contains 'skylight-blinds'
+    %}
+      {% assign honeycomb = true %}
+    {% endif %}
+    {% if honeycomb %}
+      {% assign blockout = false %}
+      {% assign light-filter = false %}
+      {% assign sheer = false %}
+      {%- for value in option.values -%}
+        {% assign material_value = value | downcase %}
+        {% if material_value contains 'sheer' %}
+          {% assign sheer = true %}
+        {% elsif material_value contains 'light filter' %}
+          {% assign light-filter = true %}
+        {% elsif material_value contains 'blockout' %}
+          {% assign blockout = true %}
+        {% endif %}
+      {% endfor %}
+      <div class="variant-filters-wrapper">
+        <h6>Colours By Transparency</h6>
+      <div class="variant-filters">
+        {% if blockout %}
+        <button class="filter-btn active" data-filter="blockout">Blockout</button>
+        {% endif %}
+        {% if light-filter %}
+        <button class="filter-btn" data-filter="light-filter">Light Filter</button>
+        {% endif %}
+        {% if sheer %}
+        <button class="filter-btn" data-filter="sheer">Sheer</button>
+        {% endif %}
+      </div>
+      </div>
+      <script src="{{ 'product-page-filter.js' | asset_url }}" defer></script>
+    {% endif %}
+    <fieldset class="product-form__input product-form__input--color">
+      <legend class="form__label">
+        {{ option.name }}: <span class="form__label__value">{{ option.selected_value }}</span>
+      </legend>
+
+      {%- for value in option.values -%}
+        <input
+          type="radio"
+          id="{{ section.id }}-{{ option.position }}-{{ forloop.index0 }}"
+          name="{{ option.name }}"
+          value="{{ value | escape }}"
+          form="{{ product_form_id }}"
+          {% if option.selected_value == value %}
+            checked
+          {% endif %}
+        >
+        {%- liquid
+          assign color_value = value | downcase | escape
+
+          for custom_color in key_array
+            if custom_color == color_value
+              assign color_value = val_array[forloop.index0]
+            endif
+          endfor
+
+          if color_value contains '.'
+            assign bg_value = color_value | file_url
+            assign color_value = 'var(--bg-body)'
+          endif
+        -%}
+
+        {% for variant in product.variants %}
+          {% if variant.title contains value %}
+            {% if variant.image != blank %}
+              {% assign bg_value = variant.image | img_url %}
+            {% endif %}
+          {% endif %}
+        {% endfor %}
+
+        {% assign material_value = value | downcase %}
+        {% if material_value contains 'sheer' %}
+          {% assign material = 'sheer' %}
+        {% elsif material_value contains 'light filter' %}
+          {% assign material = 'light-filter' %}
+        {% else %}
+          {% assign material = 'blockout' %}
+        {% endif %}
+
+        <label
+          for="{{ section.id }}-{{ option.position }}-{{ forloop.index0 }}"
+          data-material="{{ material }}"
+          style="--option-color: {{ color_value | downcase | escape }}; {%- if bg_value -%} --option-color-image: url('{{ bg_value | escape }}');{%- endif -%}{% unless material == 'blockout' %}display: none;{% endunless %}"
+        >
+          <span>{{ value }}</span>
+        </label>
+      {%- endfor -%}
+    </fieldset>
+{%- endcase -%}

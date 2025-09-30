@@ -1,0 +1,37 @@
+{
+  "sections": {
+    "99a1a906-1969-4053-9034-a3e972c66ffb": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/HC_PetalPink_1101-ok-v1667984719026.webp",
+        "desktop_height": "desktop-height-450",
+        "mobile_height": "mobile-height-400",
+        "content_position": "bottom-left",
+        "text_alignment": "center",
+        "parallax_img": true,
+        "full_width": true,
+        "overlay_opacity": 30,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "template-header": {
+      "type": "template-header",
+      "settings": {
+        "full_width": false,
+        "overlay_opacity": 30,
+        "display_description": true,
+        "hide_page_title": false
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {}
+    }
+  },
+  "order": [
+    "99a1a906-1969-4053-9034-a3e972c66ffb",
+    "template-header",
+    "main"
+  ]
+}

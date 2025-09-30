@@ -1,0 +1,13 @@
+{% comment %}
+  Need "paginate" so we can output more than 50 products
+{% endcomment %}
+<script>
+window.products = [
+{% paginate collection.products by 1000 %}
+{% for product in collection.products %}
+{% render 'react-data-product', product: product %}
+{% unless forloop.last == true %},{% endunless %}
+{% endfor %}
+{% endpaginate %}
+];
+</script>

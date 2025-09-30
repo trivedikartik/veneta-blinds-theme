@@ -1,0 +1,190 @@
+{
+  "sections": {
+    "template-header": {
+      "type": "template-header",
+      "settings": {
+        "full_width": true,
+        "overlay_opacity": 0,
+        "display_description": false,
+        "hide_page_title": false,
+        "bg_image": "shopify:\/\/shop_images\/Honeycomb_Top_Down_Bottom_Up_1.png"
+      }
+    },
+    "1652120914ae452f7a": {
+      "type": "rich-text",
+      "blocks": {
+        "1652120914012681b9-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Why choose Veneta...It's quite simple...",
+            "size": "h3"
+          }
+        },
+        "be1ec30c-20b2-4381-a29e-01964324521b": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Veneta stands behind our 48 years of manufacturing excellence, know-how & innovation in the supply of premium quality, custom-made blinds and shutters to the Australian market. Veneta back our quality & service to customers and give you a <a href=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-guarantee\" title=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-guarantee\">100% Satisfaction Guarantee<\/a>.<\/p><p><\/p>",
+            "size": "text-size-regular"
+          }
+        },
+        "82fe47c0-8c2f-43ab-afd9-ad89fbf46ab7": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Shop from a huge range of premium-quality, custom made-to-measure window decorations, at DIY pricing. Customise and design your product in just minutes for your unique window space. We then custom manufacture your premium Veneta product and deliver it to you, just the way you designed it.<\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "1652120914012681b9-1",
+        "be1ec30c-20b2-4381-a29e-01964324521b",
+        "82fe47c0-8c2f-43ab-afd9-ad89fbf46ab7"
+      ],
+      "settings": {
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "16625435539662e186": {
+      "type": "image-with-text",
+      "blocks": {
+        "16625435531f12d49c-1": {
+          "type": "heading",
+          "settings": {
+            "text": "OUR STORY",
+            "heading_size": "h3"
+          }
+        },
+        "16625435531f12d49c-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our promise to you is that Veneta Blinds will deliver beautiful custom-made premium quality window decorations directly to your door fast, wherever you live in Australia.<\/p><p>We back our premium quality statements with a <a href=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-guarantee\" title=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-guarantee\">100% Satisfaction Guarantee<\/a> with your order.<\/p><p>Transforming your home with the latest trends in premium quality window decorations has never been so easy. At Veneta, we guarantee a trouble free buying experience, which doesn’t break your budget or your patience.<\/p><p>We feel your frustration in paying exorbitant prices for average or even poor quality window decorations that usually turn up late wasting your valuable time, energy and hard earned money.<\/p><p>At Veneta, we have combined the resources of the world’s leading blind maker with an easy to use 24\/7 online store to provide you with a seamless shopping experience. <\/p><p>For over 48 years, our extensive manufacturing knowledge and product innovations are constantly refined and improved, offering products with cutting edge technology. We are one of the largest <a href=\"https:\/\/venetablinds.com.au\/pages\/factory-and-quality-manufacturing\" title=\"https:\/\/venetablinds.com.au\/pages\/factory-and-quality-manufacturing\">manufacturers<\/a> in the world and pride ourselves on our products premium quality.<\/p><p>We deliver stylish, functional and affordable premium quality window decorations promptly to your door, exactly how you ordered them.<\/p><p>Born and bred online, we sell direct to you… No middle men, high margins, fancy showrooms or fast talking salesmen… Just great value custom-made premium quality window decorations that you will absolutely fall in love with, making you the envy of your family, friends and neighbours.<\/p><p>So, we tempt you to fall in love again! Click onto <a href=\"https:\/\/venetablinds.com.au\/\">venetablinds.com.au<\/a> and discover our amazing range of beautiful and functional custom-made window decorations that will take your breath away!<\/p>"
+          }
+        },
+        "e630c815-01b7-446b-a709-55feb0acb29b": {
+          "type": "text",
+          "settings": {
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "16625435531f12d49c-1",
+        "16625435531f12d49c-2",
+        "e630c815-01b7-446b-a709-55feb0acb29b"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/HC_Smartfit_2b363d9b-8ac3-4789-bf0e-746b9469b2ef.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "content_position": "text-left",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false,
+        "disalbe-crop-image": false
+      }
+    },
+    "1662543299c299ed09": {
+      "type": "rich-text",
+      "blocks": {
+        "1662543299a22c1859-1": {
+          "type": "heading",
+          "settings": {
+            "text": "A LITTLE MORE OF WHAT MAKES VENETA SO SUCCESSFUL...",
+            "size": "h3"
+          }
+        }
+      },
+      "block_order": [
+        "1662543299a22c1859-1"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "1662542938664d01ee": {
+      "type": "new-text-with-icons",
+      "blocks": {
+        "1662542937487aa8cd-0": {
+          "type": "icon",
+          "settings": {
+            "icon": "none",
+            "image": "shopify:\/\/shop_images\/ribbon_9282b594-147a-411d-9f6b-4ed13b3a664e.png",
+            "svg_image": "",
+            "heading": "",
+            "text": "<p>Veneta products are direct from the manufacturer, one of the world's leading producers of premium quality window decorations. Hand crafting premium quality, custom window decorations since 1974, they set the benchmark for market leading knowledge & innovation.<\/p>",
+            "block_link": ""
+          }
+        },
+        "1662542937487aa8cd-1": {
+          "type": "icon",
+          "settings": {
+            "icon": "none",
+            "image": "shopify:\/\/shop_images\/delivery_4fb8e330-3529-4839-9690-9e664412746e.png",
+            "svg_image": "",
+            "heading": "",
+            "text": "<p>Our state of the art manufacturing processes, ensure that you will receive Fast  Delivery Australia Wide, and on time. Veneta utilises the services of FedEx allowing us to have your blinds delivered within 14-21 days direct to your door, whether it's just one blind or one hundred blinds.<\/p>",
+            "block_link": ""
+          }
+        },
+        "1662542937487aa8cd-2": {
+          "type": "icon",
+          "settings": {
+            "icon": "none",
+            "image": "shopify:\/\/shop_images\/thumbs-up_3336a6c6-9bc7-43ea-873e-ac4570de7b35.png",
+            "svg_image": "",
+            "heading": "",
+            "text": "<p>We're here to support you and give advice an any aspect of your window decoration needs. Feel free to contact our friendly team on 1800 836 382 or alternately book a free video consult with one of our product specialists, who can assist if you have a tricky window and just need some advice or send us some images via this<a href=\"https:\/\/venetablinds.com.au\/pages\/customer-service-contact-us\" title=\"https:\/\/venetablinds.com.au\/pages\/customer-service-contact-us\"> link.<\/a><\/p>",
+            "block_link": ""
+          }
+        },
+        "d9033abf-5495-4a58-adcc-e78802422ae8": {
+          "type": "icon",
+          "settings": {
+            "icon": "none",
+            "image": "shopify:\/\/shop_images\/gift_ab76c0ce-75a7-44ff-9e08-038d7821976c.png",
+            "svg_image": "",
+            "heading": "",
+            "text": "<p>We want you to have the best possible experience with Veneta. We hope that your friends and family can also benefit in dealing with a genuine company offering premium products at great value for money! Around here we like to say... 'the best compliment you can give, is a referral'<\/p>",
+            "block_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "1662542937487aa8cd-0",
+        "1662542937487aa8cd-1",
+        "1662542937487aa8cd-2",
+        "d9033abf-5495-4a58-adcc-e78802422ae8"
+      ],
+      "settings": {
+        "class_name": "product-svg-icons",
+        "heading": "",
+        "description": "",
+        "text_alignment": "center",
+        "icon_position": "top",
+        "icon_size": "xlarge",
+        "heading_size": "large",
+        "mobile_swipe": true,
+        "color_bg": "#ffffff",
+        "color_heading": "#103a3a",
+        "color_text": "#103a3a",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "template-header",
+    "1652120914ae452f7a",
+    "16625435539662e186",
+    "1662543299c299ed09",
+    "1662542938664d01ee"
+  ]
+}

@@ -1,0 +1,17 @@
+{% comment %}
+  The contents of the collection.liquid template can be found in /sections/collection-template.liquid
+{% endcomment %}
+
+{% if collection.tags contains "Base Product" %}
+
+
+  {% render 'react-data' %}
+  <div class="collection-react-page">
+    <div class="{{collection.id}}" id="root"></div>
+  </div>
+  {% render 'react-scripts' %}
+
+{% else %}
+  {% section 'main-collection-product-grid' %}
+{% endif %}
+

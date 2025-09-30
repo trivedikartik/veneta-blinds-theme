@@ -1,0 +1,119 @@
+{
+  "sections": {
+    "template-header": {
+      "type": "template-header",
+      "disabled": true,
+      "settings": {
+        "full_width": true,
+        "overlay_opacity": 30,
+        "display_description": true,
+        "hide_page_title": true,
+        "bg_image": "shopify:\/\/shop_images\/Banners_templates_3010_x_1010_1_2048x_ccf57f74-2cb3-4112-8022-d746b5823a32.webp"
+      }
+    },
+    "1662533332f99e1b53": {
+      "type": "collection-gallery",
+      "blocks": {
+        "9e8ef778-b081-4176-89c8-2a22092e5e72": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Curtains_004.jpg",
+            "title": ""
+          }
+        },
+        "eb4a5aab-a688-4a5b-a916-8e35bd5c1c45": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Curtains_005.jpg",
+            "title": ""
+          }
+        },
+        "92e4b6e5-17b4-429c-9cc2-48ceb8497f7a": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Curtains_006.jpg",
+            "title": ""
+          }
+        },
+        "40bcbe5c-088e-449c-8d78-8d82c83d6874": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Curtains_007.jpg",
+            "title": ""
+          }
+        },
+        "d8d271f6-b102-45c0-9cd9-b0582ca9362a": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Curtains_008.jpg",
+            "title": ""
+          }
+        },
+        "4e94ad9f-81b1-4700-95bd-a133bd1bd871": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Curtains_009.jpg",
+            "title": ""
+          }
+        },
+        "1299714c-5960-456d-9bbc-5b5d65d0860d": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Curtains_010.jpg",
+            "title": ""
+          }
+        },
+        "5a5547f7-c421-4ac8-bd0a-09cb2bd53616": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Curtains_011.jpg",
+            "title": ""
+          }
+        },
+        "77e403cd-d7f5-4f09-9901-8754a5c392f2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Curtains_012.jpg",
+            "title": ""
+          }
+        },
+        "4c4c4f58-a17d-4ceb-9aec-d8fd2211fbab": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Curtains_013.jpg",
+            "title": ""
+          }
+        }
+      },
+      "block_order": [
+        "9e8ef778-b081-4176-89c8-2a22092e5e72",
+        "eb4a5aab-a688-4a5b-a916-8e35bd5c1c45",
+        "92e4b6e5-17b4-429c-9cc2-48ceb8497f7a",
+        "40bcbe5c-088e-449c-8d78-8d82c83d6874",
+        "d8d271f6-b102-45c0-9cd9-b0582ca9362a",
+        "4e94ad9f-81b1-4700-95bd-a133bd1bd871",
+        "1299714c-5960-456d-9bbc-5b5d65d0860d",
+        "5a5547f7-c421-4ac8-bd0a-09cb2bd53616",
+        "77e403cd-d7f5-4f09-9901-8754a5c392f2",
+        "4c4c4f58-a17d-4ceb-9aec-d8fd2211fbab"
+      ],
+      "settings": {
+        "heading": "Curtains - Photo Gallery",
+        "description": "",
+        "columns_desktop": 3,
+        "full_width": false,
+        "mobile_swipe": true,
+        "image_ratio": "landscape",
+        "column_spacing": "large",
+        "heading_size": "h4",
+        "overlay_opacity": 70,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "template-header",
+    "1662533332f99e1b53"
+  ]
+}

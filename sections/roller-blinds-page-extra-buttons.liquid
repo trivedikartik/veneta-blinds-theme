@@ -1,0 +1,51 @@
+{%- include 'collection-page-extra-buttons' -%}
+{% schema %}
+{
+    "name": "collection Extra Buttons",
+    "settings": [
+          {
+            "type": "image_picker",
+            "id": "icon_1",
+            "label": "Measure Button Icon"
+          },
+          {
+            "type": "text",
+            "id": "btn_title_1",
+            "label": "Measure Button Text",
+            "default": "HOW TO MEASURE"
+          },
+          {
+            "type": "url",
+            "id": "btn_link_1",
+            "label": "Measure Button Link"
+          },
+          {
+            "type": "image_picker",
+            "id": "icon_2",
+            "label": "Installation Button Icon"
+          },
+          {
+            "type": "text",
+            "id": "btn_title_2",
+            "label": "Installation Button Text",
+            "default": "HOW TO INSTALL"
+          },
+          {
+            "type": "url",
+            "id": "btn_link_2",
+            "label": "Installation Button Link"
+          },
+          {
+            "type": "image_picker",
+            "id": "icon_3",
+            "label": "specification Button Icon"
+          }
+    ],
+    "presets": [
+        {
+        "name": "Collection page Extra button",
+        "category": "Collection page"
+        }
+    ]
+}
+{% endschema %}

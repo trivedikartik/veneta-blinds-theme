@@ -1,0 +1,21 @@
+
+{% comment %}
+  No indentation means no unnecessary white space when
+  the page is rendered, which means smaller file size.
+  ----------
+  Creating product objects manually also lets us add
+  metafield data to each object, as well as other
+  data that you can't normally get on each object if
+  you were to just output {{ collection.products | json }}
+  ----------
+  Commented out values we likely won't need, in order
+  to reduce file size.
+{% endcomment %}
+
+{% capture js %}
+  {% render 'react-data-products' %}
+  {% render 'react-data-addon-products' %}
+  {% render 'react-data-store' %}
+{% endcapture %}
+
+{{ js | strip_newlines }}

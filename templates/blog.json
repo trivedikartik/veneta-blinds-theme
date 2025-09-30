@@ -1,0 +1,193 @@
+{
+  "sections": {
+    "breadcrumbs": {
+      "type": "breadcrumbs",
+      "disabled": true,
+      "settings": {}
+    },
+    "31a2451b-b96d-4182-ae49-042b00f7e0a3": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "27842fd2-1f41-4af7-b01e-8454b4d8fdc0": {
+          "type": "heading",
+          "settings": {
+            "text": "Veneta Vibes",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "27842fd2-1f41-4af7-b01e-8454b4d8fdc0"
+      ],
+      "settings": {
+        "custom-class": "",
+        "image": "shopify:\/\/shop_images\/Plissegordijnen_Black_Ink_C4201_Woonkamer_FT20_Verduisterend_Sint_Anna_Parochie_1.jpg",
+        "desktop_height": "desktop-height-450",
+        "mobile_height": "mobile-height-400",
+        "content_position": "bottom-left",
+        "text_alignment": "center",
+        "parallax_img": true,
+        "full_width": true,
+        "overlay_opacity": 30,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true,
+        "Enable-banner-scrolling-bottom-section": false,
+        "Banner-scrolling-bottom-section-id": ""
+      }
+    },
+    "main-blog-header": {
+      "type": "main-blog-header",
+      "disabled": true,
+      "settings": {
+        "heading": "Veneta Blog",
+        "description": "",
+        "show_category_dropdown": false,
+        "show_todays_date": false
+      }
+    },
+    "spacer_xcf4MD": {
+      "type": "spacer",
+      "settings": {
+        "spacer_mobile": 30,
+        "spacer_desktop": 100,
+        "border_separator": false,
+        "border_separator_full": false
+      }
+    },
+    "main-blog": {
+      "type": "main-blog",
+      "blocks": {
+        "nav_8HQfBr": {
+          "type": "nav",
+          "settings": {
+            "link_label": "Inspiration",
+            "link_url": "\/blogs\/veneta-vibes"
+          }
+        },
+        "nav_hhAgb3": {
+          "type": "nav",
+          "settings": {
+            "link_label": "Browse by Product",
+            "link_url": "\/blogs\/veneta-vibes\/tagged\/roller"
+          }
+        },
+        "nav_d7mAgk": {
+          "type": "nav",
+          "settings": {
+            "link_label": "Browse by Purpose",
+            "link_url": "\/blogs\/veneta-vibes\/tagged\/energy-efficient"
+          }
+        },
+        "nav_48Vq9t": {
+          "type": "nav",
+          "settings": {
+            "link_label": "Latest Trends",
+            "link_url": "\/blogs\/veneta-vibes\/tagged\/new-arrivals"
+          }
+        },
+        "nav_w7UwwR": {
+          "type": "nav",
+          "settings": {
+            "link_label": "Photo Gallery",
+            "link_url": "\/pages\/photo-gallery"
+          }
+        },
+        "filter_3QYDpY": {
+          "type": "filter",
+          "settings": {
+            "filter_title": "Spaces",
+            "filter_trigger": "spaces_"
+          }
+        },
+        "filter_kbYQMi": {
+          "type": "filter",
+          "settings": {
+            "filter_title": "Product Range",
+            "filter_trigger": "ProductRange_"
+          }
+        },
+        "filter_H3zphX": {
+          "type": "filter",
+          "disabled": true,
+          "settings": {
+            "filter_title": "Product Type",
+            "filter_trigger": "ProductType_"
+          }
+        },
+        "filter_MxE3Gp": {
+          "type": "filter",
+          "settings": {
+            "filter_title": "Purpose",
+            "filter_trigger": "Purpose_"
+          }
+        }
+      },
+      "block_order": [
+        "nav_8HQfBr",
+        "nav_hhAgb3",
+        "nav_d7mAgk",
+        "nav_48Vq9t",
+        "nav_w7UwwR",
+        "filter_3QYDpY",
+        "filter_kbYQMi",
+        "filter_H3zphX",
+        "filter_MxE3Gp"
+      ],
+      "settings": {
+        "image_ratio": "square",
+        "post_limit": 12,
+        "show_image": true,
+        "use_shapes": false,
+        "show_date": true,
+        "show_excerpt": false
+      }
+    },
+    "1661849985a55e235e": {
+      "type": "new-image-with-text-slideshow",
+      "settings": {
+        "title": "Some Ideas &amp; Inspiration",
+        "summry": "<p>Explore some commonly asked questions and find inspiration for your home window decorations. Veneta products offer full customisation options for you so you can design it exactly how you would like it to be, the choice is yours. <\/p><p>If you would like some help or ideas with a tricky window, our product specialists are available by phone or video consultation to assist you and provide some inspirational options for your home.<\/p>",
+        "image": "shopify:\/\/shop_images\/Plissegordijnen_Keuken_32_-_Graphite_C2202_-_mid_persoon_Kathy.jpg",
+        "testimonial_bg": "#f0f0f0",
+        "heading": "Honeycomb Blinds",
+        "sub_heading": "<p>Will honeycomb blinds reduce your power bill?<\/p>",
+        "content": "Honeycomb blinds are the ‘cleverly simple’ solution to furnishing your windows. In fact, they are the most energy-efficient blinds on the market and help balance climate extremes, making your home warmer in winter and cooler in summer.",
+        "button_type": "btn--primary",
+        "button_text": "Design your Honeycomb blind",
+        "button_link": "shopify:\/\/pages\/honeycomb-blinds-collection",
+        "mobile_height": "mobile-height-350",
+        "desktop_height": "desktop-height-650",
+        "desktop_image_width": "large",
+        "layout": "text_first",
+        "content_position": "text-left",
+        "full_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "17446949778615c40c": {
+      "type": "apps",
+      "blocks": {
+        "attrac_app_block_Erq3AP": {
+          "type": "shopify:\/\/apps\/attrac\/blocks\/app-block\/b783956d-47a9-4434-91ad-4ec960bd74b0",
+          "settings": {
+            "aph_code": "<div style=\"max-width: 500px; margin: 0 auto; text-align: center;\" id=\"aph_embed_wrapper_497236\"><\/div>"
+          }
+        }
+      },
+      "block_order": [
+        "attrac_app_block_Erq3AP"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "breadcrumbs",
+    "31a2451b-b96d-4182-ae49-042b00f7e0a3",
+    "main-blog-header",
+    "spacer_xcf4MD",
+    "main-blog",
+    "1661849985a55e235e",
+    "17446949778615c40c"
+  ]
+}

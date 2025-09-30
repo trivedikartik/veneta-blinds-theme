@@ -1,0 +1,215 @@
+{% if settings.cart_drawer %}
+<div class="side-panel cart-drawer" id="Cart-Drawer" tabindex="-1">
+	<div class="side-panel-inner">
+		<div class="side-panel-header">
+			<div>
+				<h4>{{ 'general.cart_drawer.title' | t }}</h4>
+				<side-panel-close class="side-panel-close">{{ 'general.close' | t }}</side-panel-close>
+			</div>
+		</div>
+		<div class="side-panel-content" data-cart-line-items>
+			{%- if cart != empty -%}
+				{% for item in cart.items %}
+                  {%- assign addon_product = false -%}
+                                    {%- for tag in item.product.tags -%}
+                                        {%- if tag contains 'Addon Product' -%}
+                                            {%- assign addon_product = true -%}
+                                        {%- endif -%}
+                                    {%- endfor -%}
+				<div class="product-cart-item" id="CartDrawerItem-{{ item.index | plus: 1 }}"  data-product-id="{{ item.key | escape }}" {% if addon_product %}data-cart-item-url="{{ item.url }}"{% endif %} data-cart-item-title="{{ item.title }}" data-cart-item-index="{{ forloop.index }}" data-cart-item-quantity="{{ item.quantity }}">
+					<div class="product-cart-item-image">
+						{% if item.image %}
+							{%- render 'responsive-image', image: item.image, sizes: '168x0' -%}
+						{% else %}
+							<div class="thb-placeholder" style="width: 100px;">
+								{{ 'product-1' | placeholder_svg_tag }}
+							</div>
+						{% endif %}
+						<div class="loading-overlay">
+							{% render 'svg-icons' with 'thb-loading' %}
+						</div>
+					</div>
+					<div>
+						<div class="list-view-item__title">
+                                                          {%- if addon_product -%}
+                                                          <a href="{{ item.url }}" class="cart__product-title" data-cart-item-title>
+                                                            {{ item.product.title }}
+                                                          </a>
+                                                          {%- else -%}
+                                                            {{ item.product.title }}
+                                                          {%- endif -%}
+                                                         {%- if item.product.tags contains 'free_gift' -%}
+                                                            {{ item.product.description }}
+                                                          {% endif %} 
+                                                        </div>
+				    {% render 'product-price', product: item %}
+						{% if item.selling_plan_allocation %}
+						<div class="properties">
+							<span class="selling-plan">{{ item.selling_plan_allocation.selling_plan.name }}</span>
+						</div>
+						{% endif %}
+						{% unless item.variant.title contains 'Default' %}
+							<div class="product-cart-item-options">
+								{% for option in item.product.options %}
+									{{ item.variant.options[forloop.index0] }}{% if forloop.last != true %}, {% endif %}
+								{% endfor %}
+							</div>
+						{% endunless %}
+                                          {%- assign variant_options = 'template ' | split: ' ' -%}
+                                                    {%- if item.product.has_only_default_variant != true -%}
+                                                      {%- assign variant_options = item.options_with_values -%}
+                                                    {%- endif -%}
+                                                    {%- assign property_size = item.properties | size -%}
+                        <ul class="product-details{% if item.product.has_only_default_variant and property_size == 0 %} hide{% endif %}" data-cart-item-details aria-label="{{ 'Product details' }}">
+                                                      {%- comment -%}
+                                                        Optional, loop through custom product line items if available
+                                
+                                                        Line item properties come in as having two parts. The first part will be passed with the default form,
+                                                        but p.last is the actual custom property and may be blank. If it is, don't show it.
+                                
+                                                        For more info on line item properties, visit:
+                                                          - http://docs.shopify.com/support/your-store/products/how-do-I-collect-additional-information-on-the-product-page-Like-for-a-monogram-engraving-or-customization
+                                                      {%- endcomment -%}
+                                
+                                                      {%- assign properties = 'template ' | split: ' ' -%}
+                                                      {%- if property_size > 0 -%}
+                                                        {%- assign properties = item.properties -%}
+                                                      {%- endif -%}
+                                
+                                                      {%- for p in properties -%}
+                                
+                                                        {% if p.first.first == "_" %}{% continue %}{% endif %}
+                                
+                                                        {%- unless p.last == blank -%}
+                                                          <li class="product-details__item product-details__item--property{%if property_size == 0%} hide{% endif %}" data-cart-item-property>
+                                                            <span class="product-details__item-label" data-cart-item-property-name>{{ p.first }}: </span>
+                                
+                                                            {%- comment -%}
+                                                              Check if there was an uploaded file associated
+                                                            {%- endcomment -%}
+                                                            <span data-cart-item-property-value>
+                                                              {%- if p.last contains '/uploads/' -%}
+                                                                <a href="{{ p.last }}">{{ p.last | split: '/' | last }}</a>
+                                                              {%- else -%}
+                                                                {{ p.last }}
+                                                              {%- endif -%}
+                                                            </span>
+                                                          </li>
+                                                        {%- endunless -%}
+                                                      {%- endfor -%}
+                                                    </ul>
+						{%- if item.discounts != blank -%}
+						<ul class="discounts" role="list">
+							{%- for discount in item.discounts -%}
+								<li class="discounts__discount">
+									{%- render 'svg-icons' with 'discount' -%}
+									{{ discount.title }} (-{{ discount.amount | money }})
+								</li>
+							{%- endfor -%}
+						</ul>
+						{%- endif -%}
+            {%- assign itemProperties = item.properties -%}
+                {%- assign linked_product = itemProperties['_linked_product'] -%}
+                {% comment %}{%- unless addon_product or linked_product -%}{% endcomment %}
+                  {%- assign upi_property = itemProperties['_upi'] -%}
+                  {%- assign dynamic_product = itemProperties['_dynamic_product'] -%}
+				  {% comment %} {{ linked_product | json }} {% endcomment %}
+                  {% if dynamic_product %}
+                    <p class="cart__remove--properties" data-cart-item-upi="{{ upi_property }}">
+					  <a
+						href=""
+						class="remove"
+						aria-label="{{ 'general.cart_label.remove' | t: product: item.title }}">
+                      	{% render 'svg-icons' with 'trash' %}
+                    	</a>
+                    </p>
+                  {% else %}
+                    {% comment %} <a href="javascript:void(0);" onclick="removeitemproduct({{ item.id }})" class="remove" data-index="{{ item.index | plus: 1 }}">{% render 'svg-icons' with 'trash' %}</a>  {% endcomment %}
+					
+                    <p class="cart__remove">
+						<a
+							href="/cart/change?line={{ forloop.index }}&amp;quantity=0"
+							class="text-link text-link--accent"
+							aria-label="{{ 'general.cart_label.remove' | t: product: item.title }}"
+							data-cart-remove>{% render 'svg-icons' with 'trash' %}</a>
+					</p>
+                    
+                  {% endif %}
+                {% comment %}{%- endunless -%}{% endcomment %}
+					</div>
+				</div>
+				{% endfor %}
+			{%- else -%}
+				<div class="cart-drawer__empty-cart">
+					{% render 'svg-icons' with 'thb-empty-cart' %}
+					<p>{{ 'general.cart_drawer.cart_empty' | t }}</p>
+					<a class="button accent2" href="{{ routes.all_products_collection_url }}"><span>{{ 'general.cart_drawer.start_shopping' | t }}</span></a>
+				</div>
+			{%- endif -%}
+			{%- if cart != empty and settings.cart_recommendations -%}
+				<product-recommendations class="product-recommendations-drawer" data-url="{{ routes.product_recommendations_url }}?section_id=cart-drawer&product_id={{ cart.items[0].product_id }}&limit=4">
+				  {% if recommendations.performed and recommendations.products_count > 0 %}
+						<p class="product-recommendations-drawer__heading">{{ 'general.cart_drawer.you_may_also_like' | t }}</p>
+						<scroll-shadow>
+					    <div class="product-recommendations-drawer__products">
+					      {% for recommendation in recommendations.products %}
+					        {% render 'product-card-small' product_small: recommendation %}
+					      {% endfor %}
+					    </div>
+						</scroll-shadow>
+				  {% endif %}
+				</product-recommendations>
+			{%- endif -%}
+		</div>
+		{%- if cart != empty -%}
+			<div class="side-panel-footer">
+				<button type="button" class="order-note-toggle" id="order-note-toggle" aria-controls="mini-cart-note">{{ 'general.cart_drawer.add_order_note' | t }}</button>
+				<div class="order-note-toggle__content">
+					<label for="mini-cart__notes">{{ 'general.cart_drawer.add_order_note' | t }}</label>
+					<textarea name="note" id="mini-cart__notes" rows="5">{{ cart.note }}</textarea>
+					<button class="button full"><span>{{ 'general.cart_drawer.save' | t }}</span></button>
+					<div class="order-note-toggle__content-overlay"></div>
+				</div>
+				{%- if cart.cart_level_discount_applications.size > 0 -%}
+					{%- for discount in cart.cart_level_discount_applications -%}
+						<div class="mini-cart__row mini-cart__discount">
+							<div class="mini-cart__label">{{ discount.title }}</div>
+							<span>(-{{ discount.total_allocated_amount | money }})</span>
+						</div>
+					{%- endfor -%}
+				{%- endif -%}
+		    <div class="mini-cart__row mini-cart__total total">
+		      <div class="mini-cart__label">{{ 'sections.cart.subtotal' | t }}
+						<p class="cart-policy-text">
+							{%- if cart.taxes_included and shop.shipping_policy.body != blank -%}
+								{{ 'sections.cart.taxes_included_and_shipping_policy_html' | t: link: shop.shipping_policy.url }}
+							{%- elsif cart.taxes_included -%}
+								{{ 'sections.cart.taxes_included_but_shipping_at_checkout' | t }}
+							{%- elsif shop.shipping_policy.body != blank -%}
+								{{ 'sections.cart.taxes_and_shipping_policy_at_checkout_html' | t: link: shop.shipping_policy.url }}
+							{%- else -%}
+								{{ 'sections.cart.taxes_and_shipping_at_checkout' | t }}
+							{%- endif -%}
+						</p>
+					</div>
+                    {% assign cart_discount = cart.total_discount %}
+                    {% if cart_discount > 0 %}
+                          	<del><span class="amount slide-cart-custom-discounted-price">{{ cart.original_total_price | money }}</span></del>
+                    {% endif %}
+					<span class="amount">{{ cart.total_price | money }}</span>
+		    </div>
+				<div class="cart-drawer-buttons">
+					<a href="{{ routes.cart_url }}" class="button btn--white full outline" title="{{ 'general.cart_drawer.view_cart' | t | escape }}">{{ 'general.cart_drawer.view_cart' | t }}</a>
+					<a href="/checkout" class="button btn--primary full checkout" title="{{ 'general.cart_drawer.checkout' | t | escape }}">{{ 'general.cart_drawer.checkout' | t }}</a>
+				</div>
+			</div>
+        {% else %}
+        <div class="side-panel-footer"></div>
+		{%- endif -%}
+	</div>
+</div>
+
+<script>
+
+</script>
+{% endif %}

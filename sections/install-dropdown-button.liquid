@@ -1,0 +1,53 @@
+{%- liquid
+	assign section_heading = section.settings.heading
+	assign section_description = section.settings.description
+    assign target_value = section.settings.target_value
+-%}
+
+  <div class="install-dropdown-btn-wrapper {{ target_value }}">
+    <div class="container">
+      {% render 'section-header', section_heading: section_heading, section_description: section_description %}
+      {% comment %}
+        <div class="install-dropdown-wrapper">
+          <div class="dropdown-wrapper">
+            <div class="btn btn--navy"><a href="#honeycomb-blinds">HONEYCOMB BLINDS</a></div>
+             <ul class="select-btn install-dropdown">
+              <li class="sub-value active"><a href="#honeycomb-blinds">HONEYCOMB BLINDS</a></li>
+               <li class="sub-value"><a href="#roller-blinds">ROLLER BLINDS</a></li>
+               <li class="sub-value"><a href="#venetian-blinds">VENETIAN BLINDS</a></li>
+               <li class="sub-value"><a href="#roman-blinds">ROMAN BLINDS</a></li>
+            </ul>
+          </div>
+          <div class="section-btns">
+                <a class="button white btn--navy btn--primary" href="#curtains" role="button" title="curtains">CURTAINS</a>
+                <a class="button white btn--navy btn--primary" href="#shutters" role="button" title="shutters">SHUTTERS</a>
+          </div>
+        </div>
+      {% endcomment %}
+    </div>
+  </div>
+
+{% schema %}
+  {
+    "name": "Install Dropdown Button",
+    "settings": [
+      {
+		"type": "text",
+		"id": "heading",
+		"label": "Heading",
+		"default": "Gallery"
+	  },
+	  {
+	    "type": "richtext",
+		"id": "description",
+		"label": "Description",
+		"default": "<p>Add a short description for your gallery</p>"
+	   }
+    ],
+    "presets":[
+      {
+        "name":"Install Dropdown Button"
+      }
+    ]
+  }
+{% endschema %}

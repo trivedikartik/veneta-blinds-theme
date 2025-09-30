@@ -1,0 +1,222 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-list-collections",
+      "disabled": true,
+      "settings": {
+        "heading": "Shop by Category",
+        "description": "<p>Add a short description for your collections<\/p>",
+        "sort": "date",
+        "image_ratio": "portrait",
+        "layout": "collage",
+        "style": "style1",
+        "content_alignment": "text-left",
+        "columns_desktop": 3,
+        "collection_list_pagination_num": 17,
+        "overlay_opacity": 30,
+        "mobile_swipe": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "1662115844c3b902ec": {
+      "type": "collection-gallery",
+      "blocks": {
+        "1662115844cdf9e5fe-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/apu_3576.jpg",
+            "title": "Honeycomb Blinds",
+            "button_link": "shopify:\/\/pages\/honeycomb-blinds-collection"
+          }
+        },
+        "d92a99cd-92df-4588-94a0-2b00547ce54a": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/F0657_1c3cc0fc-e2dc-4d83-9a10-55e0cc9de0d6.jpg",
+            "title": "Roller Blinds",
+            "button_link": "shopify:\/\/pages\/roller-blinds-collection"
+          }
+        },
+        "1662115844cdf9e5fe-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo_28-7-2022_2_18_38_pm.jpg",
+            "title": "Plantation Shutters",
+            "button_link": "shopify:\/\/pages\/plantation-shutters-collection"
+          }
+        },
+        "0449ae6e-5152-415c-8b9a-be9442498ae0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/VenetianBlinds-PVC-other-61.jpg",
+            "title": "Venetian Blinds",
+            "button_link": "shopify:\/\/pages\/venetian-blinds-collection"
+          }
+        },
+        "f1a60cef-4995-48cb-ab1f-4e003b3d6ce4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/romans_1.jpg",
+            "title": "Roman Blinds",
+            "button_link": "shopify:\/\/pages\/roman-blinds-collection"
+          }
+        },
+        "1662115844cdf9e5fe-2": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/image_7.webp",
+            "title": "Wave Sheer",
+            "button_link": "#"
+          }
+        }
+      },
+      "block_order": [
+        "1662115844cdf9e5fe-1",
+        "d92a99cd-92df-4588-94a0-2b00547ce54a",
+        "1662115844cdf9e5fe-0",
+        "0449ae6e-5152-415c-8b9a-be9442498ae0",
+        "f1a60cef-4995-48cb-ab1f-4e003b3d6ce4",
+        "1662115844cdf9e5fe-2"
+      ],
+      "settings": {
+        "heading": "Premium Quality Custom Blinds & Shutters",
+        "description": "<p>Shop safe online like never before in the window decorations industry with<br\/>Veneta. We know our premium quality and we back that up with our <a href=\"https:\/\/venetablinds.com.au\/pages\/100-satisfaction-guarantee\" title=\"https:\/\/venetablinds.com.au\/pages\/100-satisfaction-guarantee\">100% Satisfaction Guarantee<\/a>.<\/p>",
+        "columns_desktop": 3,
+        "full_width": false,
+        "mobile_swipe": true,
+        "image_ratio": "landscape",
+        "column_spacing": "large",
+        "heading_size": "h4",
+        "overlay_opacity": 70,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "16621170984e6d2557": {
+      "type": "new-image-with-text-slideshow",
+      "settings": {
+        "title": "Some Ideas &amp; Inspiration",
+        "summry": "<p>Explore some commonly asked questions and find inspiration for your home<br\/>window furnishings. Veneta products offer full customisation options for you so<br\/>you can design it exactly how you would like it to be, the choice is yours. <\/p><p>If you would like some help or ideas with a tricky window, our product<br\/>specialists are available by phone or video consultation to assist you and<br\/>provide some inspirational options for your home.<\/p>",
+        "image": "shopify:\/\/shop_images\/2018-SSHC-00032_B.jpg",
+        "testimonial_bg": "#f0f0f0",
+        "heading": "Honeycomb Blinds",
+        "sub_heading": "<p>Will honeycomb blinds reduce your power bill?<\/p>",
+        "content": "Honeycomb blinds are the ‘cleverly simple’ solution to furnishing your windows. In fact, they are the most energy-efficient blinds on the market and help balance climate extremes, making your home warmer in winter and cooler in summer.",
+        "button_type": "btn--primary",
+        "button_text": "Design your Honeycomb blind",
+        "button_link": "shopify:\/\/pages\/honeycomb-blinds-collection",
+        "mobile_height": "mobile-height-350",
+        "desktop_height": "desktop-height-650",
+        "desktop_image_width": "large",
+        "layout": "image_first",
+        "content_position": "text-left",
+        "full_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "roller": {
+      "type": "new-image-with-text-slideshow",
+      "settings": {
+        "title": "",
+        "summry": "",
+        "image": "shopify:\/\/shop_images\/roller_1_1474x666_crop_center_5537ba2c-6bff-4dc3-94be-6ca8f2b70e76.jpg",
+        "testimonial_bg": "#f0f0f0",
+        "heading": "Roller Blinds",
+        "sub_heading": "",
+        "content": "Veneta® Roller Blinds cater to all budgets and tastes. Whether it's our Essentials entry level priced range, or our Designer range of rollers. With Day Night dual roller options and also Chainless control if preferred. A huge range of colours and transparencies to choose from, we know we have the solution for you",
+        "button_type": "btn--primary",
+        "button_text": "Design your roller blind",
+        "button_link": "shopify:\/\/pages\/roller-blinds-collection",
+        "mobile_height": "mobile-height-350",
+        "desktop_height": "desktop-height-650",
+        "desktop_image_width": "large",
+        "layout": "text_first",
+        "content_position": "text-left",
+        "full_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "16621172316000ec78": {
+      "type": "new-image-with-text-slideshow",
+      "settings": {
+        "title": "",
+        "summry": "",
+        "image": "shopify:\/\/shop_images\/order-page-6.jpg",
+        "testimonial_bg": "#f0f0f0",
+        "heading": "Plantation Shutters",
+        "sub_heading": "<p><strong>Why choose plantation shutters?<\/strong><\/p>",
+        "content": "Veneta® Plantation Shutters will add a touch of luxury to your home. Fully customisable with a choice of panel configuration options and revolutionary InvisibleTilt™ (clear view) internal rack and pinion tilt mechanism gives precise light, view and privacy control.",
+        "button_type": "btn--primary",
+        "button_text": "Design your plantation shutter",
+        "button_link": "shopify:\/\/pages\/plantation-shutters-collection",
+        "mobile_height": "mobile-height-350",
+        "desktop_height": "desktop-height-650",
+        "desktop_image_width": "large",
+        "layout": "image_first",
+        "content_position": "text-left",
+        "full_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "16621172250057f0bc": {
+      "type": "new-image-with-text-slideshow",
+      "settings": {
+        "title": "",
+        "summry": "",
+        "image": "shopify:\/\/shop_images\/CASE68_2.jpg",
+        "testimonial_bg": "#f0f0f0",
+        "heading": "Venetian Blinds",
+        "sub_heading": "<p><strong>Are Venetian blinds still fashionable?<\/strong><\/p>",
+        "content": "Venetian blinds today have advanced a lot compared with the past. Our Timber & PVC Venetian Blinds have cordless control options available, and also feature SmartPrivacy® with no light leakage through slats as they do not have holes like other venetian blinds on the market",
+        "button_type": "btn--primary",
+        "button_text": "Design your venetian",
+        "button_link": "shopify:\/\/pages\/venetian-blinds-collection",
+        "mobile_height": "mobile-height-350",
+        "desktop_height": "desktop-height-650",
+        "desktop_image_width": "large",
+        "layout": "text_first",
+        "content_position": "text-left",
+        "full_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "roman": {
+      "type": "new-image-with-text-slideshow",
+      "settings": {
+        "title": "",
+        "summry": "",
+        "image": "shopify:\/\/shop_images\/2017-SSRM-00004_B.jpg",
+        "testimonial_bg": "#f0f0f0",
+        "heading": "Roman Blinds",
+        "sub_heading": "",
+        "content": "Custom-made Roman blinds fit perfectly within your window reveal, or mount them over the architrave. Transform your room with a look of elegance, choose from a huge range of blockout or lightfilter fabrics. We also have Chainless contol options so no more cords to disrupt that beautiful outlook",
+        "button_type": "btn--primary",
+        "button_text": "Design your roman blind",
+        "button_link": "shopify:\/\/pages\/roman-blinds-collection",
+        "mobile_height": "mobile-height-350",
+        "desktop_height": "desktop-height-650",
+        "desktop_image_width": "large",
+        "layout": "image_first",
+        "content_position": "text-left",
+        "full_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "1662115844c3b902ec",
+    "16621170984e6d2557",
+    "roller",
+    "16621172316000ec78",
+    "16621172250057f0bc",
+    "roman"
+  ]
+}

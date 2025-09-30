@@ -1,0 +1,207 @@
+{
+  "sections": {
+    "template-header": {
+      "type": "template-header",
+      "disabled": true,
+      "settings": {
+        "full_width": true,
+        "overlay_opacity": 30,
+        "display_description": true,
+        "hide_page_title": true
+      }
+    },
+    "f272b992-4a85-42a7-b4b9-43e109730c18": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/HC_PetalPink_1101-ok-v1667984719026.webp",
+        "desktop_height": "desktop-height-450",
+        "mobile_height": "mobile-height-400",
+        "content_position": "bottom-left",
+        "text_alignment": "center",
+        "parallax_img": true,
+        "full_width": true,
+        "overlay_opacity": 30,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "1662533332f99e1b53": {
+      "type": "collection-gallery",
+      "blocks": {
+        "1662115844cdf9e5fe-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Vertical-Honeycomb-Blinds_001.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "1662115844cdf9e5fe-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Vertical-Honeycomb-Blinds_002.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "f1a60cef-4995-48cb-ab1f-4e003b3d6ce4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Vertical-Honeycomb-Blinds_003.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "1662115844cdf9e5fe-2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Vertical-Honeycomb-Blinds_004.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "0449ae6e-5152-415c-8b9a-be9442498ae0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Vertical-Honeycomb-Blinds_009.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "f631853e-ea6a-443e-87cb-ce9d9ab12bfe": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Vertical-Honeycomb-Blinds_010.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "29495001-a780-459d-9530-25e693bd2e15": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Vertical-Honeycomb-Blinds_011.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "e6e2491d-881e-4e76-b12c-8362f348e9d2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Vertical-Honeycomb-Blinds_012.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "58cca984-0690-404a-bcc2-990f20f78834": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Vertical-Honeycomb-Blinds_013.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "d8d62c63-bee1-4bb9-9d3d-e875e5265434": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Vertical-Honeycomb-Blinds_014.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "d9541d28-ca7e-4748-a4a5-d93b953bd60d": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Vertical-Honeycomb-Blinds_015.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "0c3a85bc-45ff-402b-98fd-44b39697d82c": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Vertical-Honeycomb-Blinds_017.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "75f97742-83e9-48fc-9bd9-4d8fbb07635f": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Vertical-Honeycomb-Blinds_018.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "83e02f7d-aa81-4f33-88c3-cb2ab5de995d": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Vertical-Honeycomb-Blinds_019.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "6680ab08-5155-45c3-bf30-8c97ae9b7f9f": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Vertical-Honeycomb-Blinds_020.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "c7688b6c-2843-4b7d-9d12-848063bd3832": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Vertical-Honeycomb-Blinds_021.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "671e10f4-8a62-42a7-abf4-8bb06d3a0991": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Vertical-Honeycomb-Blinds_022.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "1662115844cdf9e5fe-1",
+        "1662115844cdf9e5fe-0",
+        "f1a60cef-4995-48cb-ab1f-4e003b3d6ce4",
+        "1662115844cdf9e5fe-2",
+        "0449ae6e-5152-415c-8b9a-be9442498ae0",
+        "f631853e-ea6a-443e-87cb-ce9d9ab12bfe",
+        "29495001-a780-459d-9530-25e693bd2e15",
+        "e6e2491d-881e-4e76-b12c-8362f348e9d2",
+        "58cca984-0690-404a-bcc2-990f20f78834",
+        "d8d62c63-bee1-4bb9-9d3d-e875e5265434",
+        "d9541d28-ca7e-4748-a4a5-d93b953bd60d",
+        "0c3a85bc-45ff-402b-98fd-44b39697d82c",
+        "75f97742-83e9-48fc-9bd9-4d8fbb07635f",
+        "83e02f7d-aa81-4f33-88c3-cb2ab5de995d",
+        "6680ab08-5155-45c3-bf30-8c97ae9b7f9f",
+        "c7688b6c-2843-4b7d-9d12-848063bd3832",
+        "671e10f4-8a62-42a7-abf4-8bb06d3a0991"
+      ],
+      "settings": {
+        "heading": "Vertical Honeycomb Blinds - Photo Gallery",
+        "description": "",
+        "columns_desktop": 3,
+        "full_width": false,
+        "mobile_swipe": true,
+        "image_ratio": "landscape",
+        "column_spacing": "large",
+        "heading_size": "h4",
+        "overlay_opacity": 70,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "template-header",
+    "f272b992-4a85-42a7-b4b9-43e109730c18",
+    "1662533332f99e1b53"
+  ]
+}

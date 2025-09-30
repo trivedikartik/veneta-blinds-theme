@@ -1,0 +1,72 @@
+[
+  {
+    "available": true,
+    "compare_at_price_max": 0,
+    "compare_at_price_min": 0,
+    "compare_at_price_varies": false,
+    "content": "",
+    "description": "",
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32287279415331,
+      "title": "Default Title",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "sku": "",
+      "requires_shipping": false,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Measure Insurance",
+      "public_title": null,
+      "options": ["Default Title"],
+      "price": 4900,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": ""
+    },
+    "handle": "\"measure-insurance\"",
+    "has_only_default_variant": true,
+    "id": 4605487382563,
+    "images": [],
+    "metafields": {},
+    "options_with_values": [
+      { "name": "Title", "position": 1, "values": ["Default Title"] }
+    ],
+    "options": ["Title"],
+    "price_max": 0,
+    "price_min": 0,
+    "price_varies": false,
+    "price": 0,
+    "tags": [],
+    "template_suffix": "",
+    "title": "Measure Insurance",
+    "type": "Measure Insurance",
+    "url": "/products/measure-insurance",
+    "variants": [
+      {
+        "id": 32287279415331,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "",
+        "requires_shipping": false,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Measure Insurance",
+        "public_title": null,
+        "options": ["Default Title"],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": ""
+      }
+    ],
+    "vendor": "Veneta Blinds"
+  }
+]

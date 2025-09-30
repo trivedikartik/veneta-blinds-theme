@@ -1,0 +1,207 @@
+{
+  "sections": {
+    "template-header": {
+      "type": "template-header",
+      "disabled": true,
+      "settings": {
+        "full_width": true,
+        "overlay_opacity": 30,
+        "display_description": true,
+        "hide_page_title": true
+      }
+    },
+    "d76c9712-d6ef-4d7f-9b72-eef7575977dc": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/F0657_115d74ff-ebf1-4d03-bc33-7919e191d260.jpg",
+        "desktop_height": "desktop-height-450",
+        "mobile_height": "mobile-height-400",
+        "content_position": "bottom-left",
+        "text_alignment": "center",
+        "parallax_img": true,
+        "full_width": true,
+        "overlay_opacity": 30,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "1662533332f99e1b53": {
+      "type": "collection-gallery",
+      "blocks": {
+        "1662115844cdf9e5fe-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Roller-Blinds_001.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "1662115844cdf9e5fe-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Roller-Blinds_002.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "f1a60cef-4995-48cb-ab1f-4e003b3d6ce4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Roller-Blinds_003.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "1662115844cdf9e5fe-2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Roller-Blinds_004_1_016f2327-f5dd-415c-9f13-2873d38a52d4.webp",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "d92a99cd-92df-4588-94a0-2b00547ce54a": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Roller-Blinds_005.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "0449ae6e-5152-415c-8b9a-be9442498ae0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Roller-Blinds_006_1.webp",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "f631853e-ea6a-443e-87cb-ce9d9ab12bfe": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Roller-Blinds_007.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "29495001-a780-459d-9530-25e693bd2e15": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Roller-Blinds_008.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "e6e2491d-881e-4e76-b12c-8362f348e9d2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Roller-Blinds_009.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "58cca984-0690-404a-bcc2-990f20f78834": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Roller-Blinds_010.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "d8d62c63-bee1-4bb9-9d3d-e875e5265434": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Roller-Blinds_011.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "d9541d28-ca7e-4748-a4a5-d93b953bd60d": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Roller-Blinds_012.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "4fde5ae2-23b2-4a29-906a-8f0b87b4b406": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Roller-Blinds_013.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "c12535b4-7a5a-4b31-974c-e75c6604001e": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Roller-Blinds_014.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "0c3a85bc-45ff-402b-98fd-44b39697d82c": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Roller-Blinds_015.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "75f97742-83e9-48fc-9bd9-4d8fbb07635f": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Roller-Blinds_016.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "83e02f7d-aa81-4f33-88c3-cb2ab5de995d": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Roller-Blinds_017.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "1662115844cdf9e5fe-1",
+        "1662115844cdf9e5fe-0",
+        "f1a60cef-4995-48cb-ab1f-4e003b3d6ce4",
+        "1662115844cdf9e5fe-2",
+        "d92a99cd-92df-4588-94a0-2b00547ce54a",
+        "0449ae6e-5152-415c-8b9a-be9442498ae0",
+        "f631853e-ea6a-443e-87cb-ce9d9ab12bfe",
+        "29495001-a780-459d-9530-25e693bd2e15",
+        "e6e2491d-881e-4e76-b12c-8362f348e9d2",
+        "58cca984-0690-404a-bcc2-990f20f78834",
+        "d8d62c63-bee1-4bb9-9d3d-e875e5265434",
+        "d9541d28-ca7e-4748-a4a5-d93b953bd60d",
+        "4fde5ae2-23b2-4a29-906a-8f0b87b4b406",
+        "c12535b4-7a5a-4b31-974c-e75c6604001e",
+        "0c3a85bc-45ff-402b-98fd-44b39697d82c",
+        "75f97742-83e9-48fc-9bd9-4d8fbb07635f",
+        "83e02f7d-aa81-4f33-88c3-cb2ab5de995d"
+      ],
+      "settings": {
+        "heading": "Roller Blinds - Photo Gallery",
+        "description": "",
+        "columns_desktop": 3,
+        "full_width": false,
+        "mobile_swipe": true,
+        "image_ratio": "landscape",
+        "column_spacing": "large",
+        "heading_size": "h4",
+        "overlay_opacity": 70,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "template-header",
+    "d76c9712-d6ef-4d7f-9b72-eef7575977dc",
+    "1662533332f99e1b53"
+  ]
+}

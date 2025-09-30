@@ -1,0 +1,49 @@
+{% if product.metafields.accentuate.why_so_great_block_title.size > 0 %}
+  <section class="why-so-great-section-wrapper">
+      <div class="why-so-great-wrapper container">
+          {% if product.metafields.accentuate.why_so_great_title != blank or product.metafields.accentuate.why_so_great_description != blank %}
+            <div class="section-header">
+              	{% if product.metafields.accentuate.why_so_great_title != blan %}
+              		<h2 class="h2">{{ product.metafields.accentuate.why_so_great_title }}</h2>
+            		{% endif %}
+            		{% if product.metafields.accentuate.why_so_great_description != blank %}
+              		<div class="rte">
+              			{{ product.metafields.accentuate.why_so_great_description }}
+              		</div>
+            	{% endif %}
+            </div>
+            {% endif %}
+
+          <div class="block-detail-wrapper">
+          {% for block_title in product.metafields.accentuate.why_so_great_block_title %}
+              <div class="honycomb-block-data">
+                <div class="section-content-title-wrapper">
+                  {% if block_title != blank %}
+                      <div class="section-header">
+                          <h2 class="h2">{{ block_title }}</h2>
+                      </div>
+                  {% if product.metafields.accentuate.why_so_great_block_content[forloop.index0] != blank %}
+                          <div class="honeycomb-block-description rte">
+                              {{ product.metafields.accentuate.why_so_great_block_content[forloop.index0] }}
+                          </div>
+                  {% endif %}
+                  {% endif %}
+                </div>
+              </div>
+          {% endfor %}
+          </div>
+      </div>
+  </section>
+{% endif %}
+{% schema %}
+{
+    "name": "Why So Great Metafield",
+    "settings":[
+    ],
+    "presets":[
+      {
+        "name":"Why So Great Metafield"
+      }
+    ]
+}
+{% endschema %}

@@ -1,0 +1,871 @@
+{
+  "sections": {
+    "2b3fafc6-720c-4676-8786-827dcf4d374e": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "template--15961586860205__2b3fafc6-720c-4676-8786-827dcf4d374e-1672118791f107f211-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Frequently Asked Questions",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "template--15961586860205__2b3fafc6-720c-4676-8786-827dcf4d374e-1672118791f107f211-1"
+      ],
+      "settings": {
+        "custom-class": "",
+        "image": "shopify:\/\/shop_images\/Van_der_Burgt_9.jpg",
+        "desktop_height": "desktop-height-450",
+        "mobile_height": "mobile-height-400",
+        "content_position": "bottom-left",
+        "text_alignment": "center",
+        "parallax_img": false,
+        "full_width": true,
+        "overlay_opacity": 0,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true,
+        "Enable-banner-scrolling-bottom-section": false,
+        "Banner-scrolling-bottom-section-id": ""
+      }
+    },
+    "template-header": {
+      "type": "template-header",
+      "disabled": true,
+      "settings": {
+        "full_width": true,
+        "overlay_opacity": 30,
+        "display_description": false,
+        "hide_page_title": true,
+        "bg_image": "shopify:\/\/shop_images\/Rectangle_152_2_796b2e8d-a283-46d9-b907-98bfcb085829.webp"
+      }
+    },
+    "019993d4-f66c-4442-9d2b-ff1e1e776652": {
+      "type": "faq-collapsible-content",
+      "blocks": {
+        "32f33f07-dee6-4b31-97d7-7d9058e581af": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHY WE GIVE YOU A SATISFACTION GUARANTEE?",
+            "content": "<p>Our customers are our showroom.  We want you to experience joy every time you open your blinds. We want your window decoration to perfectly suit your needs and preferences, so much so that you might find yourself sharing your happiness with everyone at the next birthday party you attend!<\/p><p>As part of our <a href=\"https:\/\/venetablinds.com.au\/pages\/100-satisfaction-guarantee\" title=\"https:\/\/venetablinds.com.au\/pages\/100-satisfaction-guarantee\">100% satisfaction guarantee,<\/a> we offer our unique, free <a href=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-measure-insurance\" title=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-measure-insurance\">measuring insurance<\/a>. So if you make a measuring mistake, you will receive a new product from us that fits perfectly in your window. We also offer a comprehensive 8-year warranty to every Veneta window decoration. That means you'll never need to worry about your window decorations when shopping with Veneta.<\/p><p>You can also <a href=\"https:\/\/venetablinds.com.au\/pages\/book-consultation\" title=\"https:\/\/venetablinds.com.au\/pages\/book-consultation\">Book a Free Phone or Video Consultation <\/a>with our advisors who are here to lend you assistance you need, and answer any questions you may have on our products. You can also order up to <a href=\"https:\/\/venetablinds.com.au\/collections\/colour-samples\" title=\"https:\/\/venetablinds.com.au\/collections\/colour-samples\">20 Free Colour Samples<\/a> from our material colours range. <\/p><p>We also provide easy to follow guides on <a href=\"https:\/\/venetablinds.com.au\/pages\/how-to-measure-windows-for-blinds\" title=\"https:\/\/venetablinds.com.au\/pages\/how-to-measure-windows-for-blinds\">How To Measure<\/a> and our step by step <a href=\"https:\/\/venetablinds.com.au\/pages\/how-to-install-your-blinds\" title=\"https:\/\/venetablinds.com.au\/pages\/how-to-install-your-blinds\">Installation Instructions<\/a> and videos which assist to make installation a breeze for anyone. <\/p><p>We are here to help you in any way we can, you don't buy new window decorations every day, so we want to make this as easy as possible and provide you assistance in any way that you need to get the right window decorations first time, and be happy with them for many years to come.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "8889c481-2e14-4e34-8b51-b8ef36fc8d34": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHO TO TRUST ON THE INTERNET?",
+            "content": "<p>At Veneta Blinds we understand that buying online can sometimes be a daunting task. <\/p><p>As part of our 100% satisfaction guarantee, we offer our unique, free measuring insurance. So if you make a measuring mistake, you will receive a new product from us that fits perfectly in your window. We also offer a comprehensive 8-year warranty to every Veneta window decoration. That means you'll never need to worry about your window decorations when shopping with Veneta.<\/p><p>That is why our authenticity is supported with our affiliations with PayPal, eWay and the Westpac bank as our merchant provider.<\/p><p>We are an Australian owned company and are run by Australians, we have a physical address in Brisbane Queensland where you can come and speak with us or call us on 1800 836 382. <\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "74a7da79-0164-45cf-a107-f66161e1fa0e": {
+          "type": "title",
+          "settings": {
+            "faq_title": "Orders",
+            "faq_description": ""
+          }
+        },
+        "598756c2-d9ac-4b87-8cab-4eab1b118c75": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "CAN I CHANGE MY ORDER?",
+            "content": "<p>At Veneta we are focussed on making sure that you are completely satisfied and happy with your new window decorations. <\/p><p>If you do require any changes after you have ordered, please call us on 1800 836 382 as soon as possible after placing your order. Please also email us at <a href=\"mailto:orders.au@veneta.com\" title=\"mailto:orders.au@veneta.com\">orders.au@veneta.com<\/a> with the changes required to your order so we can make sure you get the right window decorations, just how you would like them.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "77d8db20-65f6-4737-aa9f-1e424e334566": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "CAN I CHECK THE PROGRESS OF MY ORDER?",
+            "content": "<p>An order confirmation email will be sent to you with a clickable link to view your order.  <\/p><p>Once your blind has been manufactured a shipping advice, will be emailed to you with your tracking information and link to follow it's journey to your door.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "2ba87f74-3d05-4411-9f7d-f94077b07883": {
+          "type": "title",
+          "settings": {
+            "faq_title": "Blinds",
+            "faq_description": ""
+          }
+        },
+        "a23f216a-5250-450b-927b-2c44d3aa8a90": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHAT IS THE DIFFERENCE BETWEEN INSTALLING WITHIN THE REVEAL OR ON THE FACE OF THE WINDOW?",
+            "content": "<p><strong>The most popular method of installation is within the reveal of the window frame. <\/strong><\/p><p><strong>Please note we take deductions for all reveal fit blinds & shutters, so please ensure you provide us the exact measurements of the reveal with no deductions taken.<\/strong><\/p><p>If you are looking for specifics on reveal depths required or deductions we take when manufacturing, simply go to the individual product page you want the details on, and look at the \"Drive Control Options\" section which will give you all the specifications on that control type.<\/p><p>If however there is insufficient depth within the reveal, you can also partially reveal fit the blind which means that part of the headrail will protrude out from the reveal. <\/p><p><strong>The alternative to reveal fit is to install on the face which is face fit. <\/strong><\/p><p>The frame around your window is called an architrave and the architrave is commonly used to mount a blind as a face fit. <\/p><p>Please see the diagrams below to help you understand the 2 options. Please refer to the \"How to measure\" <a href=\"https:\/\/venetablinds.com.au\/pages\/how-to-measure-windows-for-blinds\" title=\"https:\/\/venetablinds.com.au\/pages\/how-to-measure-windows-for-blinds\">Blinds<\/a> or <a href=\"https:\/\/venetablinds.com.au\/pages\/measuring-for-shutters\" title=\"https:\/\/venetablinds.com.au\/pages\/measuring-for-shutters\">Shutters<\/a> sections for more detail.<br\/><\/p>",
+            "extracontent": "<br>\n<img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0283\/1053\/6227\/files\/faq_reveal_vs_face_fit.jpg?v=1675044939\">",
+            "page": ""
+          }
+        },
+        "518291cf-2cbe-4431-885d-86281b86f15f": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "DO YOU CUSTOM MAKE THE BLINDS TO FIT MY WINDOW?",
+            "content": "<p>Yes all Veneta Blinds are custom made to fit only your particular window. <\/p><p>Please note we take deductions for all reveal fit blinds & shutters, so please provide the exact measurements of the reveal with no deductions of your own when ordering.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "1f84d8c5-5a48-43c3-af92-40a488823ffc": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "CAN I COME AND SEE YOUR PRODUCTS?",
+            "content": "<p>Your home is our showroom!<\/p><p>We would recommend doing a <a href=\"https:\/\/venetablinds.com.au\/pages\/book-consultation\" title=\"https:\/\/venetablinds.com.au\/pages\/book-consultation\">Free Phone or Video Consultation<\/a> and order your <a href=\"https:\/\/venetablinds.com.au\/collections\/colour-samples\" title=\"https:\/\/venetablinds.com.au\/collections\/colour-samples\">20 Free Colour Samples<\/a>. <\/p><p>You will find that our advisors can assist you in the comfort of your own home to get the right custom product for you.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "07127660-3645-45f9-82ed-9d1b13ed4dfb": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "I HAVE A TECHNICAL QUESTION?",
+            "content": "<p>Please contact us either via our 'online live chat' or alternatively call us from 8am to 5pm Monday-Friday on 1800 836 382, or email <a href=\"mailto:insidesales.au@veneta.com\" title=\"mailto:insidesales.au@veneta.com\">insidesales.au@veneta.com<\/a><\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "be29a293-2041-4bb6-b7f3-03628176bd87": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "I WANT TO SEE THE REAL THING, LIKE A SAMPLE OF THE COLOUR OR FABRIC I WANT?",
+            "content": "<p>We can express ship you <a href=\"https:\/\/venetablinds.com.au\/collections\/colour-samples\" title=\"https:\/\/venetablinds.com.au\/collections\/colour-samples\">20 Free Colour Samples<\/a> to make sure you select the right colour. We send your free colour samples express post to your door, within 2-3 business days for most areas. <\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "4ddab5c4-f085-4e1b-871e-468c8465dc9b": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "CAN I TRUST THE COLOURS ON MY SCREEN?",
+            "content": "<p>There will always be a degree of colour variation between different screens and monitors, from the actual colour of the material. <\/p><p>We recommend ordering up to <a href=\"https:\/\/venetablinds.com.au\/collections\/colour-samples\" title=\"https:\/\/venetablinds.com.au\/collections\/colour-samples\">20 Free Colour Samples<\/a> to ensure you will be satisfied with your selection. <\/p><p>Select & order up to 20 free samples express posted to your door within 2-3 business days.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "44362025-6a50-43f2-a6ea-d9b8eadce476": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHAT IS THE BEST BLIND FOR INSULATION?",
+            "content": "<p>Studies have shown us the Honeycomb range in all cell sizes but the Double Cell Blind has slightly better insulation properties of modern blinds. The single & double cells create air locks and have a distinct advantage over other blinds on the market. <\/p><p>Roman blinds when ordered with a thicker fabric and blockout lining offer an excellent level of insulation. <\/p><p>Our Timber Phoenixwood Venetian blinds also rate highly due to their timber composition and tiny air pockets creating a more natural insulation barrier. <\/p><p>Any of our blockout fabric blinds will always do a great job of insulating your home. <\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "f204d4cc-f6a7-4138-949f-e49e7cc419b2": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHAT DO YOU MEAN BY CHILD SAFETY?",
+            "content": "<p>Many household items hold an imminent danger to children or pets. Approximately 1 child every year dies in Australia of strangulation from blind cords and chains.<br\/><br\/>Blinds from Veneta that have cords or chain controls come with unique breakaway tassels or cord guides, which help reduce the chance of entanglement. Additionally, at Veneta we offer a large & innovative range of cordless and chainless blinds on most of our products that are certified \"Best for Kids\". <br\/><br\/>We ensure our blinds meet and exceed the legislative requirements to prevent such an unfortunate event from becoming fatality.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "ba5fbb59-0b2a-4779-87e8-378c84844de3": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "I CANNOT FIND WHAT I WANT ON YOUR WEBSITE?",
+            "content": "<p>If for any reason you cannot find what you are after, please call us on 1800 836 382 and we will do our best to assist with what you are looking for.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "734bf24c-f0e5-4c92-99e5-2a06bb087c70": {
+          "type": "title",
+          "settings": {
+            "faq_title": "Payment",
+            "faq_description": ""
+          }
+        },
+        "ba4211cb-20ec-4930-b169-9cba575450e4": {
+          "type": "collapsible_tab",
+          "disabled": true,
+          "settings": {
+            "heading": "WHY DO I NEED TO PAY UPFRONT?",
+            "content": "<p>All of Veneta Blinds products are custom made to suit your window perfectly. We cannot on sell a Custom made product as there are too many variations and it is very unlikely that your order will fit another Customers specifications.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "7232c6fd-1261-4862-9e82-11701925e07f": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHAT TYPE OF PAYMENTS DO YOU ACCEPT?",
+            "content": "<p>We accept Visa, MasterCard, American Express, Bank Deposit or Transfer and PayPal.  <\/p><p>We also have an affiliation with Zip money.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "d57d85fb-c713-423a-a95a-e10a3de92a03": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "HOW SECURE IS PAYING WITH MY CREDIT CARD ONLINE?",
+            "content": "<p>Only the latest and most secure technology is used to encrypt your personal information ensuring your security and privacy. <\/p><p>At the bottom of each page you can see the verification for the security features on our website from GeoTrust and eWay.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "582be7d9-155a-4bf1-9fc0-308f2fad1a6a": {
+          "type": "title",
+          "settings": {
+            "faq_title": "Delivery",
+            "faq_description": ""
+          }
+        },
+        "b2bd1b1a-7663-4648-8503-14c346a78332": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "HOW LONG BEFORE I RECEIVE MY BLINDS?",
+            "content": "<p>Your order will be delivered within 14-21 working days from the date of your order. <\/p><p>Custom Plantation Shutter orders are shipped via sea freight due to being heavy & bulky, delivery is 10- 12 weeks from order.<\/p><p>Manufacturing is always consistent however couriers can sometimes be overwhelmed with demand which is out of our control during peak seasonal periods.  <\/p><p>Your tracking information will be presented to you to track the delivery after it has been manufactured, usually in around 7-10 days from placing your order.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "5845c6de-44b4-47ab-9a87-1c58c601febb": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "HOW IS MY ORDER DELIVERED?",
+            "content": "<p>Our delivery partners are MainFreight and Direct Freight Express. Your goods may also arrive by a smaller local carrier for regional areas.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "6892585f-4667-4194-b6a7-91b6832a52f8": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHERE DO YOU DELIVER TO?",
+            "content": "<p>We ship orders Australia-wide!<\/p><p>Please note, we deliver our window coverings only to residential and commercial addresses within Australia. Unfortunately, we are unable to ship to PO Boxes or parcel lockers. Please ensure you provide a valid street address at checkout to avoid any delays with your order.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "9b34fbd3-8003-4eb7-ab3e-a9c256e090f9": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHAT IF NO ONE IS HOME?",
+            "content": "<p>If you are not home at the time of delivery, the driver will leave your order in as safe a place as possible at your address. <\/p><p>If they cannot do this, they will leave a contact card for you to either pickup or reschedule delivery when you're home. <\/p><p>Please follow your tracking information prompts once received,<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "37fb2a4e-94ed-47c0-a435-9d9b705aa219": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "MY BLINDS ARE DAMAGED, WHAT DO I DO?",
+            "content": "<p>Firstly, do not panic we will take care of this for you.<\/p><p>Please make sure to accept delivery of the blind, even if the damage is extensive and visible, this will avoid any claim delays and processing a new blind to you as soon as possible.<\/p><p>Please send photos of the packaging and the damaged blind to <a href=\"mailto:admin.au@veneta.com\" title=\"mailto:admin.au@veneta.com\">admin.au@veneta.com, <\/a>show us the damage, along with the details of which blind on the order is damaged, and we will get another blind on the way to you asap. <\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "f7c519b9-606c-4ecb-9f00-665eb371550c": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "MY BLIND DOES NOT FIT IN MY WINDOW, WHAT DO I DO?",
+            "content": "<p>Do not worry, your order is covered by free our measure insurance.<\/p><p>Please email us at <a href=\"mailto:admin.au@veneta.com\" title=\"mailto:admin.au@veneta.com\">admin.au@veneta.com <\/a>within 4 weeks of receiving your blinds and our team will guide you through the easy process of getting the replacement blind of the correct size sent to you, and give you suggestions on how you can organise return of the incorrect sized blind back to us. <a href=\"https:\/\/venetablinds.com.au\/pages\/veneta-measure-insurance\" title=\"https:\/\/venetablinds.com.au\/pages\/veneta-measure-insurance\">Click here <\/a>to see the full details of your free measure insurance.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "cbde27b8-79b7-4ae3-931d-e69a1c39e5ec": {
+          "type": "title",
+          "settings": {
+            "faq_title": "Measuring",
+            "faq_description": ""
+          }
+        },
+        "c591c6e7-31c0-4e10-963a-e5cbe53cef0b": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHERE CAN I FIND INSTRUCTIONS?",
+            "content": "<p>We have detailed measuring and installation instructions including videos on our website. We also provide downloadable PDF’s with instructions that you receive with your order on how to install. Please refer to our  ‘<a href=\"https:\/\/venetablinds.myshopify.com\/pages\/how-to-measure-windows-for-blinds\" title=\"How to measure windows for blinds\">How to Measure’<\/a> page and our \"<a href=\"https:\/\/venetablinds.com.au\/pages\/how-to-install-your-blinds\" title=\"https:\/\/venetablinds.com.au\/pages\/how-to-install-your-blinds\">How to Install page\"<\/a>.<\/p><p>Please note we take deductions for all reveal fit blinds & shutters, so please provide the exact measurements of the reveal with no deductions of your own when ordering.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "343d5333-7976-4312-8754-32b6b825c86b": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "I NEED HELP MEASURING?",
+            "content": "<p>Please call our friendly team on 1800 836 382 for assistance. <\/p><p>Irrespective if you make a mistake, do not panic we cover you with our <a href=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-measure-insurance\" title=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-measure-insurance\">Free Measure Insurance<\/a> included on your order. <\/p><p>We may ask you to send a photos of the window to ensure that they advise the very best solution, ideally you should book a <a href=\"https:\/\/venetablinds.com.au\/pages\/book-consultation\" title=\"https:\/\/venetablinds.com.au\/pages\/book-consultation\">Phone or Video Consultation<\/a> as we can show you how easy it is to get custom window decorations in your home.<\/p><p>Please note we take deductions for all reveal fit blinds & shutters, so please provide the exact measurements of the reveal with no deductions of your own when ordering.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "63cac868-7e47-4eb1-82b9-346b463ae344": {
+          "type": "title",
+          "settings": {
+            "faq_title": "Installation",
+            "faq_description": ""
+          }
+        },
+        "afaf34c7-85c2-486c-be69-039c9ab3338f": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHAT DO I NEED FOR INSTALLATION?",
+            "content": "<p>We have made this very simple, anyone can install a Veneta product, and all installation instructions are provided to you with your products.<\/p><p>We also have easy to follow guides and videos for you on every product on our website header page. Take a look at our ‘<a href=\"https:\/\/venetablinds.myshopify.com\/pages\/how-to-install-your-blinds\" title=\"How to install your blinds\">How to Install<\/a>' to get started Installing. <\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "75047633-afde-4a47-8969-66ac870eb3c5": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHERE CAN I FIND INSTRUCTIONS?",
+            "content": "<p>Installation instructions are supplied with your blind and can be found in the box. Alternatively you can download and print the instructions or watch the videos on the ‘<a href=\"https:\/\/venetablinds.com.au\/pages\/how-to-install-your-blinds\" title=\"How to install your blinds\">How to Install<\/a>' page.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "bbae1404-7933-451b-80e5-1d9e7540c38a": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "I NEED HELP INSTALLING?",
+            "content": "<p>Installation instructions are supplied with your blind and can be found in the box. Alternatively you can download and print the instructions or watch the videos on the ‘<a href=\"https:\/\/venetablinds.com.au\/pages\/how-to-install-your-blinds\" title=\"How to install your blinds\">How to Install<\/a>' page.<\/p><p>Contact us via the 'online live chat' during office hours. Alternatively call our friendly team on 1800 836 382 and we will assist you.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "09940453-e6e3-4dfc-8bb5-5f0807190cfe": {
+          "type": "title",
+          "settings": {
+            "faq_title": "Warranty",
+            "faq_description": ""
+          }
+        },
+        "b90a8208-5cb2-4722-959d-5e1405afa444": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHAT IS OUR WARRANTY?",
+            "content": "<p>All Veneta products are now covered with our 8-Year warranty*. <\/p><p>We provide a 100% Satisfaction Guarantee on all orders as we want you to have the peace of mind you are getting the window decoration that is right for your home.<\/p><p>Our 100% Satisfaction Guarantee details can be found <a href=\"https:\/\/venetablinds.com.au\/pages\/100-satisfaction-guarantee\" title=\"https:\/\/venetablinds.com.au\/pages\/100-satisfaction-guarantee\">here<\/a>.<\/p><p>We back our quality of product and service and want to ensure you are completely satisfied with your Veneta products. <\/p><p>Our <a href=\"https:\/\/venetablinds.com.au\/pages\/archive-warranty-guarantee\" title=\"https:\/\/venetablinds.com.au\/pages\/archive-warranty-guarantee\">previous warranty conditions<\/a> can be found here for orders prior to 1st October 2022.<\/p><p>If you are not satisfied then call us on 1800 836 382 so we can assist you to get what you need in your home.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "a20cec55-0570-4e18-8524-eac8254f626d": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "HOW DO I MAKE A CLAIM?",
+            "content": "<p>Please email a quick video and details of the issue to <a href=\"mailto:admin.au@veneta.com\" title=\"mailto:admin.au@veneta.com\">admin.au@veneta.com <\/a><\/p><p>Please provide as much detail as possible with photos and video to show us the issue you are experiencing, so we can get a solution in place as soon as possible for you.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "30283232-4f0d-4c43-9852-31eeb14bd396": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHAT ARE MY LEGAL RIGHTS?",
+            "content": "<p>More information can be found at the ACCC website <a href=\"http:\/\/www.accc.gov.au\/\" target=\"_blank\">www.accc.gov.au<\/a><\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "421ae8e1-be9d-4514-ad5c-a43e04752d4e": {
+          "type": "title",
+          "settings": {
+            "faq_title": "Personal Information",
+            "faq_description": ""
+          }
+        },
+        "dc38e3a6-79a7-4315-95b6-3efbdf2ee2b9": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHAT DOES VENETA COLLECT AND WHAT DO YOU DO WITH IT?",
+            "content": "<p>The information we collect from you is for a specific purpose and that purpose only. <\/p><p>Veneta Blinds guarantees you that we will never share your information with 3rd parties unless it is affiliated with Veneta Blinds or for the purpose of supplying your product to you.<\/p><p> This may include companies such as FedEx for delivery and our factory to manufacture your order. Our full Privacy Statement can be found <a href=\"https:\/\/venetablinds.com.au\/pages\/privacy\" title=\"https:\/\/venetablinds.com.au\/pages\/privacy\">here<\/a>.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "32f33f07-dee6-4b31-97d7-7d9058e581af",
+        "8889c481-2e14-4e34-8b51-b8ef36fc8d34",
+        "74a7da79-0164-45cf-a107-f66161e1fa0e",
+        "598756c2-d9ac-4b87-8cab-4eab1b118c75",
+        "77d8db20-65f6-4737-aa9f-1e424e334566",
+        "2ba87f74-3d05-4411-9f7d-f94077b07883",
+        "a23f216a-5250-450b-927b-2c44d3aa8a90",
+        "518291cf-2cbe-4431-885d-86281b86f15f",
+        "1f84d8c5-5a48-43c3-af92-40a488823ffc",
+        "07127660-3645-45f9-82ed-9d1b13ed4dfb",
+        "be29a293-2041-4bb6-b7f3-03628176bd87",
+        "4ddab5c4-f085-4e1b-871e-468c8465dc9b",
+        "44362025-6a50-43f2-a6ea-d9b8eadce476",
+        "f204d4cc-f6a7-4138-949f-e49e7cc419b2",
+        "ba5fbb59-0b2a-4779-87e8-378c84844de3",
+        "734bf24c-f0e5-4c92-99e5-2a06bb087c70",
+        "ba4211cb-20ec-4930-b169-9cba575450e4",
+        "7232c6fd-1261-4862-9e82-11701925e07f",
+        "d57d85fb-c713-423a-a95a-e10a3de92a03",
+        "582be7d9-155a-4bf1-9fc0-308f2fad1a6a",
+        "b2bd1b1a-7663-4648-8503-14c346a78332",
+        "5845c6de-44b4-47ab-9a87-1c58c601febb",
+        "6892585f-4667-4194-b6a7-91b6832a52f8",
+        "9b34fbd3-8003-4eb7-ab3e-a9c256e090f9",
+        "37fb2a4e-94ed-47c0-a435-9d9b705aa219",
+        "f7c519b9-606c-4ecb-9f00-665eb371550c",
+        "cbde27b8-79b7-4ae3-931d-e69a1c39e5ec",
+        "c591c6e7-31c0-4e10-963a-e5cbe53cef0b",
+        "343d5333-7976-4312-8754-32b6b825c86b",
+        "63cac868-7e47-4eb1-82b9-346b463ae344",
+        "afaf34c7-85c2-486c-be69-039c9ab3338f",
+        "75047633-afde-4a47-8969-66ac870eb3c5",
+        "bbae1404-7933-451b-80e5-1d9e7540c38a",
+        "09940453-e6e3-4dfc-8bb5-5f0807190cfe",
+        "b90a8208-5cb2-4722-959d-5e1405afa444",
+        "a20cec55-0570-4e18-8524-eac8254f626d",
+        "30283232-4f0d-4c43-9852-31eeb14bd396",
+        "421ae8e1-be9d-4514-ad5c-a43e04752d4e",
+        "dc38e3a6-79a7-4315-95b6-3efbdf2ee2b9"
+      ],
+      "settings": {
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "faq": {
+      "type": "collapsible-content",
+      "blocks": {
+        "a82c71ab-5eef-4ac6-8278-42c4bf4565d6": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHY BUY FROM VENETA BLINDS?",
+            "content": "<p>Because it is easy……put simply, our ethos is to offer the very best premium quality blinds, curtains and shutters at the greatest value for money. You can order samples of our material range, free of charge. We provide simply to follow guides on how to measure. Ordering is intuitive and visual and our step by step installation instructions make installation a breeze. We offer a <a href=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-guarantee\" title=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-guarantee\">Zero Risk Guarantee<\/a> on all our products and Veneta Blinds Pty Ltd is Australian owned and operated.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "aa70895f-8889-4293-8c7d-ff7bc2b81c57": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHO TO TRUST ON THE INTERNET?",
+            "content": "<p>At Veneta Blinds we understand that buying online can sometimes be a daunting task. That is why our authenticity is supported with our affiliations with PayPal, eWay and the Westpac bank as our merchant provider. We are an Australian owned company and are run by Australians, we have a physical address in Brisbane Queensland where you can come and speak with us or call us on 1800 836 382. Take the time to review feedback from our Customers at <a href=\"http:\/\/www.productreview.com.au\/p\/veneta-blinds.html\" target=\"_blank\">www.productreview.com.au<\/a> or <a href=\"https:\/\/www.wordofmouth.com.au\/reviews\/Veneta-Blinds-Albion\" target=\"_blank\">www.womo.com.au<\/a> to see for yourself how we delivery on our promises.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "a82c71ab-5eef-4ac6-8278-42c4bf4565d6",
+        "aa70895f-8889-4293-8c7d-ff7bc2b81c57"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "",
+        "description": "",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "166235462958decfdb": {
+      "type": "collapsible-content",
+      "blocks": {
+        "16623546294c8dcb06-0": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "CAN I CHANGE MY ORDER?",
+            "content": "<p>If you require changes, please call us on 1800 836 382 as quickly as possible after placing your order, and email us at orders@venetablinds.com.au <\/p><p>There may be costs incurred dependant on the changes required, and some changes may not be possible without ordering a new product.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "16623546294c8dcb06-1": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "CAN I CHECK THE PROGRESS OF MY ORDER?",
+            "content": "<p>An order confirmation email will be sent to you with a button to view your order.  By clicking the button, you will be taken to your order to view its progress.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "16623546294c8dcb06-0",
+        "16623546294c8dcb06-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Orders",
+        "description": "",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "1662355568a5def83a": {
+      "type": "collapsible-content",
+      "blocks": {
+        "1662355567c5a776f2-0": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHAT IS THE DIFFERENCE BETWEEN INSTALLING WITHIN THE REVEAL OR ON THE FACE OF THE WINDOW?",
+            "content": "<p>The most popular method of installation is within the reveal of the window frame. If however there is insufficient depth within the reveal, the alternative is to install on the face.  The frame around your window is called an architrave and the architrave is commonly use to mount a blind as a face fit. Please see the diagrams below to help you understand the 2 options.<br\/><\/p>",
+            "extracontent": "<br>\n<img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0653\/7707\/5417\/files\/faq-blind-image.webp?v=1662355364\">",
+            "page": ""
+          }
+        },
+        "1662355567c5a776f2-1": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "DO YOU CUSTOM MAKE THE BLINDS TO FIT MY WINDOW?",
+            "content": "<p>Yes all Veneta Blinds are custom made to fit only your particular window.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "1662355567c5a776f2-2": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "CAN I COME AND SEE YOUR PRODUCTS?",
+            "content": "<p>We offer free sampling of our materials which are cut from the same materials that you will eventually order.  You can also book a <a href=\"https:\/\/venetablinds.com.au\/pages\/book-consultation\" title=\"https:\/\/venetablinds.com.au\/pages\/book-consultation\">video consultation<\/a> to view our products on Facetime or WhatsApp. If you are in Brisbane, you can book by appointment only to visit our office to view products. Please contact us directly on 1800 836 382 to make an appointment.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "1662355567c5a776f2-3": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "I HAVE A TECHNICAL QUESTION?",
+            "content": "<p>Please contact us either via our 'online live chat' or alternatively call us  from 8am to 5pm Monday-Friday on 1800 836 382.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "1662355567c5a776f2-4": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "I WANT TO SEE THE REAL THING, LIKE A SAMPLE OF THE COLOUR OR FABRIC I WANT?",
+            "content": "<p>No problem! We have a free sample service where you can request up to 12 samples for free. Simply select from our sample page  <a href=\"https:\/\/venetablinds.com.au\/collections\/colour-samples\" title=\"Free Samples\">click here<\/a> to see the complete list of samples by product.  We will dispatch your samples via express courier to your door.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "dd3d59c2-fe3a-4e2e-8949-25c711975701": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "CAN I TRUST THE COLOURS ON MY SCREEN?",
+            "content": "<p>There will always be a degree of colour variation between different screens and monitors. We recommend ordering free colour samples to ensure you will be satisfied with your selection. Simply go to our Sample page <a href=\"https:\/\/venetablinds.com.au\/collections\/colour-samples\" title=\"Free Samples\">click here<\/a> to see the complete list of samples by product.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "c8ae3a91-48e3-4e55-83cd-1da9b5ef50dd": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHAT IS THE BEST BLIND FOR INSULATION?",
+            "content": "<p>Studies have shown us the Honeycomb Double Cell Blind has the best insulation properties of modern blinds. The double cells create air locks and have a distinct advantage over other blinds on the market. Roman blinds when ordered with a thicker fabric and blackout lining offer an excellent level of insulation. Our Phoenixwood Venetian blinds also rate highly due to their timber composition and tiny air pockets creating a more natural insulation barrier. Any of our blackout fabric blinds will always do a great job of insulating your home. More information can be found under the specifications for each of the products.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "87bcf928-613b-498e-9e91-af85e5d7ad73": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHAT DO YOU MEAN BY CHILD SAFETY?",
+            "content": "<p>Many household items hold an imminent danger to children or pets. Approximately 1 child every year dies in Australia of strangulation from blind cords and chains. Blinds for Veneta that have cords or chains come with safety devices that meet the legislative requirements to prevent such an event. Veneta also offers a large & innovative range of cordless blinds to overcome this issue. Australian Law now states 'To avoid creating a possible strangulation hazard for children, the corded internal window covering must be installed in such a way that a loose cord cannot form a loop 220mm or longer at a height of less than 1600mm above floor level. A cord\/chain guide may be installed lower than 1600mm above floor level if the cord\/chain is sufficiently secured or tensioned to prevent a loop 220mm or longer from being formed. If a cord\/chain guide is installed lower than 1600mm above floor level it must be designed to prevent a child from being able to remove the cord. If a cleat is used to secure the cord, it must be installed at least 1600mm above floor level because a child is capable of unwinding a cord from a cleat. For more information, please visit our <a href=\"https:\/\/venetablinds.com.au\/pages\/child-safety\" title=\"Child Safety\">Child Safety<\/a> page. Also remember to never place a cot, chair or child's bed near a blind cord or chain.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "56d6a9c3-0810-4055-aa61-2dc37b0a9470": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "I CANNOT FIND WHAT I WANT ON YOUR WEBSITE?",
+            "content": "<p>If for any reason you cannot find what you are after, please call us on 1800 836 382 and we will do our best to assist with what you are looking for.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "1662355567c5a776f2-0",
+        "1662355567c5a776f2-1",
+        "1662355567c5a776f2-2",
+        "1662355567c5a776f2-3",
+        "1662355567c5a776f2-4",
+        "dd3d59c2-fe3a-4e2e-8949-25c711975701",
+        "c8ae3a91-48e3-4e55-83cd-1da9b5ef50dd",
+        "87bcf928-613b-498e-9e91-af85e5d7ad73",
+        "56d6a9c3-0810-4055-aa61-2dc37b0a9470"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Blinds",
+        "description": "",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "1662356210a94d1c19": {
+      "type": "collapsible-content",
+      "blocks": {
+        "166235621062849e9f-0": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHY DO I NEED TO PAY UPFRONT?",
+            "content": "<p>All of Veneta Blinds products are custom made to suit your window perfectly. We cannot on sell a Custom made product as there are too many variations and it is very unlikely that your order will fit another Customers specifications.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "166235621062849e9f-1": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHAT TYPE OF PAYMENTS DO YOU ACCEPT?",
+            "content": "<p>We accept Visa, MasterCard, American Express, Bank Deposit or Transfer and PayPal.  We also have an affiliation with Zip money.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "166235621062849e9f-2": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "HOW SECURE IS PAYING WITH MY CREDIT CARD ONLINE?",
+            "content": "<p>Only the latest and most secure technology is used to encrypt your personal information ensuring your security and privacy. At the bottom of each page you can see the verification for the security features on our website from GeoTrust and eWay.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "166235621062849e9f-0",
+        "166235621062849e9f-1",
+        "166235621062849e9f-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Payment",
+        "description": "",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "16623562855f1e2d43": {
+      "type": "collapsible-content",
+      "blocks": {
+        "16623562854e501381-0": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "HOW LONG BEFORE I RECEIVE MY BLINDS?",
+            "content": "<p>Manufacturing is always consistent however Couriers can sometimes be overwhelmed with demand which is out of our control.  Your order will be dispatched from our factory within 21-25 days from the date of your order.  Tracking information will be presented to you to track the delivery.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "16623562854e501381-1": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "HOW IS MY ORDER DELIVERED?",
+            "content": "<p>Our delivery partners are FedEx Express, which is one of the largest delivery services in the world.  FedEx are affiliated with TNT so your goods may also arrive by TNT or with a smaller local carrier for regional areas.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "16623562854e501381-2": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHERE DO YOU DELIVER TO?",
+            "content": "<p>Australia wide <\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "16623562854e501381-3": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHAT IF NO ONE IS HOME?",
+            "content": "<p>If you are not home at the time of delivery, the driver will leave your order in as safe a place as possible at your address. Please follow your tracking information prompts once received, if you would like to change to signature on delivery please contact FedEx once you recieve your tracking details, as all orders are sent automatically with authority to leave to avoid delivery delays. <\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "16623562854e501381-4": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "MY BLINDS ARE DAMAGED, WHAT DO I DO?",
+            "content": "<p>Please send photos of the packaging and the blind to <a href=\"mailto:admin.au@veneta.com\" title=\"mailto:admin.au@veneta.com\">admin.au@veneta.com<\/a> to show the damage, along with the details of which blind is damaged. <\/p><p>You have 14 days to claim transit damage, so please check your blinds as soon as they arrive, even if you are not installing them straight away.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "16623562854e501381-0",
+        "16623562854e501381-1",
+        "16623562854e501381-2",
+        "16623562854e501381-3",
+        "16623562854e501381-4"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Delivery",
+        "description": "",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "1662357225ab8100fd": {
+      "type": "collapsible-content",
+      "blocks": {
+        "166235722503eae43a-0": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHERE CAN I FIND INSTRUCTIONS?",
+            "content": "<p>We have detailed Measuring instructions on our website including downloadable PDF’s and animated videos to watch on the ‘<a href=\"https:\/\/venetablinds.myshopify.com\/pages\/how-to-measure-windows-for-blinds\" title=\"How to measure windows for blinds\">How to Measure’<\/a> page.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "166235722503eae43a-1": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "I NEED HELP MEASURING?",
+            "content": "<p>Please call our friendly team on 1800 836 382 for assistance.  They may ask you to send a photo of the window to ensure that they advise the very best solution, ideally you should book a <a href=\"https:\/\/venetablinds.com.au\/pages\/book-consultation\" title=\"https:\/\/venetablinds.com.au\/pages\/book-consultation\">video consultation<\/a> as we can show you how easy it is to measure and DIY.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "166235722503eae43a-0",
+        "166235722503eae43a-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Measuring",
+        "description": "",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "1662357230c4fe7d42": {
+      "type": "collapsible-content",
+      "blocks": {
+        "166235723058df87f1-0": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHAT DO I NEED FOR INSTALLATION?",
+            "content": "<p>You'll need a drill with a 2mm bit and a Philips head bit, a pencil and a tape measure. This is all contained on the installation instructions that will come with your item. Or go to our ‘<a href=\"https:\/\/venetablinds.myshopify.com\/pages\/how-to-install-your-blinds\" title=\"How to install your blinds\">How to Install<\/a>' to get further detail.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "166235723058df87f1-1": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHERE CAN I FIND INSTRUCTIONS?",
+            "content": "<p>Installation instructions are supplied with your blind and can be found in the box. Alternatively you can download and print the instructions or watch the animated video on the ‘<a href=\"https:\/\/venetablinds.com.au\/pages\/how-to-install-your-blinds\" title=\"How to install your blinds\">How to Install<\/a>' page.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "166235723058df87f1-2": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "I NEED HELP INSTALLING?",
+            "content": "<p>Your best option is to contact us via the 'online live chat'. Alternatively call our friendly team on 1800 836 382.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "166235723058df87f1-0",
+        "166235723058df87f1-1",
+        "166235723058df87f1-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Installation",
+        "description": "",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "166235739422bc6d53": {
+      "type": "collapsible-content",
+      "blocks": {
+        "1662357393bcf081f0-0": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHAT IS YOUR WARRANTY?",
+            "content": "<p>Our <a href=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-guarantee\" title=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-guarantee\">Zero Risk Guarantee<\/a> details can be found here, period starts from the date of order and is generally a replacement warranty unless the fault is easily repaired.  <\/p><p>Please see the <a href=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-guarantee\" title=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-guarantee\">Zero Risk Guarantee<\/a> page for full details.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "1662357393bcf081f0-1": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "HOW DO I MAKE A CLAIM?",
+            "content": "<p>Please email a quick video and details of the issue to <a href=\"mailto:admin.au@veneta.com\" title=\"mailto:admin.au@veneta.com\">admin.au@veneta.com <\/a><\/p><p>Please provide as much detail as possible with photos and video to show us the issue you are experiencing.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        },
+        "1662357393bcf081f0-2": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHAT ARE MY LEGAL RIGHTS?",
+            "content": "<p>More information can be found at the ACCC website <a href=\"http:\/\/www.accc.gov.au\/\" target=\"_blank\">www.accc.gov.au<\/a><\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "1662357393bcf081f0-0",
+        "1662357393bcf081f0-1",
+        "1662357393bcf081f0-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Warranty",
+        "description": "",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "1662357404298ee508": {
+      "type": "collapsible-content",
+      "blocks": {
+        "1662357403d289aaa3-0": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "WHAT DOES VENETA COLLECT AND WHAT DO YOU DO WITH IT?",
+            "content": "<p>The information we collect from you is for a specific purpose and that purpose only. <\/p><p>Veneta Blinds guarantees you that we will never share your information with 3rd parties unless it is affiliated with Veneta Blinds or for the purpose of supplying your product to you.<\/p><p> This may include companies such as FedEx for delivery and our factory to manufacture your order. Our full Privacy Statement can be found <a href=\"https:\/\/venetablinds.com.au\/pages\/privacy\" title=\"https:\/\/venetablinds.com.au\/pages\/privacy\">here<\/a>.<\/p>",
+            "extracontent": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "1662357403d289aaa3-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Personal Information",
+        "description": "",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "2b3fafc6-720c-4676-8786-827dcf4d374e",
+    "template-header",
+    "019993d4-f66c-4442-9d2b-ff1e1e776652",
+    "faq",
+    "166235462958decfdb",
+    "1662355568a5def83a",
+    "1662356210a94d1c19",
+    "16623562855f1e2d43",
+    "1662357225ab8100fd",
+    "1662357230c4fe7d42",
+    "166235739422bc6d53",
+    "1662357404298ee508"
+  ]
+}

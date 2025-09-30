@@ -1,0 +1,4676 @@
+[
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871515979811,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Taylor-Khaki, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-taylor-khaki-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609784867,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0211",
+      "Colour: Khaki",
+      "Drive Control: Chainless",
+      "Fabric Collection: Taylor",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Taylor-Khaki, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871515979811,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Khaki, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871516012579,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Khaki, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871516045347,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Taylor-Sky Blue, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-taylor-sky-blue-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609817635,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0214",
+      "Colour: Sky Blue",
+      "Drive Control: Chainless",
+      "Fabric Collection: Taylor",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Taylor-Sky Blue, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871516045347,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Sky Blue, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871516078115,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Sky Blue, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871515848739,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Taylor-Puce, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-taylor-puce-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609719331,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0219",
+      "Colour: Puce",
+      "Drive Control: Chainless",
+      "Fabric Collection: Taylor",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Taylor-Puce, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871515848739,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Puce, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871515881507,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Puce, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871515914275,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Taylor-Wheat, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-taylor-wheat-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609752099,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0212",
+      "Colour: Wheat",
+      "Drive Control: Chainless",
+      "Fabric Collection: Taylor",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Taylor-Wheat, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871515914275,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Wheat, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871515947043,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Wheat, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871515717667,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Taylor-Olive, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-taylor-olive-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609653795,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0215",
+      "Colour: Olive",
+      "Drive Control: Chainless",
+      "Fabric Collection: Taylor",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Taylor-Olive, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871515717667,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Olive, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871515750435,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Olive, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871515652131,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Taylor-Slate Gray, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-taylor-slate-gray-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609621027,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0218",
+      "Colour: Slate Gray",
+      "Drive Control: Chainless",
+      "Fabric Collection: Taylor",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Taylor-Slate Gray, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871515652131,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Slate Gray, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871515684899,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Slate Gray, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871515783203,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Taylor-Olivine, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-taylor-olivine-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609686563,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0216",
+      "Colour: Olivine",
+      "Drive Control: Chainless",
+      "Fabric Collection: Taylor",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Taylor-Olivine, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871515783203,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Olivine, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871515815971,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Olivine, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871515586595,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Rochelle-Vanilla, Material: Silk, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-rochelle-vanilla-silk-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609588259,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0224",
+      "Colour: Vanilla",
+      "Drive Control: Chainless",
+      "Fabric Collection: Rochelle",
+      "Material: Silk",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Rochelle-Vanilla, Material: Silk, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871515586595,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Rochelle-Vanilla, Material: Silk, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871515619363,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Rochelle-Vanilla, Material: Silk, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871515521059,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Taylor-Navy, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-taylor-navy-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609522723,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0261",
+      "Colour: Navy",
+      "Drive Control: Chainless",
+      "Fabric Collection: Taylor",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Taylor-Navy, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871515521059,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Navy, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871515553827,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Navy, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871515422755,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Taylor-Tango Red, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-taylor-tango-red-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609457187,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0220",
+      "Colour: Tango Red",
+      "Drive Control: Chainless",
+      "Fabric Collection: Taylor",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Taylor-Tango Red, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871515422755,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Tango Red, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871515455523,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Tango Red, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871515160611,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Rochelle-Gold, Material: Silk, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-rochelle-gold-silk-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609326115,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0222",
+      "Colour: Gold",
+      "Drive Control: Chainless",
+      "Fabric Collection: Rochelle",
+      "Material: Silk",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Rochelle-Gold, Material: Silk, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871515160611,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Rochelle-Gold, Material: Silk, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871515193379,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Rochelle-Gold, Material: Silk, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871515226147,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Taylor-India Ink, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-taylor-india-ink-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609358883,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0217",
+      "Colour: India Ink",
+      "Drive Control: Chainless",
+      "Fabric Collection: Taylor",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Taylor-India Ink, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871515226147,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-India Ink, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871515258915,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-India Ink, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871515095075,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Rochelle-Copper, Material: Silk, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-rochelle-copper-silk-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609293347,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0227",
+      "Colour: Copper",
+      "Drive Control: Chainless",
+      "Fabric Collection: Rochelle",
+      "Material: Silk",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Rochelle-Copper, Material: Silk, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871515095075,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Rochelle-Copper, Material: Silk, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871515127843,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Rochelle-Copper, Material: Silk, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871514898467,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Rochelle-Pearl, Material: Silk, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-rochelle-pearl-silk-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609195043,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0223",
+      "Colour: Pearl",
+      "Drive Control: Chainless",
+      "Fabric Collection: Rochelle",
+      "Material: Silk",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Rochelle-Pearl, Material: Silk, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871514898467,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Rochelle-Pearl, Material: Silk, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871514931235,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Rochelle-Pearl, Material: Silk, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871515291683,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Taylor-Cream, Material: Cotton, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-taylor-cream-cotton-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609391651,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0256",
+      "Colour: Cream",
+      "Drive Control: Chainless",
+      "Fabric Collection: Taylor",
+      "Material: Cotton",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Taylor-Cream, Material: Cotton, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871515291683,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Cream, Material: Cotton, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871515324451,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Cream, Material: Cotton, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871514964003,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Rochelle-Silk White, Material: Silk, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-rochelle-silk-white-silk-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609227811,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0225",
+      "Colour: Silk White",
+      "Drive Control: Chainless",
+      "Fabric Collection: Rochelle",
+      "Material: Silk",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Rochelle-Silk White, Material: Silk, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871514964003,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Rochelle-Silk White, Material: Silk, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871514996771,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Rochelle-Silk White, Material: Silk, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871514767395,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Valencia-Natural White, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-valencia-natural-white-linen-blend-cotton-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609129507,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F1039",
+      "Colour: Natural White",
+      "Drive Control: Chainless",
+      "Fabric Collection: Valencia",
+      "Material: Linen Blend (Cotton)",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Valencia-Natural White, Material: Linen Blend (Cotton), Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871514767395,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Valencia-Natural White, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871514800163,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Valencia-Natural White, Material: Linen Blend (Cotton), Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871515357219,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Taylor-Corn Silk White, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-taylor-corn-silk-white-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609424419,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0210",
+      "Colour: Corn Silk White",
+      "Drive Control: Chainless",
+      "Fabric Collection: Taylor",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Taylor-Corn Silk White, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871515357219,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Corn Silk White, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871515389987,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Taylor-Corn Silk White, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871515029539,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Rochelle-Old Silver, Material: Silk, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-rochelle-old-silver-silk-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609260579,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0226",
+      "Colour: Old Silver",
+      "Drive Control: Chainless",
+      "Fabric Collection: Rochelle",
+      "Material: Silk",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Rochelle-Old Silver, Material: Silk, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871515029539,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Rochelle-Old Silver, Material: Silk, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871515062307,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Rochelle-Old Silver, Material: Silk, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871514636323,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Lakeside-Claret, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-lakeside-claret-linen-blend-cotton-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609063971,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0191",
+      "Colour: Claret",
+      "Drive Control: Chainless",
+      "Fabric Collection: Lakeside",
+      "Material: Linen Blend (Cotton)",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Lakeside-Claret, Material: Linen Blend (Cotton), Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871514636323,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Lakeside-Claret, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871514669091,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Lakeside-Claret, Material: Linen Blend (Cotton), Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871514439715,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Lakeside-Chocolate Brown, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-lakeside-chocolate-brown-linen-blend-cotton-chainless",
+    "has_only_default_variant": false,
+    "id": 4798608965667,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0188",
+      "Colour: Chocolate Brown",
+      "Drive Control: Chainless",
+      "Fabric Collection: Lakeside",
+      "Material: Linen Blend (Cotton)",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Lakeside-Chocolate Brown, Material: Linen Blend (Cotton), Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871514439715,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Lakeside-Chocolate Brown, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871514472483,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Lakeside-Chocolate Brown, Material: Linen Blend (Cotton), Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871514832931,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Valencia-Greige, Material: Cotton/Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-valencia-greige-cotton-and-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609162275,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0255",
+      "Colour: Greige",
+      "Drive Control: Chainless",
+      "Fabric Collection: Valencia",
+      "Material: Cotton/Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Valencia-Greige, Material: Cotton/Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871514832931,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Valencia-Greige, Material: Cotton/Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871514865699,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Valencia-Greige, Material: Cotton/Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871514701859,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Lakeside-Jet Black, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-lakeside-jet-black-linen-blend-cotton-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609096739,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0192",
+      "Colour: Jet Black",
+      "Drive Control: Chainless",
+      "Fabric Collection: Lakeside",
+      "Material: Linen Blend (Cotton)",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Lakeside-Jet Black, Material: Linen Blend (Cotton), Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871514701859,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Lakeside-Jet Black, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871514734627,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Lakeside-Jet Black, Material: Linen Blend (Cotton), Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871514570787,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Lakeside-Deep Ocean, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-lakeside-deep-ocean-linen-blend-cotton-chainless",
+    "has_only_default_variant": false,
+    "id": 4798609031203,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0190",
+      "Colour: Deep Ocean",
+      "Drive Control: Chainless",
+      "Fabric Collection: Lakeside",
+      "Material: Linen Blend (Cotton)",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Lakeside-Deep Ocean, Material: Linen Blend (Cotton), Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871514570787,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Lakeside-Deep Ocean, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871514603555,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Lakeside-Deep Ocean, Material: Linen Blend (Cotton), Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871514505251,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Lakeside-Loden Green, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-lakeside-loden-green-linen-blend-cotton-chainless",
+    "has_only_default_variant": false,
+    "id": 4798608998435,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0189",
+      "Colour: Loden Green",
+      "Drive Control: Chainless",
+      "Fabric Collection: Lakeside",
+      "Material: Linen Blend (Cotton)",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Lakeside-Loden Green, Material: Linen Blend (Cotton), Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871514505251,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Lakeside-Loden Green, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871514538019,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Lakeside-Loden Green, Material: Linen Blend (Cotton), Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871514374179,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Lakeside-Steel Gray, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-lakeside-steel-gray-linen-blend-cotton-chainless",
+    "has_only_default_variant": false,
+    "id": 4798608932899,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0187",
+      "Colour: Steel Gray",
+      "Drive Control: Chainless",
+      "Fabric Collection: Lakeside",
+      "Material: Linen Blend (Cotton)",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Lakeside-Steel Gray, Material: Linen Blend (Cotton), Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871514374179,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Lakeside-Steel Gray, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871514406947,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Lakeside-Steel Gray, Material: Linen Blend (Cotton), Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871514308643,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Lakeside-Rich Gold, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-lakeside-rich-gold-linen-blend-cotton-chainless",
+    "has_only_default_variant": false,
+    "id": 4798608900131,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0186",
+      "Colour: Rich Gold",
+      "Drive Control: Chainless",
+      "Fabric Collection: Lakeside",
+      "Material: Linen Blend (Cotton)",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Lakeside-Rich Gold, Material: Linen Blend (Cotton), Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871514308643,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Lakeside-Rich Gold, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871514341411,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Lakeside-Rich Gold, Material: Linen Blend (Cotton), Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871514210339,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Lakeside-Pebble, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-lakeside-pebble-linen-blend-cotton-chainless",
+    "has_only_default_variant": false,
+    "id": 4798608834595,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0185",
+      "Colour: Pebble",
+      "Drive Control: Chainless",
+      "Fabric Collection: Lakeside",
+      "Material: Linen Blend (Cotton)",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Lakeside-Pebble, Material: Linen Blend (Cotton), Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871514210339,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Lakeside-Pebble, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871514243107,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Lakeside-Pebble, Material: Linen Blend (Cotton), Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871513948195,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Seabreeze-Ebony, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-seabreeze-ebony-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798608703523,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0238",
+      "Colour: Ebony",
+      "Drive Control: Chainless",
+      "Fabric Collection: Seabreeze",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Seabreeze-Ebony, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871513948195,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Seabreeze-Ebony, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871513980963,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Seabreeze-Ebony, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871514013731,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Seabreeze-Tapestry Gold, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-seabreeze-tapestry-gold-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798608736291,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0239",
+      "Colour: Tapestry Gold",
+      "Drive Control: Chainless",
+      "Fabric Collection: Seabreeze",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Seabreeze-Tapestry Gold, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871514013731,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Seabreeze-Tapestry Gold, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871514046499,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Seabreeze-Tapestry Gold, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871513620515,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Windsor-Toast, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-windsor-toast-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798608539683,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0233",
+      "Colour: Toast",
+      "Drive Control: Chainless",
+      "Fabric Collection: Windsor",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Windsor-Toast, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871513620515,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Windsor-Toast, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871513653283,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Windsor-Toast, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871513882659,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Seabreeze-Silver Sage, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-seabreeze-silver-sage-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798608670755,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0237",
+      "Colour: Silver Sage",
+      "Drive Control: Chainless",
+      "Fabric Collection: Seabreeze",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Seabreeze-Silver Sage, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871513882659,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Seabreeze-Silver Sage, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871513915427,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Seabreeze-Silver Sage, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871513751587,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Seabreeze-Egret, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-seabreeze-egret-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798608605219,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0235",
+      "Colour: Egret",
+      "Drive Control: Chainless",
+      "Fabric Collection: Seabreeze",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Seabreeze-Egret, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871513751587,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Seabreeze-Egret, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871513784355,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Seabreeze-Egret, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871513817123,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Seabreeze-Rich Cream, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-seabreeze-rich-cream-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798608637987,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0236",
+      "Colour: Rich Cream",
+      "Drive Control: Chainless",
+      "Fabric Collection: Seabreeze",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Seabreeze-Rich Cream, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871513817123,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Seabreeze-Rich Cream, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871513849891,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Seabreeze-Rich Cream, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871514079267,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Lakeside-Milk, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-lakeside-milk-linen-blend-cotton-chainless",
+    "has_only_default_variant": false,
+    "id": 4798608769059,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0183",
+      "Colour: Milk",
+      "Drive Control: Chainless",
+      "Fabric Collection: Lakeside",
+      "Material: Linen Blend (Cotton)",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Lakeside-Milk, Material: Linen Blend (Cotton), Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871514079267,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Lakeside-Milk, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871514112035,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Lakeside-Milk, Material: Linen Blend (Cotton), Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871514144803,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Lakeside-Warm White, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-lakeside-warm-white-linen-blend-cotton-chainless",
+    "has_only_default_variant": false,
+    "id": 4798608801827,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0184",
+      "Colour: Warm White",
+      "Drive Control: Chainless",
+      "Fabric Collection: Lakeside",
+      "Material: Linen Blend (Cotton)",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Lakeside-Warm White, Material: Linen Blend (Cotton), Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871514144803,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Lakeside-Warm White, Material: Linen Blend (Cotton), Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871514177571,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Lakeside-Warm White, Material: Linen Blend (Cotton), Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871513686051,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Windsor-Tarmac, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-windsor-tarmac-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798608572451,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0234",
+      "Colour: Tarmac",
+      "Drive Control: Chainless",
+      "Fabric Collection: Windsor",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Windsor-Tarmac, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871513686051,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Windsor-Tarmac, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871513718819,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Windsor-Tarmac, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871513489443,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Windsor-Smoke, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-windsor-smoke-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798608441379,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0231",
+      "Colour: Smoke",
+      "Drive Control: Chainless",
+      "Fabric Collection: Windsor",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Windsor-Smoke, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871513489443,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Windsor-Smoke, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871513522211,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Windsor-Smoke, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871513554979,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Windsor-Earth, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-windsor-earth-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798608474147,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0232",
+      "Colour: Earth",
+      "Drive Control: Chainless",
+      "Fabric Collection: Windsor",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Windsor-Earth, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871513554979,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Windsor-Earth, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871513587747,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Windsor-Earth, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871513325603,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Windsor-Pearl White, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-windsor-pearl-white-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798608375843,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0229",
+      "Colour: Pearl White",
+      "Drive Control: Chainless",
+      "Fabric Collection: Windsor",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Windsor-Pearl White, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871513325603,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Windsor-Pearl White, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871513358371,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Windsor-Pearl White, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32871513423907,
+      "title": "Light Filter",
+      "option1": "Light Filter",
+      "option2": null,
+      "option3": null,
+      "sku": "RMN-XX-LF-XXX-XX-CHL",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Roman Blinds: Colour: Windsor-Neutral Gray, Material: Polyester, Drive Control: Chainless - Light Filter",
+      "public_title": "Light Filter",
+      "options": [
+        "Light Filter"
+      ],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": null
+    },
+    "handle": "roman-blinds-windsor-neutral-gray-polyester-chainless",
+    "has_only_default_variant": false,
+    "id": 4798608408611,
+    "images": [],
+    "metafields": {
+      "extension_pole": "[\"1,524mm\",\"No, thanks\"]",
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "max_height": "2200",
+      "max_width": "1834",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "300",
+      "min_width": "300",
+      "shipping": [
+        "Sea",
+        "Air"
+      ]
+    },
+    "options": [
+      "Lining"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: F0230",
+      "Colour: Neutral Gray",
+      "Drive Control: Chainless",
+      "Fabric Collection: Windsor",
+      "Material: Polyester",
+      "Product Type: Roman Blinds",
+      "Variant (Lining): Light Filter",
+      "Variant: (Lining): Blockout"
+    ],
+    "title": "Roman Blinds: Colour: Windsor-Neutral Gray, Material: Polyester, Drive Control: Chainless",
+    "type": "Roman Blinds Chainless",
+    "variants": [
+      {
+        "id": 32871513423907,
+        "title": "Light Filter",
+        "option1": "Light Filter",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-LF-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Windsor-Neutral Gray, Material: Polyester, Drive Control: Chainless - Light Filter",
+        "public_title": "Light Filter",
+        "options": [
+          "Light Filter"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      },
+      {
+        "id": 32871513456675,
+        "title": "Blockout",
+        "option1": "Blockout",
+        "option2": null,
+        "option3": null,
+        "sku": "RMN-XX-BO-XXX-XX-CHL",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Roman Blinds: Colour: Windsor-Neutral Gray, Material: Polyester, Drive Control: Chainless - Blockout",
+        "public_title": "Blockout",
+        "options": [
+          "Blockout"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": null
+      }
+    ]
+  }
+]

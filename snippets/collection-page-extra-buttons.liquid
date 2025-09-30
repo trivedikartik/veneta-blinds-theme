@@ -1,0 +1,42 @@
+<div class="collection-page-extra-buttons">
+    <div class="page-width">
+        <div class="button-wrapper">
+            {%- if section.settings.btn_link_1 != blank -%}
+                <a href="{{section.settings.btn_link_1}}" class="grey-transparant-btn first-btn">
+                    {%- if section.settings.icon_1 != blank -%}
+                        <img src="{{section.settings.icon_1 | img_url : '50x50' }}">
+                    {% else %}
+                        {%- include 'measure-icon' -%}
+                    {% endif %}
+                    <span>{{section.settings.btn_title_1}}</span>
+                </a>
+            {%- endif -%}
+            {%- if section.settings.btn_link_2 != blank -%}
+                <a href="{{section.settings.btn_link_2}}" class="grey-transparant-btn">
+                    {%- if section.settings.icon_2 != blank -%}
+                        <img src="{{section.settings.icon_2 | img_url : '50x50' }}">
+                    {% else %}
+                        {%- include 'installation-icon' -%}
+                    {% endif %}
+                    <span>{{section.settings.btn_title_2}}</span>
+                </a>
+            {%- endif -%}
+            <a href="#specification-table" class="grey-transparant-btn specification-popup-link">
+                {%- if section.settings.icon_3 != blank -%}
+                    <img src="{{section.settings.icon_3 | img_url : '50x50' }}">
+                {% else %}
+                    {%- include 'specification-icon' -%}
+                {% endif %}
+                <span>SPECIFICATIONS</span>
+            </a>
+            <div class="popup-overlay">
+                <div id="specification-table" class="specification-popup popup__default popup-content">  
+                    <h3 class="text-center popup-title">SPECIFICATIONS</h3>
+                    {% assign specification_page =  page.handle | remove: 'collection' | append: 'specifications' %}
+                    {{ pages[specification_page].content }}
+                </div>
+                <div class="close">X</div>
+            </div>
+        </div>
+    </div>
+</div>

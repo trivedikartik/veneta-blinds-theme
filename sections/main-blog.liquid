@@ -1,0 +1,252 @@
+{{ 'blog.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'blog-custom.js' | asset_url }}"></script>
+{% liquid
+  assign post_limit = section.settings.post_limit | plus: 0
+  assign show_date = section.settings.show_date
+  assign show_excerpt = section.settings.show_excerpt
+  assign image_ratio = section.settings.image_ratio
+  assign show_image = section.settings.show_image
+  assign use_shapes = section.settings.use_shapes
+%}
+<div class="container">
+  {% comment %}
+    <ul class="blog-link-list">
+      {% for block in section.blocks %}
+        {% case block.type %}
+          {% when 'nav' %}
+            {% if block.settings.link_label != blank %}
+              <li class="blog-link-list-item">
+                {% assign link-url = block.settings.link_url %}
+                {% assign full-link-url = shop.url | append: link-url %}
+                <a
+                  {% if full-link-url == canonical_url %}
+                    class="active"
+                  {% endif %}
+                  href="{{ block.settings.link_url }}"
+                >
+                  {{ block.settings.link_label }}
+                </a>
+              </li>
+            {% endif %}
+        {% endcase %}
+      {% endfor %}
+    </ul>
+  {% endcomment %}
+
+  <div class="blog-filter-wrapper">
+    <div class="blog-filter">
+      <button type="button" id="show-filters" class="show-filters">
+        <span class="filter-text">Show filters</span>
+        <span class="right-sign">
+          <svg
+            version="1.1"
+            id="Layer_1"
+            xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+            x="0px"
+            y="0px"
+            width="1200px"
+            height="1200px"
+            viewBox="0 0 1200 1200"
+            enable-background="new 0 0 1200 1200"
+            xml:space="preserve"
+          >
+            <path d="M365.716,1150c-21.04,0-42.151-8.073-58.223-24.143c-32.178-32.292-32.178-84.304,0-116.594l410.25-410.189l-408.45-408.45
+            	c-32.178-32.14-32.178-84.302,0-116.518c32.18-32.142,84.317-32.142,116.556,0l466.612,466.67
+            	c15.485,15.5,24.178,36.464,24.178,58.297s-8.694,42.822-24.178,58.297l-468.486,468.486C407.88,1141.927,386.83,1150,365.716,1150z
+            	" style="fill: rgb(255, 255, 255);"></path>
+          </svg>
+        </span>
+      </button>
+      <div class="filter-tray">
+        <button type="button" id="clear-filters" class="button--pill" disabled>Clear filters</button>
+        <div class="accordion-minimal">
+          {% for block in section.blocks %}
+            {% case block.type %}
+              {% when 'filter' %}
+                {% assign filter_trigger = block.settings.filter_trigger %}
+                <div class="accordion__item">
+                  <button type="button" class="accordion__title">
+                    {{ block.settings.filter_title }}
+                    <span class="right-sign">
+                      <svg
+                        version="1.1"
+                        id="Layer_1"
+                        xmlns="http://www.w3.org/2000/svg"
+                        xmlns:xlink="http://www.w3.org/1999/xlink"
+                        x="0px"
+                        y="0px"
+                        width="1200px"
+                        height="1200px"
+                        viewBox="0 0 1200 1200"
+                        enable-background="new 0 0 1200 1200"
+                        xml:space="preserve"
+                      >
+                        <path d="M365.716,1150c-21.04,0-42.151-8.073-58.223-24.143c-32.178-32.292-32.178-84.304,0-116.594l410.25-410.189l-408.45-408.45
+                        	c-32.178-32.14-32.178-84.302,0-116.518c32.18-32.142,84.317-32.142,116.556,0l466.612,466.67
+                        	c15.485,15.5,24.178,36.464,24.178,58.297s-8.694,42.822-24.178,58.297l-468.486,468.486C407.88,1141.927,386.83,1150,365.716,1150z
+                        	" style="fill: rgb(255, 255, 255);"></path>
+                      </svg>
+                    </span>
+                  </button>
+                  <div class="accordion__body">
+                    <ul class="blog-search__filter-group">
+                      {% assign unique_tags = '' %}
+                      {%- paginate blog.articles by 200 -%}
+                      {% for article in blog.articles %}
+                        {% for tag in article.tags %}
+                          {% if tag contains filter_trigger %}
+                            {% unless unique_tags contains tag %}
+                              {% assign unique_tags = unique_tags | append: tag | append: ',' %}
+                              <li class="fiter-name">
+                                <label>
+                                  <input type="checkbox" class="filter" data-filter="{{ tag }}">
+                                  {{ tag | remove: filter_trigger | replace: '-', ' ' }}
+                                </label>
+                              </li>
+                            {% endunless %}
+                          {% endif %}
+                        {% endfor %}
+                      {% endfor %}
+                      {%- endpaginate -%}
+                    </ul>
+                  </div>
+                </div>
+            {% endcase %}
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+    {%- paginate blog.articles by 200 -%}
+      <div class="blog-grid-wrapper">
+        {% assign article_count = 0 %}
+        {% for article in blog.articles %}
+          <div
+            class="blog-item"
+            data-tags="{{ article.tags | join: ' ' }}"
+            style="{% if article_count >= 12 %}display: none;{% endif %}"
+          >
+            {% render 'blog-post',
+              article: article,
+              show_date: show_date,
+              show_excerpt: show_excerpt,
+              show_image: show_image,
+              index: forloop.index0,
+              use_shapes: use_shapes,
+              image_ratio: image_ratio
+            %}
+          </div>
+          {% assign article_count = article_count | plus: 1 %}
+        {% endfor %}
+      </div>
+    {%- endpaginate -%}
+
+    {% if article_count > 12 %}
+      <button id="show-more" class="button show-more-btn btn--primary">Show More</button>
+    {% endif %}
+  </div>
+</div>
+
+{% schema %}
+{
+"name": "Blog posts",
+ "class": "blog-section",
+  "settings": [
+	{
+      "type": "select",
+      "id": "image_ratio",
+      "options": [
+        {
+          "value": "adapt",
+          "label": "Adapt to image"
+        },
+        {
+          "value": "portrait",
+          "label": "Portrait"
+        },
+        {
+          "value": "square",
+          "label": "Square"
+        },
+			{
+          "value": "landscape",
+          "label": "Landscape"
+        }
+      ],
+      "default": "square",
+      "label": "Image ratio"
+    },
+    {
+      "type": "range",
+      "id": "post_limit",
+      "min": 3,
+      "max": 24,
+      "step": 1,
+      "label": "Blog posts per page",
+      "default": 9
+    },
+	{
+		"type": "checkbox",
+		"id": "show_image",
+		"default": true,
+		"label": "Show featured image"
+	},
+	{
+		"type": "checkbox",
+		"id": "use_shapes",
+		"default": true,
+		"label": "Use shapes"
+	},
+	{
+		"type": "checkbox",
+		"id": "show_date",
+		"default": true,
+		"label": "Show date"
+	},
+	{
+		"type": "checkbox",
+		"id": "show_excerpt",
+		"default": true,
+		"label": "Show excerpt"
+	},
+   {
+     "type": "paragraph",
+     "content": "Change excerpts by editing your blog posts. [Learn more](https://help.shopify.com/en/manual/online-store/blogs/writing-blogs#display-an-excerpt-from-a-blog-post)"
+   }
+  ],
+  "blocks": [
+    {
+      "type": "filter",
+      "name": "Filter",
+      "settings": [
+        {
+          "type": "text",
+          "id": "filter_title",
+          "label": "Filter title"
+        },
+        {
+          "type": "text",
+          "id": "filter_trigger",
+          "label": "Filter trigger"
+        }
+      ]
+    },
+    {
+      "type": "nav",
+      "name": "Link",
+      "settings": [
+        {
+          "type": "text",
+          "id": "link_label",
+          "label": "Link label"
+        },
+        {
+          "type": "url",
+          "id": "link_url",
+          "label": "Link"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

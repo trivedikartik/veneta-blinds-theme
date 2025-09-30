@@ -1,0 +1,226 @@
+{%- liquid
+	assign desktop_height = section.settings.desktop_height
+	assign mobile_height = section.settings.mobile_height
+	assign fallback_image = section.settings.fallback_image
+	assign overlay_opacity = section.settings.overlay_opacity
+	assign button_text = section.settings.button_text
+	assign heading = section.settings.heading
+	assign text = section.settings.text
+	assign disable_top_spacing = section.settings.disable_top_spacing
+	assign disable_bottom_spacing = section.settings.disable_bottom_spacing
+-%}
+<section class="video-metafield-section" data-section-id="{{ section.id }}">
+  {% if product.metafields.accentuate.product_second_video != blank or product.metafields.accentuate.product_third_video != blank %}
+    <div class="container">
+      <div class="more-videos-section-wrapper">
+      {%- comment -%} Second Video {%- endcomment -%}
+        {% if product.metafields.accentuate.product_second_video != blank %}
+            <video-metafield class="background-video second-background-video {{ mobile_height }} {{ desktop_height }} section-spacing{% if disable_top_spacing %} section-spacing--disable-top{% endif %}{% if disable_bottom_spacing %} section-spacing--disable-bottom{% endif %}">
+                {%- if product.metafields.accentuate.second_image_place_holder != blank -%}
+                    <div class="video-metafield second-video-metafield background-video__fallback-img">
+                    {% assign second_video_placeholder = product.metafields.accentuate.second_image_place_holder %}
+                    {% if second_video_placeholder %}
+                        <img src="{{ second_video_placeholder }}" alt="{{ second_video_placeholder.alt }}">
+                    {% endif %}
+                    {%- comment -%}
+                        <img data-src="{{ fallback_image | image_url }}" alt="{{ fallback_image.alt | escape }}" width="{{ fallback_image.width }}" height="{{ fallback_image.height }}" class="lazyload" />
+                        <noscript>
+                        <img src="{{ fallback_image | image_url }}" alt="{{ fallback_image.alt | escape }}" width="{{ fallback_image.width }}" height="{{ fallback_image.height }}" />
+                        </noscript>
+                    {%- endcomment -%}
+                      <button id="VideoLightboxToggle-{{ section.id }}" class="video-lightbox-modal__button" type="button" aria-haspopup="dialog">
+                        {% render 'svg-icons' with 'thb-video-play' %}
+                        <span>{{ button_text }}</span>
+                        </button>
+                    </div>
+                {%- endif -%}
+                <div class="background-video__iframe second-video">
+                    {% if product.metafields.accentuate.product_second_video != blank %}
+                      <p><span class="fr-video fr-deletable fr-fvc fr-dvb fr-draggable" contenteditable="false" draggable="true"><video class="myVideo fr-draggable" controls="" height="360" poster="{{ product.metafields.accentuate.second_image_place_holder }}" width="640"><source src="{{ product.metafields.accentuate.product_second_video }}" type="video/mp4"></video></span>
+                      	<br>
+                      </p>
+                    {% endif %}
+                </div>
+                <div class="background-video__overlay" style="--overlay-opacity: {{ overlay_opacity | divided_by: 100.00 }}"></div>
+                <div class="background-video__content-wrap">
+                  <div class="background-video__content">
+                    {%- if heading != blank -%}
+                      <h3 class="h1">{{ heading | newline_to_br }}</h3>
+                    {%- endif -%}
+                    {%- if text != blank -%}
+                      <p>{{ text }}</p>
+                    {%- endif -%}
+                    {%- if button_text != blank -%}{%- endif -%}
+                  </div>
+                </div>
+            </video-metafield>
+        {% endif %}
+        {%- comment -%} Third video {%- endcomment -%}
+        {% if product.metafields.accentuate.product_third_video != blank %}
+          <video-metafield class="background-video third-background-video {{ mobile_height }} {{ desktop_height }} section-spacing{% if disable_top_spacing %} section-spacing--disable-top{% endif %}{% if disable_bottom_spacing %} section-spacing--disable-bottom{% endif %}">
+            {%- if product.metafields.accentuate.third_video_place_holder != blank -%}
+              <div class="video-metafield third-video-metafield background-video__fallback-img">
+                {% assign third_video_placeholder = product.metafields.accentuate.third_video_place_holder %}
+                {% if third_video_placeholder %}
+                  <img src="{{ third_video_placeholder }}" alt="{{ third_video_placeholder.alt }}">
+                {% endif %}
+                {%- comment -%}
+                  <img data-src="{{ fallback_image | image_url }}" alt="{{ fallback_image.alt | escape }}" width="{{ fallback_image.width }}" height="{{ fallback_image.height }}" class="lazyload" />
+                  <noscript>
+                  <img src="{{ fallback_image | image_url }}" alt="{{ fallback_image.alt | escape }}" width="{{ fallback_image.width }}" height="{{ fallback_image.height }}" />
+                  </noscript>
+                {%- endcomment -%}
+                <button id="VideoLightboxToggle-{{ section.id }}" class="video-lightbox-modal__button .video-lightbox-modal__button" type="button" aria-haspopup="dialog">
+                  {% render 'svg-icons' with 'thb-video-play' %}
+                  <span>{{ button_text }}</span>
+                </button>
+              </div>
+            {%- endif -%}
+            <div class="background-video__iframe">
+              {% if product.metafields.accentuate.product_third_video != blank %}
+                <p><span class="fr-video fr-deletable fr-fvc fr-dvb fr-draggable" contenteditable="false" draggable="true"><video class="myVideo fr-draggable" controls="" height="360" poster="{{ product.metafields.accentuate.third_video_place_holder }}" width="640"><source src="{{ product.metafields.accentuate.product_third_video }}" type="video/mp4"></video></span>
+                	<br>
+                </p>
+              {% endif %}
+            </div>
+            <div class="background-video__overlay" style="--overlay-opacity: {{ overlay_opacity | divided_by: 100.00 }}"></div>
+            <div class="background-video__content-wrap">
+              <div class="background-video__content">
+                {%- if heading != blank -%}
+                  <h3 class="h1">{{ heading | newline_to_br }}</h3>
+                {%- endif -%}
+                {%- if text != blank -%}
+                  <p>{{ text }}</p>
+                {%- endif -%}
+                {%- if button_text != blank -%}{%- endif -%}
+              </div>
+            </div>
+          </video-metafield>
+        {% endif %}
+        </div>
+    </div>
+  {% endif %}
+</section>
+
+{% schema %}
+  {
+    "name": "More Video Metafield",
+    "settings": [
+      {
+        "type": "select",
+        "id": "desktop_height",
+        "label": "Desktop height",
+        "options": [
+          {
+            "value": "desktop-height-auto",
+            "label": "Adapt to content"
+          },
+          {
+            "value": "desktop-height-450",
+            "label": "450px"
+          },
+          {
+            "value": "desktop-height-550",
+            "label": "550px"
+          },
+          {
+            "value": "desktop-height-650",
+            "label": "650px"
+          }, {
+            "value": "desktop-height-750",
+            "label": "750px"
+          }, {
+            "value": "desktop-height-full",
+            "label": "Full screen"
+          }
+        ],
+        "default": "desktop-height-650"
+      },
+      {
+        "type": "select",
+        "id": "mobile_height",
+        "label": "Mobile height",
+        "options": [
+          {
+            "value": "mobile-height-auto",
+            "label": "Adapt to content"
+          },
+          {
+            "value": "mobile-height-350",
+            "label": "350px"
+          },
+          {
+            "value": "mobile-height-400",
+            "label": "400px"
+          },
+          {
+            "value": "mobile-height-450",
+            "label": "450px"
+          }, {
+            "value": "mobile-height-500",
+            "label": "500px"
+          }, {
+            "value": "mobile-height-full",
+            "label": "Full screen"
+          }
+        ],
+        "default": "mobile-height-500"
+      },
+      {
+        "type": "checkbox",
+        "id": "full_width",
+        "label": "Make section full width",
+        "default": true
+      },
+      {
+        "type": "textarea",
+        "id": "heading",
+        "label": "Heading",
+        "default": "Background video heading"
+      }, {
+        "type": "textarea",
+        "id": "text",
+        "label": "Text",
+        "default": "Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review."
+      }, {
+        "type": "image_picker",
+        "id": "fallback_image",
+        "label": "Fallback image",
+        "info": "1920 x 1080 px .jpg recommended."
+      }, {
+        "id": "button_text",
+        "type": "text",
+        "label": "Label",
+        "default": "WATCH THE VIDEO",
+        "info": "Leave the label blank to hide the button."
+      }, {
+        "type": "range",
+        "id": "overlay_opacity",
+        "min": 0,
+        "max": 100,
+        "step": 5,
+        "unit": "%",
+        "label": "Overlay opacity",
+        "default": 25
+      }, {
+        "type": "header",
+        "content": "Spacing"
+      }, {
+        "type": "checkbox",
+        "id": "disable_top_spacing",
+        "default": false,
+        "label": "Remove top spacing"
+      }, {
+        "type": "checkbox",
+        "id": "disable_bottom_spacing",
+        "default": false,
+        "label": "Remove bottom spacing"
+      }
+    ],
+    "presets": [
+      {
+        "name": "More Video Metafield"
+      }
+    ]
+  }
+{% endschema %}

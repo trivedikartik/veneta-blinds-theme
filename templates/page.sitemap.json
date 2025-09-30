@@ -1,0 +1,30 @@
+{
+  "sections": {
+    "template-header": {
+      "type": "template-header",
+      "disabled": true,
+      "settings": {
+        "full_width": true,
+        "overlay_opacity": 30,
+        "display_description": true,
+        "hide_page_title": false
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "custom_liquid_xjNykB": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"sitemap-section rich-text text-center text-position-center text-width-large container\">\n    <div class=\"section-header rich-text__inner\">\n        <div class=\"section-main-header\">\n            <h2 class=\"h2\">Shop our Range<\/h2>\n        <\/div>\n        <div class=\"sitemap-wrapper\">\n            <h4 class=\"sitemap__title\"><a href=\"\/pages\/honeycomb-blinds-collection\"><span>Honeycomb Blinds<\/span><\/a>\n            <\/h4>\n            <div class=\"sitemap__links\">\n                <div class=\"sitemap__item\">\n                    <a href=\"\/products\/honeycomb-standard-blinds\">Bottom Up Honeycomb Blinds<\/a>\n                <\/div>\n                <div class=\"sitemap__item\">\n                    <a href=\"\/products\/top-down-bottom-up-blinds\">Top Down Bottom Up Honeycomb Blinds<\/a>\n                <\/div>\n                <div class=\"sitemap__item\">\n                    <a href=\"\/products\/day-night-blinds\">Day Night Honeycomb Blinds<\/a>\n                <\/div>\n                <div class=\"sitemap__item\">\n                    <a href=\"\/products\/vertical-blinds\">Vertical Honeycomb Blinds<\/a>\n                <\/div>\n                <div class=\"sitemap__item\">\n                    <a href=\"\/products\/honeycomb-smartfit-blinds\">Smartfit™ Honeycomb Blinds<\/a>\n                <\/div>\n                <div class=\"sitemap__item\">\n                    <a href=\"\/products\/smartfit-day-night-honeycomb-blinds\">Smartfit™ Day\/Night Honeycomb Blinds<\/a>\n                <\/div>\n                <div class=\"sitemap__item\">\n                    <a href=\"\/products\/skylight-blinds\">Skylight Honeycomb Blinds<\/a>\n                <\/div>\n            <\/div>\n\n        <\/div>\n\n        <div class=\"sitemap-wrapper\">\n        <h4 class=\"sitemap__title\"><a href=\"\/pages\/roller-blinds-collection\"><span>Roller Blinds<\/span><\/a><\/h4>\n        <div class=\"sitemap__links\">\n            <div class=\"sitemap__item\">\n                <a href=\"\/products\/premium-roller-blinds\">Premium Range<\/a>\n            <\/div>\n            <div class=\"sitemap__item\">\n                <a href=\"\/products\/designer-roller-blinds\">Designer<\/a>\n            <\/div>\n            <div class=\"sitemap__item\">\n                <a href=\"\/products\/designer-double-roller-blinds\">Designer Day Night<\/a>\n            <\/div>\n            <div class=\"sitemap__item\">\n                <a href=\"\/products\/essentials-roller-blinds\">Essentials Range<\/a>\n            <\/div>\n        <\/div>\n        <\/div>\n\n        <div class=\"sitemap-wrapper\">\n            <h4 class=\"sitemap__title\"><a href=\"\/pages\/plantation-shutters-collection\"><span>Plantation\n                        Shutters<\/span><\/a><\/h4>\n            <div class=\"sitemap__links\">\n                <div class=\"sitemap__item\">\n                    <a href=\"\/products\/plantation-timber-shutters\">Plantation Shutters<\/a>\n                <\/div>\n            <\/div>\n        <\/div>\n\n        <div class=\"sitemap-wrapper\">\n            <h4 class=\"sitemap__title\"><a href=\"\/pages\/plantation-shutters-collection\"><span>Venetian Blinds<\/span><\/a>\n            <\/h4>\n            <div class=\"sitemap__links\">\n                <div class=\"sitemap__item\">\n                    <a href=\"\/products\/timber-venetian-blinds\">Timber Venetian Blinds<\/a>\n                <\/div>\n                <div class=\"sitemap__item\">\n                    <a href=\"\/products\/pvc-venetian-blinds\">PVC Venetian Blinds<\/a>\n                <\/div>\n                <div class=\"sitemap__item\">\n                    <a href=\"\/products\/aluminium-venetian-blinds\">Aluminium Venetian Blinds<\/a>\n                <\/div>\n            <\/div>\n        <\/div>\n\n        <div class=\"sitemap-wrapper\">\n            <h4 class=\"sitemap__title\"><a href=\"\/pages\/roman-blinds-collection\"><span>Roman Blinds<\/span><\/a><\/h4>\n            <div class=\"sitemap__links\">\n                <div class=\"sitemap__item\">\n                    <a href=\"\/products\/roman-blind\">Roman Blinds<\/a>\n                <\/div>\n            <\/div>\n        <\/div>\n    <\/div>\n<\/div>"
+      }
+    }
+  },
+  "order": [
+    "template-header",
+    "main",
+    "custom_liquid_xjNykB"
+  ]
+}

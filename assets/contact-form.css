@@ -1,0 +1,71 @@
+/*------------------------------------------------------------------
+Compass Mixins
+*/
+/*------------------------------------------------------------------
+Variables
+*/
+/*------------------------------------------------------------------
+Utilities
+*/
+.contact-form.section-spacing {
+  margin-top: 80px;
+  margin-bottom: 80px;
+}
+.contact-form .section-header {
+  max-width: 800px; 
+  margin-left: 0;
+}
+.contact-form .contact-form {
+  max-width: 800px; 
+}
+.contact-form .contact-form .form-notification {
+  margin-bottom: 15px; 
+}
+.contact-form--text-column strong {
+  display: block;
+  margin-bottom: 10px;
+  line-height: 1; 
+}
+.contact-form--text-column .rte {
+  font-size: 0.9375rem;
+  line-height: 1.5rem; 
+}
+.contact-form--text-column .contact-form-block {
+  margin-bottom: 25px;
+  padding: 24px 24px 14px;
+  background: var(--bs-t-color);
+  border-radius: var(--bs-small-radius);
+}
+.contact-form .field label {
+  position: relative;
+  padding: 0;
+  height: auto;
+  margin-bottom: 8px;
+  font-weight: var(--weight-bold);
+  font-size: var(--bs-md-font-size);
+}
+.contact-form--form-column {
+  margin-bottom: 30px;
+}
+.contact-form.section-spacing .row.align-center {
+  padding-left: 0;
+  padding-right: 0;
+}
+.contact-form.section-spacing .row>.columns {
+  padding: 0 16px;
+}
+.contact-form.section-spacing .row .row {
+  margin: 0 -16px;
+}
+@media (max-width: 767px) {
+  .contact-form.section-spacing {
+    margin-top: 50px;
+    margin-bottom: 50px;
+  }
+  .contact-form.section-spacing .row.no-padding>.columns {
+    padding: 0;
+  }
+  .contact-form.section-spacing .row .row {
+    margin: 0;
+  }
+}

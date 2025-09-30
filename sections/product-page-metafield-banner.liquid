@@ -1,0 +1,40 @@
+{% if product.metafields.accentuate.product_page_desktop_banner != blank or product.metafields.accentuate.product_page_mobile_banner != blank %}
+<section class="product-metafield-banner-section">
+  {% if product.metafields.accentuate.product_page_desktop_banner != blank %}
+    <div class="product-metafield-banner-wrapper parallax-image{% if section.settings.hide_desktop == true %} hide-desktop{% endif %}{% if section.settings.hide_mobile == true %} hide-mobile{% endif %}">
+      <img src="{{ product.metafields.accentuate.product_page_desktop_banner }}" alt="{{ product.metafields.accentuate.product_page_desktop_banner.alt }}">
+    </div>
+  {% endif %}
+  {% comment %}
+  {% if product.metafields.accentuate.product_page_mobile_banner != blank %}
+    <div class="product-metafield-banner-wrapper hide-desktop parallax-image">
+      <img src="{{ product.metafields.accentuate.product_page_mobile_banner }}" alt="{{ product.metafields.accentuate.product_page_mobile_banner.alt }}">
+    </div>
+  {% endif %}
+  {% endcomment %}
+</section>
+{% endif %}
+{% schema %}
+  {
+    "name": "Product Metafield Banner",
+    "settings": [
+      {
+  	  	 "type": "checkbox",
+		 "id": "hide_desktop",
+		 "label": "Hide Desktop",
+		 "default": false
+	  },
+      {
+  	  	 "type": "checkbox",
+		 "id": "hide_mobile",
+		 "label": "Hide Mobile",
+		 "default": false
+	  }
+    ],
+    "presets":[
+      {
+        "name":"Product Metafield Banner"
+      }
+    ]
+  }
+{% endschema %}

@@ -1,0 +1,67 @@
+{% if section.settings.mobile_banner != blank %}
+<section class="product-metafield-banner-section hide-desktop content-size-{{ section.settings.mobile_height }}">
+    <div class="product-metafield-banner-wrapper parallax-image">
+      {% if section.settings.banner_link != blank %}
+      <a href="{{ section.settings.banner_link }}">
+    {% endif %}
+      <img src="{{ section.settings.mobile_banner | img_url : "master" }}" alt="{{ section.settings.mobile_banner.alt }}">
+     {% if section.settings.banner_link != blank %}
+      </a>
+    {% endif %}
+    </div>
+</section>
+{% endif %}
+{% schema %}
+  {
+    "name": "Mobile only Banner",
+    "settings": [
+      {
+        "type":"image_picker",
+        "id":"mobile_banner",
+        "label":"Mobile Banner"
+      },
+      {
+        "type":"url",
+        "id":"banner_link",
+        "label":"Banner Link"
+      },
+      {
+				"type": "select",
+				"id": "mobile_height",
+				"label": "Banner height",
+				"options": [
+					{
+						"value": "mobile-height-auto",
+						"label": "Adapt to content"
+					},
+					{
+						"value": "mobile-height-350",
+						"label": "350px"
+					},
+					{
+						"value": "mobile-height-400",
+						"label": "400px"
+					},
+					{
+						"value": "mobile-height-450",
+						"label": "450px"
+					},
+					{
+						"value": "mobile-height-500",
+						"label": "500px"
+					},
+					{
+						"value": "mobile-height-full",
+						"label": "Full screen"
+					}
+				],
+				"default": "mobile-height-500"
+			}
+    ],
+    "presets":[
+      {
+        "name":"Mobile only Banner"
+      }
+    ]
+  }
+{% endschema %}

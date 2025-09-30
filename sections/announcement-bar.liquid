@@ -1,0 +1,130 @@
+{% if section.settings.announcement_bar %}
+  {%- liquid
+    assign show_announcement_bar = true
+    if section.settings.announcement_bar_homepage_only
+      if template == 'index'
+        assign show_announcement_bar = true
+      else
+        assign show_announcement_bar = false
+      endif
+    endif
+  -%}
+  {% if show_announcement_bar %}
+    {{ 'announcement-bar.css' | asset_url | stylesheet_tag }}
+    {% liquid
+      assign show_language_switcher = section.settings.show_language_switcher
+      assign show_currency_switcher = section.settings.show_currency_switcher
+      assign announcement_bar_text = section.settings.announcement_bar_text
+      assign announcement_bar_link = section.settings.announcement_bar_link
+    %}
+    <div class="announcement-bar">
+      <div class="container">
+        <div class="announcement-bar-wrapper">
+          <div class="announcement-content-link-wrapper">
+            <ul>
+              {% for block in section.blocks %}
+                <li>
+                  <a href="{{ block.settings.menu_url }}">
+                    {{ block.settings.svg_image }}
+                    {{ block.settings.menu_content }}
+                  </a>
+                </li>
+              {% endfor %}
+            </ul>
+          </div>
+          <div class="announcement-bar--text">
+            <span class="right-sign"><svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="1200px" height="1200px" viewBox="0 0 1200 1200" enable-background="new 0 0 1200 1200" xml:space="preserve">
+<path d="M365.716,1150c-21.04,0-42.151-8.073-58.223-24.143c-32.178-32.292-32.178-84.304,0-116.594l410.25-410.189l-408.45-408.45
+	c-32.178-32.14-32.178-84.302,0-116.518c32.18-32.142,84.317-32.142,116.556,0l466.612,466.67
+	c15.485,15.5,24.178,36.464,24.178,58.297s-8.694,42.822-24.178,58.297l-468.486,468.486C407.88,1141.927,386.83,1150,365.716,1150z
+	" style="fill:#333;"></path>
+</svg></span>
+            <p>{{ announcement_bar_text }}</p>
+            {%- if announcement_bar_link != blank -%}
+              <a
+                href="{{ announcement_bar_link | escape }}"
+                class="announcement-bar--link"
+                aria-label="{{ announcement_bar_text | escape }}"
+              ></a>
+            {%- endif -%}
+          </div>
+          <div class="no-js-hidden">
+            {% render 'localization',
+              show_language_switcher: show_language_switcher,
+              show_currency_switcher: show_currency_switcher
+            %}
+          </div>
+        </div>
+      </div>
+    </div>
+  {% endif %}
+{% endif %}
+{% schema %}
+{
+	"name": "Announcement bar",
+	"class": "announcement-bar-section",
+	"settings": [
+		{
+			"type": "checkbox",
+			"id": "announcement_bar",
+			"label": "Enable announcement bar",
+			"default": true
+		},
+		{
+			"type": "checkbox",
+			"id": "announcement_bar_homepage_only",
+			"label": "Show on home page only",
+			"default": false
+		},
+		{
+			"type": "text",
+			"id": "announcement_bar_text",
+			"label": "Text",
+			"default": "Welcome to our store"
+		},
+		{
+			"id": "announcement_bar_link",
+			"type": "url",
+			"label": "Link"
+		},
+		{
+			"type": "checkbox",
+			"id": "show_language_switcher",
+			"label": "Enable language switcher",
+			"default": true,
+			"info": "To add a language, go to your [language settings](/admin/settings/languages)."
+		},
+		{
+			"type": "checkbox",
+			"id": "show_currency_switcher",
+			"label": "Enable currency switcher",
+			"default": true,
+			"info": "To add a country/region, go to your [payment settings](/admin/settings/payments)."
+		}
+	],
+    "blocks":[
+      {
+        "type":"column",
+        "name":"column",
+        "settings":[
+          {
+            "type":"text",
+            "id":"menu_content",
+            "label":"Add Title"
+          },
+          {
+            "type": "textarea",
+            "id": "svg_image",
+            "label": "SVG Image",
+            "info": "Use an SVG as your icon"
+          },
+          {
+            "type":"url",
+            "id":"menu_url",
+            "label":"Url"
+          }
+        ]
+      }
+    ]
+}
+{% endschema %}

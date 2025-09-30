@@ -1,0 +1,233 @@
+{
+  "sections": {
+    "1662016606e6a55341": {
+      "type": "product-page-metafield-banner",
+      "settings": {
+        "hide_desktop": false,
+        "hide_mobile": false
+      }
+    },
+    "breadcrumbs": {
+      "type": "breadcrumbs",
+      "settings": {}
+    },
+    "main-product": {
+      "type": "gwp-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "show_products_rating": true
+          }
+        },
+        "e431a79e-9c7b-4a53-a79a-0cb918617ecf": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "style_vendor"
+          }
+        },
+        "3d580cc4-deab-4548-841b-f334690b49cf": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "color_picker": true
+          }
+        },
+        "14f0b1d3-0bd0-4d31-837e-274368b84cdf": {
+          "type": "design-order-button",
+          "settings": {}
+        },
+        "a28b6f9c-0d11-425c-bf44-dcec2687a749": {
+          "type": "buttons",
+          "settings": {
+            "button_text1": "FREE COLOUR SAMPLES",
+            "button_url1": "shopify:\/\/collections\/colour-samples",
+            "button_text2": "BOOK A FREE VIDEO CONSULTATION",
+            "button_url2": "#"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "disabled": true,
+          "settings": {
+            "show_quantity_selector": true,
+            "show_dynamic_checkout": true
+          }
+        },
+        "c94207b1-8fa2-4c1c-8590-24ddcbc4f566": {
+          "type": "desc_accordion",
+          "settings": {
+            "heading": "Product Description",
+            "open_collapse_content": false
+          }
+        },
+        "bb4b2006-bec3-4d03-832f-377bb3667e1e": {
+          "type": "specification_tab",
+          "settings": {
+            "heading": "Specfications",
+            "open_collapse_content": false
+          }
+        },
+        "0596b61c-ea04-4fb0-8c37-f0fec1381c29": {
+          "type": "material_option_tab",
+          "settings": {
+            "heading": "Material",
+            "open_collapse_content": false
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "e431a79e-9c7b-4a53-a79a-0cb918617ecf",
+        "3d580cc4-deab-4548-841b-f334690b49cf",
+        "variant_picker",
+        "14f0b1d3-0bd0-4d31-837e-274368b84cdf",
+        "a28b6f9c-0d11-425c-bf44-dcec2687a749",
+        "buy_buttons",
+        "c94207b1-8fa2-4c1c-8590-24ddcbc4f566",
+        "bb4b2006-bec3-4d03-832f-377bb3667e1e",
+        "0596b61c-ea04-4fb0-8c37-f0fec1381c29"
+      ],
+      "settings": {
+        "show_taxes_included": true,
+        "lightbox": true,
+        "enable_video_looping": false
+      }
+    },
+    "16620242338100c4d6": {
+      "type": "why-so-great-metafield",
+      "settings": {}
+    },
+    "1662027296ee216820": {
+      "type": "text-with-icon-metafield",
+      "settings": {}
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "heading": "You may also like",
+        "mobile_swipe": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "cust-testimonials": {
+      "type": "cust-testimonials",
+      "blocks": {
+        "382b1c98-3f57-4e99-94e0-808b7334968d": {
+          "type": "testimonial",
+          "settings": {
+            "authheading": "<p>The most beautiful blinds<\/p>",
+            "authsubheading": "<p><strong>Will honeycomb blinds reduce your power bill?<\/strong><\/p>",
+            "authdesc": "<p>“They are beautiful blinds and look very smart, different from your usual run of the mill blinds. Love the texture enough...”<\/p>",
+            "authName": "",
+            "authtimecontent": "",
+            "reviewsStart": 100,
+            "show_ratings": true
+          }
+        }
+      },
+      "block_order": [
+        "382b1c98-3f57-4e99-94e0-808b7334968d"
+      ],
+      "settings": {
+        "ContainerWidth": "1148px",
+        "title": "Quality over discounts - why customers love Veneta",
+        "summry": "<p>Explore ideas to kick-start your next project, find tips and solutions to common home furnishing challenges, and browse inspirational content of our range in action.<\/p>",
+        "secBgColor": "",
+        "testimonial_bg": "",
+        "backgroundPositionDesk": "bottom right",
+        "backgroundPositionMob": "bottom right",
+        "testimonial_icon1": "shopify:\/\/shop_images\/Frame_2.jpg",
+        "icon_link1": "",
+        "testimonial_icon_title1": "<p><strong>5 Year <br\/>Warranty<\/strong><\/p>",
+        "testimonial_icon2": "shopify:\/\/shop_images\/Frame_3.jpg",
+        "icon_link2": "",
+        "testimonial_icon_title2": "<p><strong>Great <br\/>packaging<\/strong><\/p>",
+        "testimonial_icon3": "shopify:\/\/shop_images\/Frame_4.jpg",
+        "icon_link3": "",
+        "testimonial_icon_title3": "<p><strong>Trusted by 500 <br\/>customers<\/strong><\/p>",
+        "autoplay": true,
+        "autoplay_length": 5,
+        "pTopDesk": 60,
+        "pBotDesk": 60,
+        "pTopMob": 50,
+        "pBotMob": 50
+      }
+    },
+    "product-detail-faq-section": {
+      "type": "product-detail-faq-section",
+      "settings": {
+        "main_title": "Have any questions?",
+        "sub_title": "We're here to guide you to our products"
+      }
+    },
+    "166151115714eb06e2": {
+      "type": "blinds-type-content",
+      "blocks": {
+        "1661511157ff6bdb40-0": {
+          "type": "image",
+          "settings": {
+            "collection_link_id": "curtains",
+            "title": "Timber Venetian Blinds",
+            "text": "custom diy timber venetian blinds with smartprivacy™ technology",
+            "price_text": "<p>Starts at <strong>$134.90<\/strong><\/p>",
+            "link_label1": "MORE INFORMATION",
+            "link1": "shopify:\/\/products\/timber-venetian-blinds",
+            "link_label2": "DESIGN & ORDER",
+            "link2": "shopify:\/\/products\/timber-venetian-blinds"
+          }
+        },
+        "cc1de3a7-ae56-452d-b4ce-353d4881e4da": {
+          "type": "image",
+          "settings": {
+            "collection_link_id": "",
+            "title": "PVC Venetian Blinds",
+            "text": "custom diy pvc venetian blinds with smartprivacy™ technology",
+            "price_text": "<p>Starts at <strong>$88.24<\/strong><\/p>",
+            "link_label1": "MORE INFORMATION",
+            "link1": "shopify:\/\/products\/fauxwood-venetian-blinds",
+            "link_label2": "DESIGN & ORDER",
+            "link2": "shopify:\/\/products\/fauxwood-venetian-blinds"
+          }
+        }
+      },
+      "block_order": [
+        "1661511157ff6bdb40-0",
+        "cc1de3a7-ae56-452d-b4ce-353d4881e4da"
+      ],
+      "settings": {
+        "heading": "Product Highlights",
+        "description": "<p>Shop from the widest range of made to measure door & window blinds.<\/p>",
+        "columns_desktop": 2,
+        "full_width": false,
+        "mobile_swipe": false,
+        "image_ratio": "adapt",
+        "content_position": "bottom-left",
+        "text_alignment": "left",
+        "column_spacing": "large",
+        "heading_size": "h4",
+        "overlay_opacity": 70,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "1662016606e6a55341",
+    "breadcrumbs",
+    "main-product",
+    "16620242338100c4d6",
+    "1662027296ee216820",
+    "product-recommendations",
+    "cust-testimonials",
+    "product-detail-faq-section",
+    "166151115714eb06e2"
+  ]
+}

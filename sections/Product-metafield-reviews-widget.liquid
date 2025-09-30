@@ -1,0 +1,21 @@
+{% if product.metafields.accentuate.custom_product_review != blank %}
+  <div class="spaced-section okendo-product-review-widget">
+    <div class="container">
+    {{ product.metafields.accentuate.custom_product_review }}
+    </div>
+  </div>
+{% endif %}
+  
+{% schema %}
+{
+  "name":"Product Metafield Review",
+  "class": "okendo-widget-section",
+  "settings":[
+  ],
+  "presets": [
+    {
+      "name": "Product Metafield Review"
+    }
+  ]
+}
+{% endschema %}

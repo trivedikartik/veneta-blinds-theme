@@ -1,0 +1,455 @@
+{% if product.metafields.accentuate.testimonial_image.size > 0 %}
+{% style %}
+  #shopify-section-{{ section.id }} {
+    padding-top:{{ section.settings.pTopMob }}px;           
+    padding-bottom:{{ section.settings.pBotMob }}px;
+    background-color:{{ section.settings.secBgColor | default: '#FFF' }};
+    {% if section.settings.backgroundImg != blank %}
+    background-image:url({{ section.settings.backgroundImgMob | image_url }});
+    background-position:{{ section.settings.backgroundPositionMob }};
+    {% endif %}
+    background-size: contain;
+    background-repeat: no-repeat;
+  }
+  #shopify-section-{{ section.id }} .testi-wrapper .img-wrpper{
+    background-color:{{ section.settings.secBgColor | default: '#FFF' }};
+  }
+  {% if section.settigns.ContainerWidth != blank %}
+  #shopify-section-{{ section.id }} .container{
+    max-width: {{ section.settigns.ContainerWidth }};
+  }
+  {% endif %}
+  {% for block in section.blocks %}
+    #shopify-section-{{ section.id }} .block-{{ block.id }}{
+      background:{{ block.settings.cardBg | default: 'var(--p-color)' }};
+    }
+    @media (max-width:767px){
+      #shopify-section-{{ section.id }} .block-{{ block.id }} .img-wrapper img{
+        margin-top:-{{ block.settings.imgTopPosition | default: '0' }}%;
+      }
+    }
+  {% endfor %}
+  @media (min-width:768px){
+    #shopify-section-{{ section.id }} {
+      {% if section.settings.backgroundImgDesk != blank %}
+      background-image:url({{ section.settings.backgroundImgDesk | image_url }});
+      background-position:{{ section.settings.backgroundPositionDesk }}; 
+      {% endif %}
+      padding-top:{{ section.settings.pTopDesk }}px;
+      padding-bottom:{{ section.settings.pBotDesk }}px;
+    } 
+  }
+{% endstyle %}
+{% liquid
+	assign autoplay = section.settings.autoplay
+	if autoplay
+		assign autoplay = section.settings.autoplay_length | times: 1000
+	endif
+%}
+<section class="cust-testimonials-section">
+  <div class="container-lg">
+
+    <div class="cust-testimonials-warpper">
+      {% if product.metafields.accentuate.testimonial_section_title != blank or section.settings.title != blank or section.settings.summry != blank %}
+        <div class="section-header" data-cc-animate>
+            {% if product.metafields.accentuate.testimonial_section_title != blank %}
+            <h2 class="h2">{{ product.metafields.accentuate.testimonial_section_title }}</h2>
+            {% elsif section.settings.title != blank %}
+            <h2 class="h2">{{ section.settings.title }}</h2>
+            {% endif %}
+            {% if product.metafields.accentuate.testimonial_section_description != blank %}
+              <div class="rte">{{ product.metafields.accentuate.testimonial_section_description }}</div>
+            {% elsif section.settings.summry != blank %}
+              <div class="rte">{{ section.settings.summry }}</div>
+            {% endif %}
+        </div>
+      {% endif %}
+
+      <div class="testi-wrapper">
+      <div class="testimonial-block-icon-wrapper">
+        <div class="testimonial-arrow-content-wrapper">
+        <div class="review-slider swiper" id="reviewsSlider" data-autoplay="{{ autoplay }}">
+          <div class="swiper-wrapper">
+              {% for testimonial_subheading in product.metafields.accentuate.testimonial_subheading %}
+              <div class="swiper-slide">
+                <div class="author-image-title-wrapper hide-desktop">
+                      {% if product.metafields.accentuate.testimonial_author_image[forloop.index0] != blank %}
+                        <img src="{{ product.metafields.accentuate.testimonial_author_image[forloop.index0] }}">
+                      {% else %}
+                        <div class="no-image-circle">{{ product.metafields.accentuate.author_name[forloop.index0] | slice: 0 }}</div>
+                      {% endif %}
+                </div>
+                <div class="testimonial" style="text-align:{{ block.settings.testimonial_alignment }}">
+                  <div class="testi-header">
+                    <div class="testimonial-block-content-wrapper">     
+                      <div class="section-header">
+                          <h2 class="test-block-heading">{{ product.metafields.accentuate.testimonial_title[forloop.index0] }}</h2>
+                          <h5 class="test-block-subheading">{{ testimonial_subheading }}</h5>
+                      </div>
+                      <div class="content-star-wrapper">
+                          <span class="review-stars"><span style="background-image: url({{ 'stars.jpg' | asset_url }});max-width:{{ product.metafields.accentuate.testimonial_star_rating[forloop.index0] }}%"></span></span>
+                            <div class="testi-body">{{ product.metafields.accentuate.testimonial_description[forloop.index0] }}</div>
+                      </div>
+                    </div>
+                    <div class="author-image-title-wrapper">
+                      {% if product.metafields.accentuate.testimonial_author_image[forloop.index0] != blank %}
+                        <img src="{{ product.metafields.accentuate.testimonial_author_image[forloop.index0] }}">
+                      {% else %}
+                        <div class="no-image-circle">{{ product.metafields.accentuate.author_name[forloop.index0] | slice: 0 }}</div>
+                      {% endif %}
+                      <div class="auth-wrapper">
+                        <h4>{{ product.metafields.accentuate.author_name[forloop.index0] }}</h4>
+                        <h6>{{ product.metafields.accentuate.author_review_content[forloop.index0] }}</h6>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+             </div>
+            {% endfor %}
+          </div>
+          <div class="swiper-navs">
+            <div class="swiper-button-prev">{% render 'arrow-left' %}</div>
+            <div class="swiper-button-next">{% render 'arrow-right' %}</div>
+          </div>
+          </div>
+          <div class="testimonial-icon-wrapper">
+            <div class="testimonial-icon-row-container">
+              {% if section.settings.testimonial_icon1 != blank %}
+                <div class="text-with-icons__block">
+                  <div class="text-with-icons__icon">
+                    {% if section.settings.icon_link1 != blank %}<a href="{{ section.settings.icon_link1 }}">{% endif %}
+                    <img data-src="{{ section.settings.testimonial_icon1 | image_url }}" alt="{{ section.settings.image.alt | escape }}" width="{{ section.settings.image.width }}" height="{{ section.settings.image.height }}" class="lazyload" />
+                    {% if section.settings.icon_link1 != blank %}</a>{% endif %}
+                  </div>
+                  <div class="text-with-icons__block-content">
+                    {% if section.settings.icon_link1 != blank %}<a href="{{ section.settings.icon_link1 }}">{% endif %}
+                    {% if section.settings.testimonial_icon_title1 != blank %}
+                    <h6>{{ section.settings.testimonial_icon_title1 }}</h6>
+                    {% endif %}
+                    {% if section.settings.icon_link1 != blank %}</a>{% endif %}
+                  </div>
+                </div>
+             {% endif %}
+             {% if section.settings.testimonial_icon2 != blank %}
+                <div class="text-with-icons__block">
+                  <div class="text-with-icons__icon">
+                    {% if section.settings.icon_link2 != blank %}<a href="{{ section.settings.icon_link2 }}">{% endif %}
+                    <img data-src="{{ section.settings.testimonial_icon2 | image_url }}" alt="{{ section.settings.image.alt | escape }}" width="{{ section.settings.image.width }}" height="{{ section.settings.image.height }}" class="lazyload" />
+                    {% if section.settings.icon_link2 != blank %}</a>{% endif %}
+                  </div>
+                  <div class="text-with-icons__block-content">
+                    {% if section.settings.icon_link2 != blank %}<a href="{{ section.settings.icon_link2 }}">{% endif %}
+                    {% if section.settings.testimonial_icon_title2 != blank %}
+                    <h6>{{ section.settings.testimonial_icon_title2 }}</h6>
+                    {% endif %}
+                     {% if section.settings.icon_link2 != blank %}</a>{% endif %}
+                  </div>
+                </div>
+             {% endif %}
+             {% if section.settings.testimonial_icon3 != blank %}
+                <div class="text-with-icons__block">
+                  <div class="text-with-icons__icon">
+                    {% if section.settings.icon_link3 != blank %}<a href="{{ section.settings.icon_link3 }}">{% endif %}
+                    <img data-src="{{ section.settings.testimonial_icon3 | image_url }}" alt="{{ section.settings.image.alt | escape }}" width="{{ section.settings.image.width }}" height="{{ section.settings.image.height }}" class="lazyload" />
+                    {% if section.settings.icon_link3 != blank %}</a>{% endif %}
+                  </div>
+                  <div class="text-with-icons__block-content">
+                    {% if section.settings.icon_link3 != blank %}<a href="{{ section.settings.icon_link3 }}">{% endif %}
+                    {% if section.settings.testimonial_icon_title3 != blank %}
+                    <h6>{{ section.settings.testimonial_icon_title3 }}</h6>
+                    {% endif %}
+                    {% if section.settings.icon_link3 != blank %}</a>{% endif %}
+                  </div>
+                </div>
+             {% endif %}
+            </div>
+          </div>
+        </div>
+        </div>
+        <div class="testimonial-img-slider">
+          <div class="swiper" id="testimoNialImgSlider">
+            <div class="swiper-wrapper">
+              {% for product in product.metafields.accentuate.testimonial_image %}
+              <div class="img-wrpper swiper-slide">
+              {% if product != blank %}
+                 <img src="{{ product }}"/>
+              {% else %}
+			  	 {{ 'image' | placeholder_svg_tag: 'placeholder_svg_tag' }}
+			  {% endif %}
+              </div>
+              {% endfor %}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+{% endif %}
+
+
+
+{% schema %}
+{
+  "name": "Product Testimonial",
+  "class": "section-cust-testimonials",
+  "settings": [
+    {
+      "type": "text",
+      "id": "ContainerWidth",
+      "label": "Container Width",
+      "default": "1148px"
+    },
+    {
+      "type": "html",
+      "id": "title",
+      "label": "Heading"
+    },
+    {
+      "type": "richtext",
+      "id": "summry",
+      "label": "Add Summary"
+    },
+    {
+      "type": "color",
+      "id": "secBgColor",
+      "label": "Section Background"
+    },
+    {
+      "type": "image_picker",
+      "id": "backgroundImgDesk",
+      "label": "Section Background Image Desktop"
+    },
+    {
+      "type": "select",
+      "id": "backgroundPositionDesk",
+      "label": "Background Position Desktop",
+      "options": [
+        {
+          "value": "top left",
+          "label": "top left"
+        },
+        {
+          "value": "top right",
+          "label": "top right"
+        },
+        {
+          "value": "top bottom",
+          "label": "top bottom"
+        },
+        {
+          "value": "top center",
+          "label": "top center"
+        },
+        {
+          "value": "center left",
+          "label": "center left"
+        },
+        {
+          "value": "center right",
+          "label": "center right"
+        },
+        {
+          "value": "center bottom",
+          "label": "center bottom"
+        },
+        {
+          "value": "center center",
+          "label": "center center"
+        },
+        {
+          "value": "bottom left",
+          "label": "bottom left"
+        },
+        {
+          "value": "bottom right",
+          "label": "bottom right"
+        },
+        {
+          "value": "bottom bottom",
+          "label": "bottom bottom"
+        },
+        {
+          "value": "bottom center",
+          "label": "bottom center"
+        }
+      ],
+      "default": "bottom right"
+    },
+    {
+      "type": "image_picker",
+      "id": "backgroundImgMob",
+      "label": "Section Background Image Mobile"
+    },
+    {
+      "type": "select",
+      "id": "backgroundPositionMob",
+      "label": "Background Position Mobile",
+      "options": [
+        {
+          "value": "top left",
+          "label": "top left"
+        },
+        {
+          "value": "top right",
+          "label": "top right"
+        },
+        {
+          "value": "top bottom",
+          "label": "top bottom"
+        },
+        {
+          "value": "top center",
+          "label": "top center"
+        },
+        {
+          "value": "center left",
+          "label": "center left"
+        },
+        {
+          "value": "center right",
+          "label": "center right"
+        },
+        {
+          "value": "center bottom",
+          "label": "center bottom"
+        },
+        {
+          "value": "center center",
+          "label": "center center"
+        },
+        {
+          "value": "bottom left",
+          "label": "bottom left"
+        },
+        {
+          "value": "bottom right",
+          "label": "bottom right"
+        },
+        {
+          "value": "bottom bottom",
+          "label": "bottom bottom"
+        },
+        {
+          "value": "bottom center",
+          "label": "bottom center"
+        }
+      ],
+      "default": "bottom right"
+    },
+    {
+      "type":"image_picker",
+      "id":"testimonial_icon1",
+      "label":"Icon1"
+    },
+    {
+      "type":"url",
+      "id":"icon_link1",
+      "label":"Icon1 Url"
+    },
+    {
+      "type":"richtext",
+      "id":"testimonial_icon_title1",
+      "label":"Icon Label1"
+    },
+    {
+      "type":"image_picker",
+      "id":"testimonial_icon2",
+      "label":"Icon2"
+    },
+    {
+      "type":"url",
+      "id":"icon_link2",
+      "label":"Icon2 Url"
+    },
+    {
+      "type":"richtext",
+      "id":"testimonial_icon_title2",
+      "label":"Icon Label2"
+    },
+    {
+      "type":"image_picker",
+      "id":"testimonial_icon3",
+      "label":"Icon3"
+    },
+    {
+      "type":"url",
+      "id":"icon_link3",
+      "label":"Icon3 Url"
+    },
+    {
+      "type":"richtext",
+      "id":"testimonial_icon_title3",
+      "label":"Icon Label3"
+    },
+    {
+        "type": "checkbox",
+        "id": "autoplay",
+        "label": "Auto-rotate slides",
+        "default": true
+     },
+    {
+		"type": "range",
+		"id": "autoplay_length",
+		"min": 3,
+		"max": 10,
+		"step": 1,
+		"unit": "s",
+		"label": "Change slides every",
+		"default": 5
+	},
+    {
+      "type": "header",
+      "content": "Section Spacing"
+    },
+    {
+      "type": "range",
+      "id": "pTopDesk",
+      "label": "Top Spacing Desktop",
+      "unit": "px",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "pBotDesk",
+      "label": "Bottom Spacing Desktop",
+      "unit": "px",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "pTopMob",
+      "label": "Top Spacing Mobile",
+      "unit": "px",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "pBotMob",
+      "label": "Bottom Spacing Mobile",
+      "unit": "px",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 50
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Testimonials",
+      "settings": {
+      }
+    }
+  ]
+}
+{% endschema %}

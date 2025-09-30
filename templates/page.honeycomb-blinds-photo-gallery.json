@@ -1,0 +1,333 @@
+{
+  "sections": {
+    "template-header": {
+      "type": "template-header",
+      "disabled": true,
+      "settings": {
+        "full_width": true,
+        "overlay_opacity": 30,
+        "display_description": true,
+        "hide_page_title": true
+      }
+    },
+    "b9e70f82-b6d3-4586-a556-8b49a12afc5c": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/SmartFit__DualShade-Honeycomb-Workroom.jpg",
+        "desktop_height": "desktop-height-450",
+        "mobile_height": "mobile-height-400",
+        "content_position": "bottom-left",
+        "text_alignment": "center",
+        "parallax_img": true,
+        "full_width": true,
+        "overlay_opacity": 30,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "1662533332f99e1b53": {
+      "type": "collection-gallery",
+      "blocks": {
+        "1662115844cdf9e5fe-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/blinds.com_lightfiltering.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "1662115844cdf9e5fe-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/web_16_pindari_002_2.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "f1a60cef-4995-48cb-ab1f-4e003b3d6ce4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/web_16_pindari_012_12.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "1662115844cdf9e5fe-2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_004.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "d92a99cd-92df-4588-94a0-2b00547ce54a": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_005.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "0449ae6e-5152-415c-8b9a-be9442498ae0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_006.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "f631853e-ea6a-443e-87cb-ce9d9ab12bfe": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_007.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "29495001-a780-459d-9530-25e693bd2e15": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_008.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "e6e2491d-881e-4e76-b12c-8362f348e9d2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_009.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "58cca984-0690-404a-bcc2-990f20f78834": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_010.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "d8d62c63-bee1-4bb9-9d3d-e875e5265434": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_011.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "d9541d28-ca7e-4748-a4a5-d93b953bd60d": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_012.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "4fde5ae2-23b2-4a29-906a-8f0b87b4b406": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_013.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "c12535b4-7a5a-4b31-974c-e75c6604001e": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_014.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "0c3a85bc-45ff-402b-98fd-44b39697d82c": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_015.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "75f97742-83e9-48fc-9bd9-4d8fbb07635f": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_016.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "83e02f7d-aa81-4f33-88c3-cb2ab5de995d": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_017.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "6680ab08-5155-45c3-bf30-8c97ae9b7f9f": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_018.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "c7688b6c-2843-4b7d-9d12-848063bd3832": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_019.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "671e10f4-8a62-42a7-abf4-8bb06d3a0991": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_020.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "e7db377b-9f2c-4231-9bd1-c6769721ddb2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_021.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "9ee75563-948b-43f1-b03e-c3aa51408b1f": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_022.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "44a926a2-7078-4c87-a3e7-60f5927880ca": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_023.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "635db5df-2c79-4ff6-8f50-5db2bc8304cf": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_024.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "344c1b5a-f325-4297-bc0c-586fdd56886a": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_025.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "44bbaf88-da5b-48ad-8b76-045a732a6a43": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_026.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "e58da849-c91d-4c3a-a914-5751ccf47925": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_027.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "a3938e42-2aa5-4128-add7-571f7907f615": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_028.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "b3620f71-404d-4642-8cc2-55d422a9e4cc": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_029.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "d7acedff-6850-4f8a-9917-b0ec21706315": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_030.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "50306da5-888f-470f-892b-34c80ff97e02": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_Honecomb-Blinds_031.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "1662115844cdf9e5fe-1",
+        "1662115844cdf9e5fe-0",
+        "f1a60cef-4995-48cb-ab1f-4e003b3d6ce4",
+        "1662115844cdf9e5fe-2",
+        "d92a99cd-92df-4588-94a0-2b00547ce54a",
+        "0449ae6e-5152-415c-8b9a-be9442498ae0",
+        "f631853e-ea6a-443e-87cb-ce9d9ab12bfe",
+        "29495001-a780-459d-9530-25e693bd2e15",
+        "e6e2491d-881e-4e76-b12c-8362f348e9d2",
+        "58cca984-0690-404a-bcc2-990f20f78834",
+        "d8d62c63-bee1-4bb9-9d3d-e875e5265434",
+        "d9541d28-ca7e-4748-a4a5-d93b953bd60d",
+        "4fde5ae2-23b2-4a29-906a-8f0b87b4b406",
+        "c12535b4-7a5a-4b31-974c-e75c6604001e",
+        "0c3a85bc-45ff-402b-98fd-44b39697d82c",
+        "75f97742-83e9-48fc-9bd9-4d8fbb07635f",
+        "83e02f7d-aa81-4f33-88c3-cb2ab5de995d",
+        "6680ab08-5155-45c3-bf30-8c97ae9b7f9f",
+        "c7688b6c-2843-4b7d-9d12-848063bd3832",
+        "671e10f4-8a62-42a7-abf4-8bb06d3a0991",
+        "e7db377b-9f2c-4231-9bd1-c6769721ddb2",
+        "9ee75563-948b-43f1-b03e-c3aa51408b1f",
+        "44a926a2-7078-4c87-a3e7-60f5927880ca",
+        "635db5df-2c79-4ff6-8f50-5db2bc8304cf",
+        "344c1b5a-f325-4297-bc0c-586fdd56886a",
+        "44bbaf88-da5b-48ad-8b76-045a732a6a43",
+        "e58da849-c91d-4c3a-a914-5751ccf47925",
+        "a3938e42-2aa5-4128-add7-571f7907f615",
+        "b3620f71-404d-4642-8cc2-55d422a9e4cc",
+        "d7acedff-6850-4f8a-9917-b0ec21706315",
+        "50306da5-888f-470f-892b-34c80ff97e02"
+      ],
+      "settings": {
+        "heading": "Honeycomb Blinds - Photo Gallery",
+        "description": "",
+        "columns_desktop": 3,
+        "full_width": false,
+        "mobile_swipe": true,
+        "image_ratio": "landscape",
+        "column_spacing": "large",
+        "heading_size": "h4",
+        "overlay_opacity": 70,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "template-header",
+    "b9e70f82-b6d3-4586-a556-8b49a12afc5c",
+    "1662533332f99e1b53"
+  ]
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "available": true,
+    "content": "",
+    "description": "",
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 37675228102829,
+      "title": "Default Title",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "sku": "",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Smart Release",
+      "public_title": null,
+      "options": ["Default Title"],
+      "price": 1000,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": null,
+      "barcode": ""
+    },
+    "handle": "smart-release",
+    "has_only_default_variant": true,
+    "id": 6114909847725,
+    "images": [],
+    "metafields": {},
+    "options": ["Title"],
+    "price": 1000,
+    "tags": [],
+    "title": "Smart Release",
+    "type": "Smart Release",
+    "variants": [
+      {
+        "id": 37675228102829,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Smart Release",
+        "public_title": null,
+        "options": ["Default Title"],
+        "price": 1000,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": null,
+        "barcode": ""
+      }
+    ]
+  }
+]

@@ -1,0 +1,45 @@
+{% if product.metafields.accentuate.block_title != blank %}
+  <div class="text-with-icons-metafield-wrapper">
+    <div class="container">
+      <div class="pdp-icon-slider swiper" id="pdpTextIconSlider">
+        <div class="text-with-icons__inner swiper-wrapper">
+          {% for block_title in product.metafields.accentuate.block_title %}
+            <div class="text-with-icons__block swiper-slide">
+              <div class="text-with-icons__icon">
+                {%- if product.metafields.accentuate.block_svg_image[forloop.index0] != blank -%}
+                  <div class="svg_image_block">
+                    {{ product.metafields.accentuate.block_svg_image[forloop.index0] }}
+                  </div>
+                {%- endif -%}
+              </div>
+              <div class="text-with-icons__block-content">
+                {% if block_title != blank %}
+                  <h3>{{ block_title }}</h3>
+                {% endif %}
+                {% if product.metafields.accentuate.block_description[forloop.index0] != blank %}
+                  <div class="block-content-wrapper rte">
+                    {{ product.metafields.accentuate.block_description[forloop.index0] }}
+                  </div>
+                {% endif %}
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+
+        <div class="swiper-button-prev">{% render 'arrow-left' %}</div>
+        <div class="swiper-button-next">{% render 'arrow-right' %}</div>
+      </div>
+    </div>
+  </div>
+{% endif %}
+{% schema %}
+  {
+    "name": "Text With Icon Metafield",
+    "settings": [],
+    "presets": [
+      {
+        "name": "Text With Icon Metafield"
+      }
+    ]
+  }
+{% endschema %}

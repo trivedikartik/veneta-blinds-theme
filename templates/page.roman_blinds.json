@@ -1,0 +1,720 @@
+{
+  "sections": {
+    "16479477632637c9a7": {
+      "type": "slideshow",
+      "blocks": {
+        "164794776393e76b8e-0": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/darkshade_cmyk.jpg",
+            "banner_link": "https:\/\/venetablinds.com.au\/pages\/veneta-cordless-blinds-15-off",
+            "subheading": "",
+            "heading": "Roman Blinds",
+            "content": "<p>Our roman blinds offer the timeless style that you’ve been searching for, whilst also providing the modern features you have always wanted. Available in a range of premium  fabrics, our innovative design features allow  you to customise your roman shades with blockout and light filter lining options, and also take advantage of our latest chainless \/ cordless control\n technology.<\/p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "accent2",
+            "button_outline": false
+          }
+        }
+      },
+      "block_order": [
+        "164794776393e76b8e-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_height": "desktop-height-650",
+        "mobile_height": "mobile-height-500",
+        "content_position": "middle-left",
+        "text_alignment": "left",
+        "content_size": "medium",
+        "full_width": true,
+        "fade": true,
+        "hide_mobile": false,
+        "autoplay": false,
+        "autoplay_length": 5,
+        "overlay_opacity": 0,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "166149921468298dde": {
+      "type": "new-text-with-icons",
+      "blocks": {
+        "16614992141cdd0c6b-0": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg width=\"132\" height=\"80\" viewbox=\"0 0 132 80\" fill=\"none\" xmlns=\"http:\/\/www.w3.org\/2000\/svg\">\n<g clip-path=\"url(#clip0_3830_2480)\">\n<path d=\"M14.4249 4.81544H118.112V78.4277H14.4249V4.81544Z\" fill=\"white\"><\/path>\n<path d=\"M118.112 79.0813H14.4249C14.0177 79.0813 13.6918 78.7545 13.6918 78.346V4.81545C13.6918 4.40694 14.0177 4.08014 14.4249 4.08014H118.112C118.519 4.08014 118.845 4.40694 118.845 4.81545V78.4277C118.845 78.7545 118.519 79.0813 118.112 79.0813ZM15.158 77.6924H117.379V5.55075H15.158V77.6924Z\" fill=\"#DBD8D5\"><\/path>\n<path d=\"M14.4249 4.81544H118.112V78.4277H14.4249V4.81544Z\" fill=\"white\"><\/path>\n<path d=\"M118.112 79.0813H14.4249C14.0177 79.0813 13.6918 78.7545 13.6918 78.346V4.81545C13.6918 4.40694 14.0177 4.08014 14.4249 4.08014H118.112C118.519 4.08014 118.845 4.40694 118.845 4.81545V78.4277C118.845 78.7545 118.519 79.0813 118.112 79.0813ZM15.158 77.6924H117.379V5.55075H15.158V77.6924Z\" fill=\"#DBD8D5\"><\/path>\n<path d=\"M19.2306 9.63579H113.225V73.5257H19.2306V9.63579Z\" fill=\"#DBD8D5\"><\/path>\n<path d=\"M113.307 74.261H19.312C18.9047 74.261 18.5789 73.9342 18.5789 73.5257V9.63578C18.5789 9.22728 18.9047 8.90048 19.312 8.90048H113.307C113.714 8.90048 114.04 9.22728 114.04 9.63578V73.5257C113.958 73.9342 113.632 74.261 113.307 74.261ZM19.9636 72.7904H112.573V10.3711H19.9636V72.7904Z\" fill=\"#DBD8D5\"><\/path>\n<path d=\"M123.325 79.0813H9.21203C8.80478 79.0813 8.56049 78.7545 8.56049 78.4277C8.56049 78.0192 8.88623 77.7741 9.21203 77.7741H123.325C123.732 77.7741 123.977 78.1009 123.977 78.4277C123.977 78.7545 123.732 79.0813 123.325 79.0813Z\" fill=\"#DBD8D5\"><\/path>\n<path d=\"M9.21204 0.40361H123.325V6.20435H9.21204V0.40361Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M123.732 6.61285H8.80481V-0.00489807H123.732V6.61285ZM9.61932 5.79584H122.918V0.812108H9.61932V5.79584Z\" fill=\"white\"><\/path>\n<path d=\"M9.53792 23.0347H122.755C119.497 19.5216 121.859 9.30897 122.755 6.61285H9.78231C8.23474 10.943 5.46536 21.4007 9.53792 23.0347Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M34.0546 23.9334H33.8917C33.2401 23.6883 32.67 23.2798 32.2627 22.7079C32.0998 22.5445 32.1812 22.2177 32.3442 22.0543C32.5071 21.8909 32.8329 21.9726 32.9958 22.136C33.3216 22.5445 33.7289 22.8713 34.2176 23.0347C34.4619 23.1164 34.5433 23.3615 34.4619 23.6066C34.3804 23.8517 34.2175 23.9334 34.0546 23.9334V23.9334ZM31.8555 21.2373C31.6111 21.2373 31.4482 21.0739 31.4482 20.9105C31.2853 20.2569 31.2038 19.685 31.1224 19.0314C31.0409 18.7862 31.2039 18.5411 31.4482 18.5411C31.6926 18.4594 31.9369 18.6228 31.9369 18.868V18.9497C31.9369 19.5216 32.0998 20.0935 32.1813 20.6654C32.2627 20.9105 32.0998 21.1556 31.8555 21.2373C31.9369 21.2373 31.8555 21.2373 31.8555 21.2373V21.2373ZM31.5296 17.6424C31.2853 17.6424 31.041 17.3973 31.041 17.1522C31.041 16.5803 31.1224 15.9267 31.2038 15.2731C31.2038 15.028 31.4482 14.8646 31.6926 14.8646C31.937 14.8646 32.0999 15.1097 32.0999 15.3548V15.4365C32.0184 16.0901 31.9369 16.662 31.9369 17.2339C32.0183 17.479 31.774 17.6424 31.5296 17.6424ZM32.0183 14.0476C32.0183 14.0476 31.9369 14.0476 32.0183 14.0476C31.6925 13.9659 31.5296 13.7208 31.6111 13.4757C31.6925 12.9038 31.8554 12.2502 32.0183 11.6783C32.0998 11.4332 32.3442 11.2698 32.5885 11.3515C32.8329 11.4332 32.9958 11.6783 32.9144 11.9234C32.7515 12.4953 32.67 13.0672 32.5071 13.7208C32.4257 13.8842 32.2627 14.0476 32.0183 14.0476V14.0476ZM32.8328 10.5345H32.7514C32.5071 10.4528 32.3441 10.2077 32.4256 9.96258C32.5885 9.30898 32.7515 8.73707 32.9144 8.16517C32.9958 7.92007 33.2401 7.75667 33.4845 7.83837C33.7288 7.92007 33.8918 8.16517 33.8103 8.41027C33.6474 8.90047 33.4845 9.47238 33.3216 10.126C33.2402 10.3711 32.9957 10.5345 32.8328 10.5345V10.5345ZM33.8917 7.02136C33.6474 7.02136 33.4031 6.85796 33.4031 6.61286V6.44946L33.5659 6.04095C33.6474 5.79585 33.8918 5.71415 34.1361 5.79585C34.3805 5.87755 34.4619 6.12265 34.3804 6.36775L34.2176 6.77626C34.2176 6.93966 34.0546 7.02136 33.8917 7.02136Z\" fill=\"white\"><\/path>\n<path d=\"M98.7268 23.9334H98.5639C97.9123 23.6883 97.3421 23.2798 96.9349 22.7079C96.772 22.5445 96.8534 22.2177 97.0163 22.0543C97.1792 21.8909 97.5051 21.9726 97.668 22.136C97.9938 22.5445 98.401 22.8713 98.8897 23.0347C99.1341 23.1164 99.2155 23.3615 99.134 23.6066C99.0526 23.8517 98.8897 23.9334 98.7268 23.9334V23.9334ZM96.5276 21.2373C96.2833 21.2373 96.1204 21.0739 96.1204 20.9105C95.9575 20.2569 95.876 19.6849 95.7946 19.0313C95.7946 18.7862 95.9575 18.5411 96.2018 18.5411C96.4462 18.5411 96.6905 18.7045 96.6905 18.9496C96.6905 19.5215 96.8534 20.0935 96.9349 20.6654C97.0163 20.9105 96.8534 21.1556 96.6091 21.2373H96.5276V21.2373ZM96.2832 17.6424C96.0389 17.6424 95.7946 17.3973 95.7946 17.1522C95.7946 16.5803 95.876 15.9267 95.9574 15.2731C95.9574 15.028 96.2019 14.8646 96.4462 14.8646C96.6906 14.8646 96.8535 15.1097 96.8535 15.3548V15.4365C96.772 16.0901 96.6905 16.662 96.6905 17.2339C96.6905 17.479 96.5276 17.6424 96.2832 17.6424ZM96.6905 14.0476C96.3647 13.9659 96.2018 13.7208 96.2832 13.4757C96.3647 12.9038 96.5276 12.2502 96.6905 11.6783C96.7719 11.4332 97.0164 11.2698 97.2607 11.3515C97.5051 11.4332 97.6679 11.6783 97.5864 11.9234C97.4235 12.4953 97.3421 13.0672 97.1792 13.7208C97.0977 13.8842 96.9349 14.0476 96.6905 14.0476V14.0476ZM97.505 10.5345H97.4236C97.1792 10.4528 97.0163 10.2077 97.0978 9.96257C97.2607 9.30897 97.4235 8.73707 97.5864 8.16516C97.6679 7.92006 97.9123 7.83836 98.1567 7.92006C98.401 8.00176 98.4825 8.24686 98.4825 8.49197C98.3196 8.98217 98.1566 9.55407 97.9937 10.2077C97.9122 10.3711 97.7494 10.5345 97.505 10.5345V10.5345ZM98.5639 7.02135C98.3196 7.02135 98.0752 6.85795 98.0752 6.53115V6.36774L98.2381 5.95924C98.3195 5.71414 98.5639 5.55074 98.8082 5.63244C99.0526 5.71414 99.2155 5.95924 99.134 6.20435L98.9712 6.61285C98.9712 6.93965 98.8083 7.02135 98.5639 7.02135V7.02135Z\" fill=\"white\"><\/path>\n<path d=\"M9.53792 40.3552H122.755C119.497 36.8421 121.859 26.6295 122.755 23.9334H9.78231C8.23474 28.2635 5.46536 38.7212 9.53792 40.3552Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M34.0546 41.2539H33.8917C33.2401 41.0088 32.67 40.6003 32.2627 40.0284C32.0998 39.865 32.1812 39.5382 32.3442 39.3748C32.5071 39.2114 32.8329 39.2931 32.9958 39.4565C33.3216 39.865 33.7289 40.1918 34.2176 40.3552C34.4619 40.4369 34.5433 40.682 34.4619 40.9271C34.3804 41.1722 34.2175 41.2539 34.0546 41.2539V41.2539ZM31.8555 38.5578C31.6111 38.5578 31.4482 38.3944 31.4482 38.231C31.2853 37.5774 31.2038 37.0055 31.1224 36.3519C31.0409 36.1068 31.2039 35.8617 31.4482 35.8617C31.6926 35.78 31.9369 35.9434 31.9369 36.1885V36.2702C31.9369 36.8421 32.0998 37.414 32.1813 37.9859C32.2627 38.231 32.0998 38.4761 31.8555 38.5578C31.9369 38.5578 31.8555 38.5578 31.8555 38.5578V38.5578ZM31.5296 34.963C31.2853 34.963 31.041 34.7179 31.041 34.4728C31.041 33.9009 31.1224 33.2473 31.2038 32.5937C31.2853 32.3486 31.5297 32.1851 31.774 32.2669C32.0184 32.3486 32.1813 32.512 32.0999 32.7571C32.0184 33.4107 31.9369 33.9826 31.9369 34.5545C32.0183 34.7996 31.774 34.963 31.5296 34.963V34.963ZM32.0183 31.3681C31.774 31.3681 31.5296 31.2047 31.5296 30.8779V30.7962C31.6111 30.2243 31.774 29.5707 31.9369 28.9988C32.0183 28.7537 32.2628 28.5903 32.5071 28.672C32.7515 28.7537 32.9143 28.9988 32.8328 29.2439C32.6699 29.8158 32.5885 30.3877 32.4256 31.0413C32.4256 31.2047 32.2627 31.3681 32.0183 31.3681V31.3681ZM32.8328 27.7733H32.7514C32.5071 27.6916 32.3441 27.4465 32.4256 27.2014C32.5885 26.5478 32.7515 25.9759 32.9144 25.404C32.9958 25.1589 33.2401 24.9955 33.4845 25.0772C33.7288 25.1589 33.8918 25.404 33.8103 25.6491C33.6474 26.1393 33.4845 26.7112 33.3216 27.3648C33.2402 27.6916 32.9957 27.855 32.8328 27.7733V27.7733ZM33.8917 24.3419H33.7289C33.4845 24.2602 33.403 24.0151 33.4845 23.77L33.6473 23.3615C33.7288 23.1164 33.9732 23.0347 34.2176 23.1164C34.4619 23.1981 34.5433 23.4432 34.4619 23.6883L34.299 24.0968C34.2175 24.2602 34.0546 24.3419 33.8917 24.3419Z\" fill=\"white\"><\/path>\n<path d=\"M98.7268 41.2539H98.5639C97.9123 41.0088 97.3421 40.6003 96.9349 40.0284C96.772 39.865 96.8534 39.5382 97.0163 39.3748C97.1792 39.2114 97.5051 39.2931 97.668 39.4565C97.9938 39.865 98.401 40.1918 98.8897 40.3552C99.1341 40.4369 99.2155 40.682 99.134 40.9271C99.0526 41.1722 98.8897 41.2539 98.7268 41.2539V41.2539ZM96.5276 38.5578C96.2833 38.5578 96.1204 38.3944 96.1204 38.231C95.9575 37.5774 95.876 37.0055 95.7946 36.3519C95.7946 36.1068 95.9575 35.8617 96.2018 35.8617C96.4462 35.8617 96.6905 36.0251 96.6905 36.2702C96.6905 36.8421 96.8534 37.414 96.9349 37.9859C97.0163 38.231 96.8534 38.4761 96.6091 38.5578H96.5276V38.5578ZM96.2832 34.963C96.0389 34.963 95.7946 34.7179 95.7946 34.4728C95.7946 33.9009 95.876 33.2473 95.9574 32.5937C96.0389 32.3486 96.2019 32.1852 96.4462 32.1852C96.6906 32.1852 96.8535 32.4303 96.8535 32.6754C96.772 33.329 96.6905 33.9009 96.6905 34.4728C96.6905 34.7996 96.5276 34.963 96.2832 34.963ZM96.6905 31.3681C96.3647 31.2864 96.2018 31.0413 96.2832 30.7962C96.3647 30.2243 96.5276 29.5707 96.6905 28.9988C96.7719 28.7537 97.0164 28.5903 97.2607 28.672C97.5051 28.7537 97.6679 28.9988 97.5864 29.2439C97.4235 29.8158 97.3421 30.3877 97.1792 31.0413C97.0977 31.2047 96.9349 31.3681 96.6905 31.3681V31.3681ZM97.505 27.7733C97.2607 27.7733 97.0163 27.6099 97.0163 27.2831V27.2014C97.1792 26.5478 97.3421 25.9759 97.505 25.404C97.5865 25.1589 97.8309 24.9955 98.0752 25.0772C98.3196 25.1589 98.4824 25.404 98.401 25.6491C98.238 26.1393 98.0752 26.7112 97.9123 27.3648C97.9123 27.6916 97.7494 27.855 97.505 27.7733V27.7733ZM98.5639 24.3419H98.401C98.1566 24.2602 98.0752 24.0151 98.1567 23.77L98.3195 23.3615C98.401 23.1164 98.6454 22.953 98.8897 23.0347C99.1341 23.1164 99.2969 23.3615 99.2155 23.6066L99.0526 24.0151C98.9711 24.2602 98.8083 24.3419 98.5639 24.3419V24.3419Z\" fill=\"white\"><\/path>\n<path d=\"M9.53792 57.6757H122.755C119.497 54.1626 121.859 43.95 122.755 41.2539H9.78231C8.23474 45.584 5.46536 56.0417 9.53792 57.6757Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M34.0546 58.5745H33.8917C33.2401 58.3293 32.67 57.9208 32.2627 57.3489C32.0998 57.1855 32.1812 56.8587 32.3442 56.6953C32.5071 56.5319 32.8329 56.6136 32.9958 56.777C33.3216 57.1855 33.7289 57.5123 34.2176 57.6757C34.4619 57.7574 34.5433 58.0025 34.4619 58.2476C34.3804 58.4927 34.2175 58.5745 34.0546 58.5745V58.5745ZM31.8555 55.8783C31.6111 55.8783 31.4482 55.7149 31.4482 55.5515C31.2853 54.8979 31.2038 54.326 31.1224 53.6724C31.0409 53.4273 31.2039 53.1822 31.4482 53.1822C31.6926 53.1822 31.9369 53.2639 31.9369 53.509V53.5907C31.9369 54.1626 32.0998 54.7345 32.1813 55.3064C32.2627 55.5515 32.0998 55.7966 31.8555 55.8783C31.9369 55.8783 31.8555 55.8783 31.8555 55.8783V55.8783ZM31.5296 52.2835C31.2853 52.2835 31.041 52.0384 31.041 51.7933C31.041 51.2214 31.1224 50.5678 31.2038 49.9142C31.2038 49.6691 31.4482 49.5057 31.6926 49.5057C31.937 49.5057 32.0999 49.7508 32.0999 49.9959C32.0184 50.6495 31.9369 51.2214 31.9369 51.7933C32.0183 52.0384 31.774 52.2835 31.5296 52.2835V52.2835ZM32.0183 48.6887C32.0183 48.6887 31.9369 48.6887 32.0183 48.6887C31.6925 48.607 31.5296 48.3619 31.6111 48.1168C31.6925 47.5449 31.8554 46.8913 32.0183 46.3194C32.0998 46.0743 32.3442 45.9108 32.5885 45.9925C32.8329 46.0742 32.9958 46.3193 32.9144 46.5644C32.7515 47.1364 32.67 47.7083 32.5071 48.3619C32.4257 48.5253 32.2627 48.6887 32.0183 48.6887V48.6887ZM32.8328 45.0938H32.7514C32.5071 45.0121 32.3441 44.767 32.4256 44.5219C32.5885 43.8683 32.7515 43.2964 32.9144 42.7245C32.9958 42.4794 33.2401 42.316 33.4845 42.3977C33.7288 42.4794 33.8918 42.7245 33.8103 42.9696C33.6474 43.4598 33.4845 44.0317 33.3216 44.6853C33.2402 45.0121 32.9957 45.0938 32.8328 45.0938V45.0938ZM33.8917 41.6624C33.6474 41.6624 33.4031 41.499 33.4031 41.2539V41.0905L33.5659 40.682C33.6474 40.4369 33.8918 40.3552 34.1361 40.4369C34.3805 40.5186 34.4619 40.7637 34.3804 41.0088L34.2176 41.4173C34.2176 41.499 34.0546 41.6624 33.8917 41.6624Z\" fill=\"white\"><\/path>\n<path d=\"M98.7268 58.5744H98.5639C97.9123 58.3293 97.3421 57.9208 96.9349 57.3489C96.772 57.1855 96.8534 56.8587 97.0163 56.6953C97.1792 56.5319 97.5051 56.6136 97.668 56.777C97.9938 57.1855 98.401 57.5123 98.8897 57.6757C99.1341 57.7574 99.2155 58.0025 99.134 58.2476C99.0526 58.4927 98.8897 58.5744 98.7268 58.5744V58.5744ZM96.5276 55.8783C96.2833 55.8783 96.1204 55.7149 96.1204 55.5515C95.9575 54.8979 95.876 54.326 95.7946 53.6724C95.7946 53.4273 95.9575 53.1822 96.2018 53.1822C96.4462 53.1822 96.6905 53.3456 96.6905 53.5907C96.6905 54.1626 96.8534 54.7345 96.9349 55.3064C97.0163 55.5515 96.8534 55.7966 96.6091 55.8783H96.5276V55.8783ZM96.2832 52.2835C96.0389 52.2835 95.7946 52.0384 95.7946 51.7933C95.7946 51.2214 95.876 50.5678 95.9574 49.9142C95.9574 49.6691 96.2019 49.5057 96.4462 49.5057C96.6906 49.5057 96.8535 49.7508 96.8535 49.9959C96.772 50.6495 96.6905 51.2214 96.6905 51.7933C96.6905 52.0384 96.5276 52.2835 96.2832 52.2835V52.2835ZM96.6905 48.6887C96.3647 48.607 96.2018 48.3619 96.2832 48.1168C96.3647 47.5449 96.5276 46.8913 96.6905 46.3194C96.7719 46.0743 97.0164 45.9108 97.2607 45.9925C97.5051 46.0742 97.6679 46.3193 97.5864 46.5644C97.4235 47.1364 97.3421 47.7083 97.1792 48.3619C97.0977 48.5253 96.9349 48.6887 96.6905 48.6887V48.6887ZM97.505 45.0938H97.4236C97.1792 45.0121 97.0163 44.767 97.0978 44.5219C97.2607 43.8683 97.4235 43.2964 97.5864 42.7245C97.6679 42.4794 97.9123 42.3977 98.1567 42.4794C98.401 42.5611 98.4825 42.8062 98.4825 43.0513C98.3196 43.5415 98.1566 44.1134 97.9937 44.767C97.9122 45.0121 97.7494 45.0938 97.505 45.0938V45.0938ZM98.5639 41.6624C98.3196 41.6624 98.0752 41.499 98.0752 41.1722V41.0088L98.2381 40.6003C98.3195 40.3552 98.5639 40.2735 98.8082 40.3552C99.0526 40.4369 99.134 40.682 99.0526 40.9271L98.8897 41.3356C98.9712 41.499 98.8083 41.6624 98.5639 41.6624Z\" fill=\"white\"><\/path>\n<path d=\"M122.592 5.38734H122.999V57.594H122.592V5.38734Z\" fill=\"#5B6477\"><\/path>\n<path d=\"M9.53784 23.0347L9.78223 23.9334H122.673V23.0347H9.53784Z\" fill=\"white\"><\/path>\n<path d=\"M9.53784 40.3552L9.78223 41.2539H122.673V40.3552H9.53784Z\" fill=\"white\"><\/path>\n<path d=\"M9.53784 57.6758L9.78223 58.5745H122.673V57.6758H9.53784Z\" fill=\"white\"><\/path>\n<path d=\"M9.53784 5.71414L9.78223 6.61285H122.673V5.71414H9.53784Z\" fill=\"white\"><\/path>\n<\/g>\n<defs>\n<clippath id=\"clip0_3830_2480\">\n<rect width=\"116.638\" height=\"79.0862\" fill=\"white\" transform=\"translate(7.39648)\"><\/rect>\n<\/clippath>\n<\/defs>\n<\/svg>",
+            "heading": "Roman Blinds",
+            "text": "",
+            "block_link": "#roman-blinds"
+          }
+        }
+      },
+      "block_order": [
+        "16614992141cdd0c6b-0"
+      ],
+      "settings": {
+        "class_name": "product-svg-icons",
+        "heading": "",
+        "description": "",
+        "text_alignment": "center",
+        "icon_position": "top",
+        "icon_size": "xlarge",
+        "heading_size": "large",
+        "mobile_swipe": true,
+        "color_bg": "#f0f0f0",
+        "color_heading": "#333333",
+        "color_text": "#333333",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "505d1f61-35d3-488a-9813-7b0575d91968": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15942692864173__505d1f61-35d3-488a-9813-7b0575d91968-1669951805a1e9abdf-0": {
+          "type": "subheading",
+          "settings": {
+            "text": ""
+          }
+        },
+        "template--15942692864173__505d1f61-35d3-488a-9813-7b0575d91968-1669951805a1e9abdf-1": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Roman Blinds",
+            "size": "h2"
+          }
+        },
+        "template--15942692864173__505d1f61-35d3-488a-9813-7b0575d91968-1669951805a1e9abdf-2": {
+          "type": "text",
+          "settings": {
+            "text": "<h1>Roman Blinds<\/h1><p>Characterised by their elegant appearance and ability to efficiently block out light, roman blinds are one of the most popular choices for window treatments in the market. At Veneta, we offer highly customisable roman shades, which you can personalise to feature your desired functionality and cosmetic qualities. Our collection of custom roman blinds are available in a wide range of colours, so you can easily find a set that complements your existing decor. Design and order roman blinds online via our website today. <\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15942692864173__505d1f61-35d3-488a-9813-7b0575d91968-1669951805a1e9abdf-0",
+        "template--15942692864173__505d1f61-35d3-488a-9813-7b0575d91968-1669951805a1e9abdf-1",
+        "template--15942692864173__505d1f61-35d3-488a-9813-7b0575d91968-1669951805a1e9abdf-2"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "1662956335f12722b3": {
+      "type": "product-list-collection-page",
+      "settings": {
+        "heading": "",
+        "collection": "",
+        "product_list": [
+          "roman-blind"
+        ],
+        "columns_desktop": 3,
+        "full_width": false,
+        "mobile_swipe": false,
+        "image_ratio": "adapt",
+        "content_position": "bottom-left",
+        "text_alignment": "left",
+        "column_spacing": "large",
+        "heading_size": "h4",
+        "overlay_opacity": 70,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "166151115714eb06e2": {
+      "type": "blinds-type-content",
+      "blocks": {
+        "1661511157ff6bdb40-0": {
+          "type": "image",
+          "settings": {
+            "collection_link_id": "roman-blinds",
+            "title": "Roman Blinds",
+            "text": "traditional style with modern features",
+            "price_text": "<p>Starts at <strong>$223.70<\/strong><\/p>",
+            "link_label1": "MORE INFORMATION",
+            "link1": "shopify:\/\/products\/roman-blind",
+            "link_label2": "DESIGN & ORDER",
+            "link2": "shopify:\/\/products\/roman-blind"
+          }
+        }
+      },
+      "block_order": [
+        "1661511157ff6bdb40-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Product Highlights",
+        "description": "<p>Shop from the widest range of made to measure door & window blinds.<\/p>",
+        "columns_desktop": 2,
+        "full_width": false,
+        "mobile_swipe": false,
+        "image_ratio": "adapt",
+        "content_position": "bottom-left",
+        "text_alignment": "left",
+        "column_spacing": "large",
+        "heading_size": "h4",
+        "overlay_opacity": 70,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "16618585308f993a3c": {
+      "type": "roller-blinds-page-extra-buttons",
+      "disabled": true,
+      "settings": {
+        "btn_title_1": "HOW TO MEASURE",
+        "btn_link_1": "",
+        "btn_title_2": "HOW TO INSTALL",
+        "btn_link_2": ""
+      }
+    },
+    "166150486279beafd1": {
+      "type": "honeycomb-blinds-page-product-highlights",
+      "blocks": {
+        "ac8b85e7-44ce-4abc-9ca9-025e5b123ee3": {
+          "type": "content",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Cordless.gif",
+            "step_link": "https:\/\/venetablinds.com.au\/pages\/shop-now?step=0&current=honeycomb-blinds",
+            "step_heading": "Cordless"
+          }
+        },
+        "7171219b-956f-47f4-a7e3-eda3563b2044": {
+          "type": "content",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Cordloop.gif",
+            "step_link": "https:\/\/venetablinds.com.au\/pages\/shop-now?step=0&current=honeycomb-blinds",
+            "step_heading": "Cordloop"
+          }
+        },
+        "bb86c5cb-8c0c-48db-8b51-778ed8e9bbf7": {
+          "type": "content",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Cell_Options.gif",
+            "step_link": "https:\/\/venetablinds.com.au\/pages\/shop-now?step=0&current=honeycomb-blinds",
+            "step_heading": "Multiple Cell"
+          }
+        },
+        "9b7b242d-9a7a-4682-a06c-6c8852d1a620": {
+          "type": "content",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Smartfit.gif",
+            "step_link": "https:\/\/venetablinds.com.au\/collections\/honeycomb-smartfit",
+            "step_heading": "Smartfit"
+          }
+        },
+        "fd1201eb-db24-48aa-9a96-fff984867be2": {
+          "type": "content",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Vertical.gif",
+            "step_link": "https:\/\/venetablinds.com.au\/collections\/honeycomb-vertical",
+            "step_heading": "Vertical"
+          }
+        }
+      },
+      "block_order": [
+        "ac8b85e7-44ce-4abc-9ca9-025e5b123ee3",
+        "7171219b-956f-47f4-a7e3-eda3563b2044",
+        "bb86c5cb-8c0c-48db-8b51-778ed8e9bbf7",
+        "9b7b242d-9a7a-4682-a06c-6c8852d1a620",
+        "fd1201eb-db24-48aa-9a96-fff984867be2"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Quick features - highlights",
+        "summry": "<p>Shop from widest range of made to measure door and window blinds.<\/p>"
+      }
+    },
+    "05250007-79d8-458f-b5f3-706ca218fb66": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15942692864173__05250007-79d8-458f-b5f3-706ca218fb66-16699518806d17feaa-0": {
+          "type": "subheading",
+          "settings": {
+            "text": ""
+          }
+        },
+        "template--15942692864173__05250007-79d8-458f-b5f3-706ca218fb66-16699518806d17feaa-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Industry Leader On Roman Shades",
+            "size": "h2"
+          }
+        },
+        "template--15942692864173__05250007-79d8-458f-b5f3-706ca218fb66-16699518806d17feaa-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our decades worth of industry experience is reflected through the quality of our roman shades. At Veneta, we’ve always been at the forefront of innovation. As such, our full collection of window coverings are regularly updated to feature additional customisation options, which allows for greater freedom when personalising your order. <br\/><br\/>As an industry leader, our roman blinds are exclusively manufactured using only the highest quality of materials. If you're looking to add layers of practicality and style to your space, you can be certain that Veneta will provide premium blinds that won’t disappoint. With our bespoke design services, it’s never been easier to bring the roman blinds of your dreams to life. <\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15942692864173__05250007-79d8-458f-b5f3-706ca218fb66-16699518806d17feaa-0",
+        "template--15942692864173__05250007-79d8-458f-b5f3-706ca218fb66-16699518806d17feaa-1",
+        "template--15942692864173__05250007-79d8-458f-b5f3-706ca218fb66-16699518806d17feaa-2"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "1661333812b9a5407e": {
+      "type": "cust-testimonials",
+      "blocks": {
+        "16613338112f33a461-0": {
+          "type": "testimonial",
+          "settings": {
+            "featuedImg": "shopify:\/\/shop_images\/dsc3263.jpg",
+            "authheading": "<p><strong>HIGHLY recommended<\/strong><\/p>",
+            "authsubheading": "<p><strong>Can't wait to get more Veneta !!!<\/strong><\/p>",
+            "authdesc": "<p>\"Excellent across the journey, really helpful in design and selection for a rather unique need, a great result and really helped me avoid a rookie mistake. We have lots more blinds needed in our new home and can't wait to get Veneta on the case!! HIGHLY recommended.\"<\/p>",
+            "authImg": "shopify:\/\/shop_images\/veneta-testimonial-_7.png",
+            "authName": "Maree F.",
+            "authtimecontent": "6 days ago",
+            "reviewsStart": 100,
+            "show_ratings": true
+          }
+        },
+        "16613338112f33a461-1": {
+          "type": "testimonial",
+          "settings": {
+            "featuedImg": "shopify:\/\/shop_images\/dsc3096.jpg",
+            "authheading": "<p>They back their blinds<br\/><\/p>",
+            "authsubheading": "<p><strong>High quality and great price for such a solid product<\/strong><\/p>",
+            "authdesc": "<p>\"I have ordered blinds from Veneta on three occasions, including Roman and Venetian blinds. I have received excellent customer service each time, quick delivery and a high quality made-to-measure product at a great price.\"<\/p>",
+            "authImg": "shopify:\/\/shop_images\/veneta-testimonial-_5.png",
+            "authName": "Maguerite P.",
+            "authtimecontent": "14 day ago",
+            "reviewsStart": 100,
+            "show_ratings": true
+          }
+        }
+      },
+      "block_order": [
+        "16613338112f33a461-0",
+        "16613338112f33a461-1"
+      ],
+      "settings": {
+        "ContainerWidth": "1148px",
+        "title": "",
+        "summry": "",
+        "secBgColor": "",
+        "testimonial_bg": "",
+        "backgroundPositionDesk": "bottom right",
+        "backgroundPositionMob": "bottom right",
+        "testimonial_icon1": "shopify:\/\/shop_images\/Satisfaction_guarantee.svg",
+        "icon_link1": "shopify:\/\/pages\/100-satisfaction-guarantee",
+        "testimonial_icon_title1": "<p>100% Satisfaction Guarantee<\/p>",
+        "testimonial_icon2": "shopify:\/\/shop_images\/Free_samples.svg",
+        "icon_link2": "shopify:\/\/collections\/colour-samples",
+        "testimonial_icon_title2": "<p><strong>20 Free Samples<\/strong><\/p>",
+        "testimonial_icon3": "shopify:\/\/shop_images\/Video_consult.svg",
+        "icon_link3": "shopify:\/\/pages\/book-consultation",
+        "testimonial_icon_title3": "<p><strong>Free Video Consult<\/strong><\/p>",
+        "autoplay": true,
+        "autoplay_length": 5,
+        "pTopDesk": 60,
+        "pBotDesk": 60,
+        "pTopMob": 50,
+        "pBotMob": 50
+      }
+    },
+    "2e0f42c3-9575-447d-99ca-7e3827ac0315": {
+      "type": "custom-html",
+      "settings": {
+        "custom_html": "<div class=\"section-header\">\n  <h2 class=\"h2\">Roman Blind Reviews<\/h2>\n<\/div>\n<div class=\"okeReviews-widget-holder\" data-oke-reviews-widget=\"\" data-oke-reviews-collection-id=\"98cabe08-dd68-43dc-9b24-e78fbc2d1f84\"><\/div>"
+      }
+    },
+    "a1ad79f6-fb12-4906-acd1-6b542de135f9": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15942692864173__a1ad79f6-fb12-4906-acd1-6b542de135f9-16699518806d17feaa-0": {
+          "type": "subheading",
+          "settings": {
+            "text": ""
+          }
+        },
+        "template--15942692864173__a1ad79f6-fb12-4906-acd1-6b542de135f9-16699518806d17feaa-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Roman Blinds Online",
+            "size": "h2"
+          }
+        },
+        "template--15942692864173__a1ad79f6-fb12-4906-acd1-6b542de135f9-16699518806d17feaa-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>If you’re searching for premium roman blinds then you’ve come to the right place. There’s no need to visit a physical retailer! At Veneta, we offer a hassle-free shopping experience when ordering roman blinds online. Our intuitive website allows you to personalise your order from the comfort of your own home. This way, you can be certain that your window coverings will arrive manufactured according to your exact specifications. <br\/><br\/>Additionally, your roman shades are produced and dispatched directly from the factory. This online approach doesn’t require expensive showrooms or unnecessary middlemen, which allows us to pass savings on to you. We believe that a great online shopping experience and an even greater customer support team, makes our window treatments stand out amongst the rest.<\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15942692864173__a1ad79f6-fb12-4906-acd1-6b542de135f9-16699518806d17feaa-0",
+        "template--15942692864173__a1ad79f6-fb12-4906-acd1-6b542de135f9-16699518806d17feaa-1",
+        "template--15942692864173__a1ad79f6-fb12-4906-acd1-6b542de135f9-16699518806d17feaa-2"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": true
+      }
+    },
+    "16613191338b0f7662": {
+      "type": "new-image-with-text-slideshow",
+      "settings": {
+        "title": "Some Ideas &amp; Inspiration",
+        "summry": "<p>Explore some commonly asked questions and find inspiration for your home window furnishings. Veneta products offer full customization options for you so you can design it exactly how you would like it to be, the choice is yours. <\/p><p>If you would like some help or ideas with a tricky window, our product<br\/>specialists are available by phone or video consultation to assist you and<br\/>provide some inspirational options for your home.<\/p>",
+        "image": "shopify:\/\/shop_images\/roman-blinds-veneta-interior-lounge_1080x_4dae313a-32d0-4e5b-9cd7-23e729cde831.webp",
+        "testimonial_bg": "#f0f0f0",
+        "heading": "Roman Blinds",
+        "sub_heading": "",
+        "content": "Custom-made Roman blinds fit perfectly within your window reveal, or mount them over the architrave. They add comfort and elegance to any room.",
+        "button_type": "btn--primary",
+        "button_text": "Design your roman blind",
+        "button_link": "shopify:\/\/collections\/roman-blinds",
+        "mobile_height": "mobile-height-350",
+        "desktop_height": "desktop-height-650",
+        "desktop_image_width": "large",
+        "layout": "text_first",
+        "content_position": "text-left",
+        "full_width": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "8f1eb3a1-e2cd-445e-9b48-369bdfb8823a": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15942692864173__8f1eb3a1-e2cd-445e-9b48-369bdfb8823a-16699518806d17feaa-0": {
+          "type": "subheading",
+          "settings": {
+            "text": ""
+          }
+        },
+        "template--15942692864173__8f1eb3a1-e2cd-445e-9b48-369bdfb8823a-16699518806d17feaa-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Premium Custom Roman Shades To Last A Lifetime",
+            "size": "h2"
+          }
+        },
+        "template--15942692864173__8f1eb3a1-e2cd-445e-9b48-369bdfb8823a-16699518806d17feaa-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At Veneta, our collection of made to measure roman blinds come in a wide range of colours, from black, to white, and just about every shade in between. With 40+ colours available, you’ll be sure to find a style that ticks all of your boxes. For a more comprehensive look at our options, please see our <a href=\"https:\/\/venetablinds.com.au\/collections\/colour-samples\" title=\"https:\/\/venetablinds.com.au\/collections\/colour-samples\">Colour Samples<\/a> page.<br\/><br\/>Not only do you have control over the cosmetic qualities of your custom roman shades, but you can also choose your desired functionality options too. This includes choosing your preferred drive control, with chained and chainless variations. Furthermore, you can choose your preferred frame fitting, sizing, and more.<br\/><br\/>Our roman shades are available in both blockout and light filtering lining options, making them ideal for any room in your home. So whether you’re looking to refurbish your bedroom, living room, or even kitchen, our interactive website will allow you to create custom roman shades appropriate for just about any space. <\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15942692864173__8f1eb3a1-e2cd-445e-9b48-369bdfb8823a-16699518806d17feaa-0",
+        "template--15942692864173__8f1eb3a1-e2cd-445e-9b48-369bdfb8823a-16699518806d17feaa-1",
+        "template--15942692864173__8f1eb3a1-e2cd-445e-9b48-369bdfb8823a-16699518806d17feaa-2"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "166132132844d089ca": {
+      "type": "new-collection-gallery",
+      "blocks": {
+        "1662115844cdf9e5fe-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/apu_3576.jpg",
+            "title": "Honeycomb Blinds",
+            "button_link": "shopify:\/\/pages\/honeycomb-blinds-collection"
+          }
+        },
+        "d92a99cd-92df-4588-94a0-2b00547ce54a": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/F0657_1c3cc0fc-e2dc-4d83-9a10-55e0cc9de0d6.jpg",
+            "title": "Roller Blinds",
+            "button_link": "shopify:\/\/pages\/roller-blinds-collection"
+          }
+        },
+        "1662115844cdf9e5fe-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/vd_Belt_25.jpg",
+            "title": "Plantation Shutters",
+            "button_link": "shopify:\/\/pages\/plantation-shutters-collection"
+          }
+        },
+        "0449ae6e-5152-415c-8b9a-be9442498ae0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/VenetianBlinds-PVC-other-61.jpg",
+            "title": "Venetian Blinds",
+            "button_link": "shopify:\/\/pages\/venetian-blinds-collection"
+          }
+        },
+        "f1a60cef-4995-48cb-ab1f-4e003b3d6ce4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/romans_1.jpg",
+            "title": "Roman Blinds",
+            "button_link": "shopify:\/\/pages\/roman-blinds-collection"
+          }
+        },
+        "1662115844cdf9e5fe-2": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/image_7.webp",
+            "title": "Wave Sheer",
+            "button_link": "#"
+          }
+        }
+      },
+      "block_order": [
+        "1662115844cdf9e5fe-1",
+        "d92a99cd-92df-4588-94a0-2b00547ce54a",
+        "1662115844cdf9e5fe-0",
+        "0449ae6e-5152-415c-8b9a-be9442498ae0",
+        "f1a60cef-4995-48cb-ab1f-4e003b3d6ce4",
+        "1662115844cdf9e5fe-2"
+      ],
+      "settings": {
+        "heading": "Premium Quality Blinds & Shutters",
+        "description": "<p>Shop safe online like never before in the window coverings industry with<br\/>Veneta. We know our premium quality and we back that up with our 100% Satisfaction Guarantee included on your order.<\/p>",
+        "columns_desktop": 3,
+        "full_width": false,
+        "mobile_swipe": true,
+        "image_ratio": "landscape",
+        "column_spacing": "large",
+        "heading_size": "h4",
+        "overlay_opacity": 70,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "371224b9-a397-4615-9da2-9c96c7b23ba8": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15942692864173__371224b9-a397-4615-9da2-9c96c7b23ba8-16699518806d17feaa-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Saving You Money With Our Easy DIY Measure & Install Approach ",
+            "size": "h2"
+          }
+        },
+        "template--15942692864173__371224b9-a397-4615-9da2-9c96c7b23ba8-16699518806d17feaa-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>One of the benefits of ordering roman blinds online with us is that we swiftly deliver your blinds directly from the factory. Our online approach can save you up to 70% on custom roman blinds! As the industry leader in Australian blinds, we are the more affordable choice compared to other in-home visit, measure and install business models. With Veneta, our DIY approach saves you from paying exorbitant prices on measurement and installation services. Not only do we provide premium quality and savings, our unique, custom and DIY service grants you full control during the design phase. In the comfort of your own home, you’ll be able to choose styles and colours to match the room, and customize your blinds to meet your specific needs. Worried about making a measuring mistake? As part of our 100% Satisfaction Guarantee shop safe as we provide you Measure Insurance for your order.<\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15942692864173__371224b9-a397-4615-9da2-9c96c7b23ba8-16699518806d17feaa-1",
+        "template--15942692864173__371224b9-a397-4615-9da2-9c96c7b23ba8-16699518806d17feaa-2"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "0d9f6beb-8552-44b2-9a80-45ea8dde0d2e": {
+      "type": "rich-text",
+      "blocks": {
+        "template--15942692864173__0d9f6beb-8552-44b2-9a80-45ea8dde0d2e-16699518806d17feaa-1": {
+          "type": "heading",
+          "settings": {
+            "text": "100% Satisfaction Guarantee For All Roman Blinds",
+            "size": "h2"
+          }
+        },
+        "template--15942692864173__0d9f6beb-8552-44b2-9a80-45ea8dde0d2e-16699518806d17feaa-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>What sets us apart? Our <a href=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-guarantee\" title=\"https:\/\/venetablinds.com.au\/pages\/zero-risk-guarantee\"><span style=\"text-decoration:underline\">100% Satisfaction Guarantee<\/span><\/a> is industry leading, and not offered anywhere other than Veneta. Unlike other providers, this includes a free and comprehensive video or phone consultation that guides you through the easy measurement process, unbeatable 8 year warranty, and much more.<\/p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "template--15942692864173__0d9f6beb-8552-44b2-9a80-45ea8dde0d2e-16699518806d17feaa-1",
+        "template--15942692864173__0d9f6beb-8552-44b2-9a80-45ea8dde0d2e-16699518806d17feaa-2"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "1661315249fbd75939": {
+      "type": "new-text-with-icons",
+      "blocks": {
+        "166131524913af15ea-0": {
+          "type": "icon",
+          "settings": {
+            "icon": "none",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" version=\"1.1\" id=\"Laag_1\" x=\"0px\" y=\"0px\" viewbox=\"0 0 65.2 60.8\" style=\"enable-background:new 0 0 65.2 60.8;\" xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\" xml:space=\"preserve\">\n<style type=\"text\/css\">\n\t.st0{fill:#3C3C3B;}\n<\/style>\n<g>\n\t<path class=\"st0\" d=\"M27,21.2c-0.6,0.2-1.2,0.4-1.8,0.6c-2.1,0.9-4,2.2-5.6,3.8c-1.6,1.6-2.9,3.5-3.8,5.6c-0.9,2.2-1.4,4.5-1.4,6.9   c0,2.4,0.5,4.7,1.4,6.9c0.9,2.1,2.2,4,3.8,5.6c1.6,1.6,3.5,2.9,5.6,3.8c2.2,0.9,4.5,1.4,6.9,1.4c2.4,0,4.7-0.5,6.9-1.4   c2.1-0.9,4-2.2,5.6-3.8c1.6-1.6,2.9-3.5,3.8-5.6c0.9-2.2,1.4-4.5,1.4-6.9c0-2.4-0.5-4.7-1.4-6.9c-0.4-1-0.9-1.9-1.5-2.8l-1.1,0.1   l-2.6-0.7L42.8,28c2.5,2.7,4.1,6.2,4.1,10.2c0,8.1-6.6,14.8-14.8,14.8s-14.8-6.6-14.8-14.8c0-7.7,6-14.1,13.5-14.7l-2-1L27,21.2z\"><\/path>\n\t<path class=\"st0\" d=\"M27,33.7c1.2,0,2.2-1,2.2-2.2s-1-2.2-2.2-2.2c-1.2,0-2.2,1-2.2,2.2S25.7,33.7,27,33.7 M27,30.8   c0.4,0,0.7,0.3,0.7,0.7s-0.3,0.7-0.7,0.7s-0.7-0.3-0.7-0.7S26.6,30.8,27,30.8\"><\/path>\n\t<path class=\"st0\" d=\"M37.3,33.7c1.2,0,2.2-1,2.2-2.2s-1-2.2-2.2-2.2c-1.2,0-2.2,1-2.2,2.2S36.1,33.7,37.3,33.7 M37.3,30.8   c0.4,0,0.7,0.3,0.7,0.7s-0.3,0.7-0.7,0.7s-0.7-0.3-0.7-0.7S36.9,30.8,37.3,30.8\"><\/path>\n\t<path class=\"st0\" d=\"M20.3,38.9c0,2.8,1.3,5.6,3.5,7.7c2.3,2.2,5.2,3.4,8.3,3.4s6.1-1.2,8.3-3.4c2.2-2.1,3.5-4.9,3.5-7.7   c0-0.4-0.3-0.7-0.7-0.7H21.1C20.6,38.2,20.3,38.5,20.3,38.9 M42.4,39.6c-0.4,4.8-5.1,8.9-10.3,8.9s-9.9-4.1-10.3-8.9H42.4z\"><\/path>\n\t<path class=\"st0\" d=\"M55.9,13.9c0.4-0.9-0.1-1.9-1-2.3c-0.9-0.4-1.9,0.1-2.3,1c-0.1,0.3-0.1,0.7-0.1,1c-0.2,0.1-0.4,0.1-0.5,0.2   c-2.4,1-4.1,1.7-6.4,1.6c-0.5-2.2-0.8-5-0.8-8.3c0.7-0.2,1.2-0.7,1.5-1.4c0.5-1.2-0.1-2.6-1.4-3.1c-1.2-0.5-2.6,0.1-3.1,1.4   c-0.3,0.7-0.2,1.4,0.2,2c-2.2,2.5-4.3,4.4-6.1,5.6c-1.7-1.5-2.5-3.1-3.6-5.4c-0.1-0.2-0.2-0.3-0.3-0.5c0.3-0.2,0.5-0.5,0.6-0.8   C33,4,32.5,3,31.6,2.6c-0.9-0.4-1.9,0.1-2.3,1c-0.3,0.7-0.1,1.5,0.5,2c-0.1,0.2-0.1,0.3-0.1,0.5c0,3.6-0.6,7.2-1.5,10.4l-0.5,1.5   c-0.2,0.4,0,0-0.2,0.4c-0.7,0-1.5,0.4-1.8,1.1c-0.4,0.9,0.1,1.9,1,2.3l18.8,7.2c0.9,0.4,1.9-0.1,2.3-1c0.3-0.7,0-1.5-0.5-2   c0.1-0.4,0,0,0.1-0.4l0.6-1.4c1.4-3,3.5-6.1,5.8-8.8c0.1-0.1,0.2-0.3,0.3-0.5C54.9,15,55.6,14.6,55.9,13.9L55.9,13.9z M44.5,3.8   c0.6,0.2,0.9,0.9,0.7,1.5C45,5.9,44.3,6.2,43.7,6C43.1,5.7,42.8,5,43,4.4C43.2,3.8,43.9,3.5,44.5,3.8 M31.2,3.7   c0.3,0.1,0.5,0.5,0.3,0.8c-0.1,0.3-0.5,0.5-0.8,0.3c-0.3-0.1-0.5-0.5-0.3-0.8C30.5,3.8,30.9,3.6,31.2,3.7 M46,28l-18.8-7.2   c-0.3-0.1-0.5-0.5-0.3-0.8c0.1-0.3,0.5-0.5,0.8-0.3l18.8,7.2c0.3,0.1,0.5,0.5,0.3,0.8C46.7,28,46.3,28.1,46,28 M30.4,17.4   c0.7-2.2,1.1-4.5,1.4-6.9c0.8,1.3,1.8,2.5,3.3,3.6c0.4,0.3,0.9,0.3,1.3,0.1c1.9-1.2,3.9-2.9,6-5.1c0.1,3.1,0.4,5.7,1.1,7.8   c0.1,0.5,0.5,0.8,1,0.9c1.9,0.2,3.4,0,4.9-0.5c-1.4,2-2.6,4-3.6,6.1l-0.6,1.4c-0.1,0.4,0,0-0.1,0.3l0,0l-15.4-5.9   c0.2-0.4,0,0.1,0.2-0.3L30.4,17.4z M54,13.8c-0.3-0.1-0.5-0.5-0.3-0.8c0.1-0.3,0.5-0.5,0.8-0.3c0.3,0.1,0.5,0.5,0.3,0.8   C54.7,13.7,54.3,13.9,54,13.8\"><\/path>\n\t<path class=\"st0\" d=\"M37.3,19.3c-0.1,0.3-0.5,0.5-0.8,0.3c-0.3-0.1-0.5-0.5-0.3-0.8c0.1-0.3,0.5-0.5,0.8-0.3S37.4,19,37.3,19.3\"><\/path>\n\t<path class=\"st0\" d=\"M40.6,20.6c-0.1,0.3-0.5,0.5-0.8,0.3c-0.3-0.1-0.5-0.5-0.3-0.8c0.1-0.3,0.5-0.5,0.8-0.3S40.7,20.3,40.6,20.6\"><\/path>\n\t<path class=\"st0\" d=\"M43.9,21.8c-0.1,0.3-0.5,0.5-0.8,0.3c-0.3-0.1-0.5-0.5-0.3-0.8c0.1-0.3,0.5-0.5,0.8-0.3   C43.9,21.2,44.1,21.5,43.9,21.8\"><\/path>\n\t<path class=\"st0\" d=\"M34,18c-0.1,0.3-0.5,0.5-0.8,0.3c-0.3-0.1-0.5-0.5-0.3-0.8c0.1-0.3,0.5-0.5,0.8-0.3C33.9,17.4,34.1,17.7,34,18   \"><\/path>\n\t<path class=\"st0\" d=\"M39.9,15.8c-0.6-0.2-1.3,0.1-1.5,0.7c-0.2,0.6,0.1,1.3,0.7,1.5c0.6,0.2,1.3-0.1,1.5-0.7   C40.8,16.8,40.5,16.1,39.9,15.8\"><\/path>\n<\/g>\n<\/svg>",
+            "heading": "100% Satisfaction Guarantee",
+            "text": "",
+            "block_link": "shopify:\/\/pages\/100-satisfaction-guarantee"
+          }
+        },
+        "166131524913af15ea-1": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" version=\"1.1\" id=\"Laag_1\" x=\"0px\" y=\"0px\" viewbox=\"0 0 65.2 60.8\" style=\"enable-background:new 0 0 65.2 60.8;\" xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\" xml:space=\"preserve\">\n<style type=\"text\/css\">\n\t.st0{fill:#3C3C3B;}\n<\/style>\n<g>\n\t<path class=\"st0\" d=\"M37.9,20.6c-1.6,0-3,1.3-3,3c0,1.6,1.3,3,3,3c1.6,0,3-1.3,3-3C40.8,21.9,39.5,20.6,37.9,20.6 M37.9,25   c-0.8,0-1.5-0.7-1.5-1.5c0-0.8,0.7-1.5,1.5-1.5s1.5,0.7,1.5,1.5C39.4,24.3,38.7,25,37.9,25\"><\/path>\n\t<path class=\"st0\" d=\"M51,31.2l-4.8-6.4l-0.9-3c0-0.1-0.1-0.1-0.1-0.2v-2.5c0-1.6-1.3-3-3-3H18.7c-1.6,0-3,1.3-3,3v8.9   c0,1.6,1.3,3,3,3h0.5l2.5,8.3c0.1,0.3,0.4,0.5,0.7,0.5c0.1,0,0.1,0,0.2,0l4.3-1.3l5.2,6.9c0.1,0.2,0.4,0.3,0.6,0.3   c0.2,0,0.3,0,0.4-0.2l17.7-13.3C51.2,32,51.3,31.5,51,31.2 M18.7,19.1h23.6v8.9H18.7V19.1z M20.8,30.9h21.6c1.6,0,3-1.3,3-3v-1.2   l1.3,4.4l-23.7,7L20.8,30.9z M32.9,43.9L28.4,38l19.2-5.7c0.2-0.1,0.3-0.2,0.4-0.4c0.1-0.2,0.1-0.4,0.1-0.6l-0.8-2.5l2,2.6   L32.9,43.9z\"><\/path>\n<\/g>\n<\/svg>",
+            "heading": "20 Free Samples",
+            "text": "",
+            "block_link": "shopify:\/\/collections\/colour-samples"
+          }
+        },
+        "166131524913af15ea-2": {
+          "type": "icon",
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" version=\"1.1\" id=\"Laag_1\" x=\"0px\" y=\"0px\" viewbox=\"0 0 65.2 60.8\" style=\"enable-background:new 0 0 65.2 60.8;\" xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\" xml:space=\"preserve\">\n<style type=\"text\/css\">\n\t.st0{fill:#3C3C3B;}\n<\/style>\n<path class=\"st0\" d=\"M49.1,23.4c-0.4-0.2-0.8-0.2-1.2,0l-6.3,4.1v-3.2c0-1.9-1.5-3.4-3.4-3.4H20.7c-1.9,0-3.4,1.5-3.4,3.4v13.1  c0,1.9,1.5,3.4,3.4,3.4h17.6c1.9,0,3.4-1.5,3.4-3.4v-3.2l6.3,4.1c0.2,0.1,0.4,0.2,0.6,0.2c0.2,0,0.4,0,0.5-0.1  c0.4-0.2,0.6-0.6,0.6-1V24.4C49.7,24,49.5,23.6,49.1,23.4z M39,37.4c0,0.4-0.3,0.7-0.7,0.7H20.7c-0.4,0-0.7-0.3-0.7-0.7V24.4  c0-0.4,0.3-0.7,0.7-0.7h17.6c0.4,0,0.7,0.3,0.7,0.7V37.4z M47.4,35.2l-5.7-3.8v-1.2l5.7-3.8V35.2z\"><\/path>\n<\/svg>",
+            "heading": "Free Video Consult",
+            "text": "",
+            "block_link": "shopify:\/\/pages\/book-consultation"
+          }
+        },
+        "2069abba-afd3-45be-b3db-8a0dbc0282b5": {
+          "type": "icon",
+          "disabled": true,
+          "settings": {
+            "icon": "ruler",
+            "svg_image": "<svg width=\"80\" height=\"80\" viewbox=\"0 0 80 80\" fill=\"none\" xmlns=\"http:\/\/www.w3.org\/2000\/svg\">\n<rect x=\"21\" y=\"49\" width=\"39.617\" height=\"12.9186\" rx=\"3\" transform=\"rotate(-45 21 49)\" stroke=\"#343133\" stroke-width=\"2\"><\/rect>\n<path d=\"M24.9584 45.0416L29.8303 49.9135M29.8303 40.1697L34.7023 45.0416M34.7023 35.2978L39.5742 40.1697M39.5742 30.4259L44.4461 35.2978M44.4461 25.554L49.318 30.4259M27.3944 42.6057L30.4393 45.6506M32.2663 37.7338L35.3112 40.7787M37.1382 32.8619L40.1831 35.9068M42.0101 27.9899L45.0551 31.0349\" stroke=\"#343133\"><\/path>\n<\/svg>",
+            "heading": "Free Measure Insurance",
+            "text": "",
+            "block_link": "shopify:\/\/pages\/veneta-measure-insurance"
+          }
+        }
+      },
+      "block_order": [
+        "166131524913af15ea-0",
+        "166131524913af15ea-1",
+        "166131524913af15ea-2",
+        "2069abba-afd3-45be-b3db-8a0dbc0282b5"
+      ],
+      "settings": {
+        "class_name": "",
+        "heading": "",
+        "description": "",
+        "text_alignment": "center",
+        "icon_position": "top",
+        "icon_size": "large",
+        "heading_size": "large",
+        "mobile_swipe": true,
+        "color_bg": "#f0f0f0",
+        "color_heading": "#103a3a",
+        "color_text": "#103a3a",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    },
+    "how-to-install-faq-section": {
+      "type": "how-to-install-faq-section",
+      "blocks": {
+        "97e236c1-7fd3-42cc-924f-4da3a8cf457c": {
+          "type": "faq-accordion",
+          "settings": {
+            "faq_questions": "<p>Do Roman blinds block out light?<\/p>",
+            "faq_answers": "<p>Their ability to block out light is dependent on the type of material you choose when designing your order. We offer roman blinds available in blockout and light filter lining options. Blockout fabrics are more effective at restricting exterior lighting from entering your space. <\/p><p>This is helpful in rooms where you may wish to have greater control over lighting, such as the bedroom. Our light filter options are made from a more transparent material, which still allows for some exterior lighting to enter the room, when completely lowered. This is a great choice for rooms that generally benefit from greater illumination, such as the living room.<\/p>"
+          }
+        },
+        "f5904ba7-3c19-4449-9a05-68924304ef69": {
+          "type": "faq-accordion",
+          "settings": {
+            "faq_questions": "<p>How to choose roman shades?<\/p>",
+            "faq_answers": "<p>There are plenty of considerations to keep in mind when choosing your roman shades. Being that our entire collection of blinds and shutters are made to measure, sizing is one of the most important aspects to keep in mind when designing your order. <br\/><br\/>There are also a number of tweaks you can make to tailor the functionality of your shades to your preferences. For example, you can opt for a chainless or chained mechanism to operate your blinds. Chainless options are particularly useful for spaces that are regularly occupied by younger children. Additionally, you can choose from a range of styles that best complements your space. Make sure to be mindful of these factors while designing and ordering your roman blinds online. <\/p>"
+          }
+        },
+        "2ab106cb-634d-4fef-891e-886d8486de99": {
+          "type": "faq-accordion",
+          "settings": {
+            "faq_questions": "<p>Are roman shades suitable for the kitchen?<\/p>",
+            "faq_answers": "<p>Although you may be tempted to include roman blinds in your kitchen space, you might want to consider a substitute. This is because the fabric used in these blinds typically do not respond well to moisture, which makes them a little more difficult to clean and maintain when compared to alternative window treatments. As such, it can be an issue in a kitchen, where you are regularly preparing food. A great alternative which is best suited to damp environments would be our <a href=\"https:\/\/venetablinds.com.au\/products\/pvc-venetian-blinds\" title=\"https:\/\/venetablinds.com.au\/products\/pvc-venetian-blinds\">PVC Venetian Blinds<\/a>. <\/p>"
+          }
+        },
+        "1e5646bb-f477-4dfe-99a2-20a02c654f8a": {
+          "type": "faq-accordion",
+          "settings": {
+            "faq_questions": "<p>How wide can roman blinds be?<\/p>",
+            "faq_answers": "<p>The maximum width of your roman blinds is dependent on the functionality options you choose to include during the design phase. Our chained variation can reach 3048mm in width, whereas our cordless options can reach 2438mm in width.<\/p>"
+          }
+        },
+        "1075c735-6a6f-4b27-8814-a9423e99d8f0": {
+          "type": "faq-accordion",
+          "settings": {
+            "faq_questions": "<p>How to mount roman blinds?<\/p>",
+            "faq_answers": "<p>How you go about mounting your roman shades varies upon the type of frame you choose when designing your order. At Veneta, we offer two different types of frames for our blinds and shutters. There’s our Reveal Fit, which sits in the reveal of your window; this refers to the section of your frame adjacent to the window. In this instance, you will need to mount your roman blinds to a bracket that has been installed to your window’s reveal. <br\/><br\/>Our Face Fit frames are generally installed on the architrave of your window (the open face of your window frame). These frames are typically used when the reveal of your window lacks sufficient depth to mount your blinds. In this instance, you would mount your roman shades to a bracket installed on your window’s architrave. If you’re looking for further instructions, please see our <a href=\"https:\/\/venetablinds.com.au\/pages\/how-to-install-your-blinds\" title=\"https:\/\/venetablinds.com.au\/pages\/how-to-install-your-blinds\">Installation Guides<\/a> for more comprehensive tips pertaining to your specific order. <\/p>"
+          }
+        },
+        "f97e7dbe-df38-427e-bbb1-07e88c5064d1": {
+          "type": "faq-accordion",
+          "settings": {
+            "faq_questions": "<p>How to clean roman blinds?<\/p>",
+            "faq_answers": "<p>Roman blinds are a popular window treatment option due to their striking aesthetic qualities, though they have a reputation for being tricky to clean. With these simple tips however, you’ll have few difficulties maintaining your custom made roman blinds. <br\/><br\/>First, it's important to vacuum regularly to remove dust and dirt. You can use the upholstery attachment on your vacuum cleaner or a soft-bristled brush. If your roman blinds become stained, it is advisable to remove the stain as soon as possible to avoid permanent damage. Using household stain removers should remedy the situation. For tough stains, you can also bring your roman blinds to a dry cleaning service.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "97e236c1-7fd3-42cc-924f-4da3a8cf457c",
+        "f5904ba7-3c19-4449-9a05-68924304ef69",
+        "2ab106cb-634d-4fef-891e-886d8486de99",
+        "1e5646bb-f477-4dfe-99a2-20a02c654f8a",
+        "1075c735-6a6f-4b27-8814-a9423e99d8f0",
+        "f97e7dbe-df38-427e-bbb1-07e88c5064d1"
+      ],
+      "settings": {
+        "main_title": "Have any questions?",
+        "sub_title": "We're here to guide you to our products"
+      }
+    }
+  },
+  "order": [
+    "16479477632637c9a7",
+    "166149921468298dde",
+    "505d1f61-35d3-488a-9813-7b0575d91968",
+    "1662956335f12722b3",
+    "166151115714eb06e2",
+    "16618585308f993a3c",
+    "166150486279beafd1",
+    "05250007-79d8-458f-b5f3-706ca218fb66",
+    "1661333812b9a5407e",
+    "2e0f42c3-9575-447d-99ca-7e3827ac0315",
+    "a1ad79f6-fb12-4906-acd1-6b542de135f9",
+    "16613191338b0f7662",
+    "8f1eb3a1-e2cd-445e-9b48-369bdfb8823a",
+    "166132132844d089ca",
+    "371224b9-a397-4615-9da2-9c96c7b23ba8",
+    "0d9f6beb-8552-44b2-9a80-45ea8dde0d2e",
+    "1661315249fbd75939",
+    "how-to-install-faq-section"
+  ]
+}

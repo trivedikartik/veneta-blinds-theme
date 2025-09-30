@@ -1,0 +1,89 @@
+{% assign _url = collection.url | handleize %}
+{% unless _url contains 'shutter' %}
+{% assign measureInsurance = all_products['measure-insurance'] %}
+{% endunless %}
+
+{% assign wallPlugPowerSupply = all_products['240-volt-wall-plug-power-supply'] %}
+{% assign batteryPackPowerSupply = all_products['aa-battery-pack-power-supply'] %}
+{% assign remoteControl = all_products['15-channel-remote-control'] %}
+{% assign wifiHub = all_products['wifi-hub'] %}
+{% assign smartRelease = all_products['smart-release'] %}
+{% assign fascia = all_products['fascia'] %}
+
+{% if _url contains 'shutter' %}
+{% assign colourSamples = all_products['colour-sample-shutters'] %}
+{% endif %}
+{% if _url contains 'venetian' %}
+{% assign colourSamples = all_products['colour-sample-venetians'] %}
+{% endif %}
+
+
+{% if _url contains 'honeycomb' %}
+{% assign colourSamples = all_products['colour-sample-honeycomb'] %}
+{% assign lightGuards = all_products['light-guard-honeycomb'] %}
+{% assign extensionPole = all_products['1524mm-extension-pole-honeycomb'] %}
+{% assign extensionPoles = all_products['915mm-extension-pole-honeycomb'] %}
+{% assign honeycombVerticalCentreOpeningSurcharge = all_products['honeycomb-vertical-center-opening-surcharge'] %}
+{% elsif _url contains 'roman' %}
+{% assign colourSamples = all_products['colour-sample-roman-blinds'] %}
+{% assign stainlessSteelChain = all_products['stainless-steel-chain'] %} 
+{% assign extensionPole = all_products['1524mm-extension-pole-roman-blind'] %}
+{% else %}
+{% assign lightGuards = all_products['light-guard'] %}
+{% assign extensionPole = all_products['1524mm-extension-pole'] %}
+{% endif %}
+{% assign venetianValance = all_products['venetian-valance'] %}
+
+{% if _url contains 'roller' %}
+{% assign colourSamples = all_products['colour-sample-roller-blinds'] %}
+{% assign stainlessSteelChain = all_products['stainless-steel-chain-roller-blinds'] %} 
+{% assign dayNightBrackets = all_products['roller-blind-day-night-bracket'] %}
+{% endif %}
+
+{% if _url contains 'essentials' %}
+{% assign colourSamples = all_products['colour-sample-essential-roller-blinds'] %} 
+{% endif %}
+
+{% if _url contains 'curtain' %}
+{% assign colourSamples = all_products['colour-sample-curtains'] %}
+{% assign ceilingMountPleatedCurtainRail = all_products['ceiling-mount-track-for-single-and-double-pleat-curtains'] %}
+{% assign faceMountPleatedCurtainRail = all_products['face-mount-track-for-single-and-double-pleat-curtains'] %}
+{% assign ceilingMountWaveFoldCurtainRail = all_products['ceiling-mount-track-for-wave-fold-curtains'] %}
+{% assign faceMountWaveFoldCurtainRail = all_products['face-mount-track-for-wave-fold-curtains'] %}
+
+{% assign ceilingMountPleatedCurtainDoubleRail = all_products['ceiling-mount-double-track-for-single-and-double-pleat-curtains'] %}
+{% assign faceMountPleatedCurtainDoubleRail = all_products['face-mount-double-track-for-single-and-double-pleat-curtains'] %}
+{% assign ceilingMountWaveFoldCurtainDoubleRail = all_products['ceiling-mount-double-track-for-wave-fold-curtains'] %}
+{% assign faceMountWaveFoldCurtainDoubleRail = all_products['face-mount-double-track-for-wave-fold-curtains'] %}
+{% endif %}
+
+{% comment %} Addon products are within arrays in case there are multiple of the same type {% endcomment %}
+<script>
+window.measureInsurance = [{% render 'react-data-product', product: measureInsurance %}];
+window.powerSupply = [{% render 'react-data-product', product: wallPlugPowerSupply %},{% render 'react-data-product', product: batteryPackPowerSupply %}];
+window.remoteControl = [{% render 'react-data-product', product: remoteControl %}];
+{% if _url contains 'honeycomb' %}
+window.extensionPole = [{% render 'react-data-product', product: extensionPole %},{% render 'react-data-product', product: extensionPoles %}];
+{% else %}
+window.extensionPole = [{% render 'react-data-product', product: extensionPole %}];
+{% endif %} 
+window.wifiHub = [{% render 'react-data-product', product: wifiHub %}];
+window.smartRelease = [{% render 'react-data-product', product: smartRelease %}];
+window.fascia = [{% render 'react-data-product', product: fascia %}];
+window.dayNightBrackets = [{% render 'react-data-product', product: dayNightBrackets %}];
+window.lightGuards = [{% render 'react-data-product', product: lightGuards %}];
+window.venetianValance = [{% render 'react-data-product', product: venetianValance %}];
+window.stainlessSteelChain = [{% render 'react-data-product', product: stainlessSteelChain %}];
+window.ceilingMountPleatedCurtainRail = [{% render 'react-data-product', product: ceilingMountPleatedCurtainRail %}];
+window.faceMountPleatedCurtainRail = [{% render 'react-data-product', product: faceMountPleatedCurtainRail %}];
+window.ceilingMountWaveFoldCurtainRail = [{% render 'react-data-product', product: ceilingMountWaveFoldCurtainRail %}];
+window.faceMountWaveFoldCurtainRail = [{% render 'react-data-product', product: faceMountWaveFoldCurtainRail %}];
+
+window.ceilingMountPleatedCurtainDoubleRail = [{% render 'react-data-product', product: ceilingMountPleatedCurtainDoubleRail %}];
+window.faceMountPleatedCurtainDoubleRail = [{% render 'react-data-product', product: faceMountPleatedCurtainDoubleRail %}];
+window.ceilingMountWaveFoldCurtainDoubleRail = [{% render 'react-data-product', product: ceilingMountWaveFoldCurtainDoubleRail %}];
+window.faceMountWaveFoldCurtainDoubleRail = [{% render 'react-data-product', product: faceMountWaveFoldCurtainDoubleRail %}];
+
+window.honeycombVerticalCentreOpeningSurcharge = [{% render 'react-data-product', product: honeycombVerticalCentreOpeningSurcharge %}];
+window.colourSamples = [{% render 'react-data-product', product: colourSamples %}];
+</script>

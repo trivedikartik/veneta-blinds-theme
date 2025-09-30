@@ -1,0 +1,77 @@
+{% if section.blocks.size > 0 %}
+  <section class="why-so-great-section-wrapper">
+      <div class="why-so-great-wrapper container">
+          {% if section.settings.title != blank or section.settings.description != blank %}
+            <div class="section-header">
+              	{% if section.settings.title != blank %}
+              		<h2 class="h2">{{ section.settings.title }}</h2>
+            		{% endif %}
+            		{% if section.settings.description != blank %}
+              		<div class="rte">
+              			{{ section.settings.description }}
+              		</div>
+            	{% endif %}
+            </div>
+            {% endif %}
+
+          <div class="block-detail-wrapper">
+          {% for block in section.blocks %}
+              <div class="honycomb-block-data">
+                <div class="section-content-title-wrapper">
+                  {% if block.settings.block_title != blank %}
+                      <div class="section-header">
+                          <h2 class="h2">{{ block.settings.block_title }}</h2>
+                      </div>
+                  {% if block.settings.block_desc != blank %}
+                          <div class="honeycomb-block-description rte">
+                              {{ block.settings.block_desc }}
+                          </div>
+                  {% endif %}
+                  {% endif %}
+                </div>
+              </div>
+          {% endfor %}
+          </div>
+      </div>
+  </section>
+{% endif %}
+{% schema %}
+{
+    "name": "Multiple Blocks",
+    "settings":[
+      {
+        "type":"text",
+        "id":"title",
+        "label":"Heading"
+      },
+      {
+        "type":"text",
+        "id":"description",
+        "label":"Description"
+      }
+    ],
+    "blocks": [
+      {
+        "type":"content",
+        "name":"content",
+        "settings":[
+          {
+            "type":"text",
+            "id":"block_title",
+            "label":"Block Heading"
+          },
+          {
+            "type":"text",
+            "id":"block_desc",
+            "label":"Block Content"
+          }
+        ]
+      }
+    ],
+    "presets":[
+      {
+        "name":"Multiple Blocks"
+      }
+    ]
+}
+{% endschema %}

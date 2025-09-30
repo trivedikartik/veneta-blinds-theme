@@ -1,0 +1,73 @@
+/*------------------------------------------------------------------
+Compass Mixins
+*/
+/*------------------------------------------------------------------
+Variables
+*/
+/*------------------------------------------------------------------
+Utilities
+*/
+.blog-header {
+  text-align: center;
+}
+.blog-header__inner {
+  padding: 40px 0 0;
+}
+.blog-header__inner h1 {
+  margin-bottom: 0;
+  line-height: 1; 
+}
+.blog-header-section .row .columns {
+  padding: 0;
+}
+.blog-header__date {
+  display: block;
+  margin: 10px 0 0 0;
+  opacity: 0.6;
+  font-weight: 400; 
+}
+.blog-header__tags {
+  margin-bottom: 50px; 
+}
+.blog-header__tags .select {
+  display: inline-flex;
+  margin-bottom: 0; 
+}
+.blog-header__tags .select:after {
+  display: none; 
+}
+.blog-header__tags .select:before {
+  content: "";
+  position: absolute;
+  right: 12px;
+  top: 42%;
+  transform: rotate(314deg) translateY(-50%);
+  width: 10px;
+  height: 10px;
+  z-index: 1;
+  border-left: 2px solid var(--bs-bg);
+  border-bottom: 2px solid var(--bs-bg);
+  border-radius: 1px;
+  pointer-events: none;
+}
+.blog-header__tags select {
+  min-width: 232px;
+  background: var(--bs-p-btn-bg);
+  color: var(--bs-p-btn-text);
+  font-size: var(--bs-sm-font-size);
+  padding: 14px 12px;
+  font-weight: var(--weight-semibold);
+  letter-spacing: 1px;
+  border-radius: var(--bs-small-radius);
+  border: 0;
+  line-height: inherit;
+  height: auto; 
+}
+@media (min-width: 768px) {
+  .blog-header__inner {
+    padding: 80px 0 0;
+  }
+  .blog-header__tags {
+    margin-bottom: 64px; 
+  }
+}

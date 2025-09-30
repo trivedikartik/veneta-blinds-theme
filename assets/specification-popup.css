@@ -1,0 +1,78 @@
+.popup-overlay {
+    /*Hides pop-up when there is no "active" class*/
+    visibility: hidden;
+    position: absolute;
+    background: #ffffff;
+    border: 3px solid #666666;
+  }
+  
+  .popup-overlay.active {
+    /*displays pop-up when "active" class is present*/
+    visibility: visible;
+    text-align: center;
+  }
+  
+  .popup-content {
+    /*Hides pop-up content when there is no "active" class */
+    visibility: hidden;
+  }
+  
+  .popup-content.active {
+    /*Shows pop-up content when "active" class is present */
+    visibility: visible;
+  }
+  
+  .popup-content .close {
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    cursor: pointer;
+  }
+  .collection-page-extra-buttons .popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 0;
+    z-index: 60;
+    overflow: auto;
+    height: 100%;
+}
+.collection-page-extra-buttons .popup-overlay.active:before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    background: #0b0b0b;
+    opacity: .8;
+    z-index: 0;
+}
+.collection-page-extra-buttons .popup-content {
+    max-width: 760px;
+    position: relative;
+    z-index: 66;
+    margin: 45px auto 0;
+    background: #fff;
+    border-radius: var(--bs-medium-radius);
+    padding: 30px 16px;
+}
+.collection-page-extra-buttons .specification-popup ul {
+    list-style: none;
+    text-align: left;
+    margin: 0;
+}
+.collection-page-extra-buttons .popup-overlay .close {
+    position: absolute;
+    right: 0;
+    top: 40px;
+    left: 0;
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: right;
+    z-index: 67;
+    cursor: pointer;
+}

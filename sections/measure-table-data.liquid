@@ -1,0 +1,84 @@
+<div class="measure-table-data-wrapper">
+<div class="container">
+  <div class="small-12 columns">
+      {% if section.settings.title != blank or section.settings.summry != blank %}
+        <div class="section-header" data-cc-animate>
+          {% if section.settings.title != blank %}
+            <h2 class="h2">{{ section.settings.title }}</h2>
+            {% endif %}
+            {% if section.settings.summry != blank %}
+              <div class="rte">{{ section.settings.summry }}</div>
+            {% endif %}
+        </div>
+      {% endif %}
+    <div class="measure-table-wrapper">
+      {% if section.settings.table_title != blank %}
+        <div class="table-title-wrapper">
+            <h2 class="h2">{{ section.settings.table_title }}</h2>
+        </div>  
+      {% endif %}
+      {% if section.settings.table_content1 != blank or section.settings.table_content2 != blank %}
+        <div class="table-content-wrapper">
+          {% if section.settings.table_content1 != blank %}
+            <div class="measure-table-content table1">
+              {{ section.settings.table_content1 }}
+            </div>
+          {% endif %}
+          {% if section.settings.table_content2 != blank %}
+            <div class="measure-table-content table2">
+              {{ section.settings.table_content2 }}
+            </div>
+          {% endif %}
+          {% if section.settings.table_img != blank %}
+            <div class="table_img">
+              <img src="{{ section.settings.table_img | img_url : "master" }}" alt="{{ section.settings.table_img.alt }}">
+            </div>  
+          {% endif %}
+        </div>
+      {% endif %}
+     </div>
+    </div>
+  </div>
+</div>
+{% schema %}
+  {
+    "name": "Measure Table Data",
+    "settings": [
+            {
+              "type": "html",
+              "id": "title",
+              "label": "Main Heading"
+            },
+            {
+              "type": "richtext",
+              "id": "summry",
+              "label": "Add Main Summary"
+            },
+            {
+              "type": "richtext",
+              "id": "table_title",
+              "label": "Table Title"
+            },
+            {
+              "type": "html",
+              "id": "table_content1",
+              "label": "Table1 Content"
+            },
+            {
+              "type": "html",
+              "id": "table_content2",
+              "label": "Table2 Content"
+            },
+            {
+              "type":"image_picker",
+              "id":"table_img",
+              "label":"Image"
+            }
+    ],
+    "presets": [
+      {
+        "name": "Measure Table Data"
+      }
+    ]
+  }
+{% endschema %}

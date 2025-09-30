@@ -1,0 +1,287 @@
+/*------------------------------------------------------------------
+Compass Mixins
+*/
+/*------------------------------------------------------------------
+Variables
+*/
+/*------------------------------------------------------------------
+Utilities
+*/
+.thb-cart-form {
+  padding: 40px 0; 
+}
+.thb-cart-form h4 {
+  margin-bottom: 30px; 
+}
+.template-cart ul.product-details.hide {
+  display: none;
+}
+.cart_link_wrapper .white-btn svg {
+  width: 20px;
+  height: 14px;
+  margin-right: 4px;
+  margin-top: -6px;
+  vertical-align: middle;
+}
+.cart_link_wrapper {
+  margin-top: 5px;
+}
+/* .thb-cart-form.cart-disabled {
+  pointer-events: none; 
+} */
+.cart-items thead th.product-quantity {
+  display: none; 
+}
+.cart-items tbody tr td.product-quantity {
+  display: none; 
+}
+.cart-items tbody tr td.product-subtotal {
+  position: relative; 
+}
+.cart-items tbody tr td.product-subtotal .loading-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+  transform: none;
+  align-items: center;
+  justify-content: flex-end; 
+}
+.cart-items tbody tr td.product-subtotal .loading-overlay svg {
+  width: 24px; 
+}
+.cart-items tbody tr.loading .product-subtotal .price {
+  opacity: 0;
+}
+.cart-items tbody tr.loading .product-subtotal .loading-overlay {
+  display: flex; 
+}
+.cart-collaterals {
+  margin-top: 40px; 
+}
+.cart-collaterals .cart-notes__label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  line-height: 1;
+  letter-spacing: 0.2em;
+  padding: 18px 0; 
+}
+.cart-collaterals .cart-notes textarea {
+  min-height: 120px;
+  margin-bottom: 0; 
+}
+.cart-collaterals table {
+  margin-bottom: 0; 
+}
+.cart-collaterals table th {
+  font-weight: 400; 
+}
+.cart-collaterals table .cart-discount .price {
+  font-size: 0.9375rem; 
+}
+.cart-collaterals table .cart-subtotal {
+  font-size: 1.0625rem; 
+}
+.cart-collaterals table .cart-subtotal .price {
+  font-size: 1.0625rem; 
+}
+.cart-collaterals .additional-checkout-buttons {
+  margin-top: 10px; 
+}
+.cart-empty {
+  max-width: 570px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 40px 0; 
+}
+.cart-empty .button {
+  margin-top: 20px; 
+}
+.cart-policy-text {
+  display: block;
+  font-size: 0.8125rem;
+  margin-top: 20px;
+  opacity: 0.6; 
+}
+.cart-policy-text a {
+  text-decoration: underline;
+  text-underline-offset: 2px; 
+}
+.quantity.cart-update-mobile,
+.cart-remove-mobile {
+  display: inline-flex; 
+}
+.cart-items ul.product-details {
+  list-style: none;
+  margin: 10px 0 0;
+}
+.cart-items .product-cart-item {
+  -webkit-box-align: start;
+  -ms-flex-align: start;
+  align-items: flex-start;
+  max-width: 100%;
+}
+.cart-items .product-cart-item .cart-product-link {
+  font-size: var(--bs-md-font-size);
+  font-weight: var(--weight-bold);
+}
+.product-details__item--property span {
+  font-size: calc(var(--bs-md-font-size) - 2px);
+}
+.cart-items span.product-details__item-label {
+  font-weight: var(--weight-semibold);
+}
+.product-details__item.product-details__item--property.hide {
+  display: none;
+}
+.cart_link_wrapper .button.white {
+  width: 100%;
+  border: 1px solid var(--color-accent);
+  border-radius: var(--bs-pill-radius);
+}
+.cart_link_wrapper .button.white:hover {
+  background-color: var(--bs-p-btn-bg-hover);
+  color: var(--bs-p-btn-text-hover);
+}
+.cart_link_wrapper .button.white svg path {
+  fill: var(--color-accent);
+}
+.cart_link_wrapper .button.white:hover svg path {
+  fill: var(--bs-p-btn-text-hover);
+}
+.cart_link_wrapper .button.white svg {
+  width: 16px;
+  margin-right: 8px;
+  margin-top: 0;
+}
+.cart-attribute__field {
+  margin-top: 8px;
+}
+.cart-attribute__field label {
+  font-size: .9375rem;
+  margin-right: 15px;
+  font-weight: 500;
+  color: var(--bs-text);
+  border-bottom: 1px solid rgba(var(--color-accent-rgb),.3);
+  padding-bottom: 2px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+.cart-attribute__field input {
+  max-width: 240px;
+  width: 100%;
+}
+.proceed-to-checkout .button.btn--primary + .button.btn--primary {
+  margin-top: 10px;
+}
+@media (min-width: 768px) {
+  .thb-cart-form {
+    padding: 70px 0; 
+  }
+  .quantity.cart-update-mobile,
+  .cart-remove-mobile {
+    display: none; 
+  }
+  .cart-items thead th.product-quantity,
+  .cart-items tbody tr td.product-quantity {
+    display: table-cell; 
+    position: relative;  
+  }
+  .cart-empty {
+    padding: 70px 0; 
+  }
+  .cart-drawer .side-panel-footer {
+    padding:0 40px;
+  }
+  .thb-cart-form .quantity+.remove {
+    margin-left: 0;
+    position: absolute;
+    right: 7px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+}
+@media (min-width: 1068px) {
+  .cart-collaterals {
+    padding-left: 40px;
+    margin-top: 0; 
+  }
+  .cart-empty {
+    padding: 100px 0; 
+  }
+}
+/*------------------------------------------------------------------
+Recommendations
+*/
+/*------------------------------------------------------------------
+Compass Mixins
+*/
+/*------------------------------------------------------------------
+Variables
+*/
+/*------------------------------------------------------------------
+Utilities
+*/
+.product-recommendations {
+  border-top: 1px solid var(--color-border);
+  display: none; 
+}
+.product-recommendations.product-recommendations--loaded {
+  display: block; 
+}
+.list-view-item__title p {
+  font-size: 13px;
+}
+.cart__row .list-view-item__title p+p {
+  margin-top: 5px;
+}
+.list-view-item__title p:nth-child(1) {
+  margin-top: 10px;
+}
+.thb-cart-form .cart-collaterals table .cart-subtotal .price {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+}
+@media (min-width: 768px) {
+  .product-recommendations__heading {
+    margin-bottom: 45px; 
+  }
+}
+@media (max-width: 767px) {
+  .product-recommendations.swipe-on-mobile .row {
+    display: grid;
+    grid-gap: 0;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(calc(90vw - 15px), 1fr);
+    overflow-x: auto;
+    grid-template-columns: repeat(auto-fill, minmax(calc(90vw - 15px), 1fr));
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none; 
+  }
+  .product-recommendations.swipe-on-mobile .row::-webkit-scrollbar {
+    display: none; 
+  }
+  .product-recommendations.swipe-on-mobile .row .columns {
+    scroll-snap-align: center;
+    scroll-snap-stop: always; 
+  }
+  .thb-cart-form table.no-borders tbody tr th,
+  .thb-cart-form table.no-borders tbody tr td {
+    padding: 20px 7px 20px 0;
+  }
+  .cart-attribute__field input {
+    max-width: 100%;
+  }
+}
+@media (max-width: 424px) {
+  .template-cart .thb-cart-form .columns {
+    overflow: auto;
+  }
+}

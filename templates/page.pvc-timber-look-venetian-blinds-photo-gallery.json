@@ -1,0 +1,279 @@
+{
+  "sections": {
+    "template-header": {
+      "type": "template-header",
+      "disabled": true,
+      "settings": {
+        "full_width": true,
+        "overlay_opacity": 30,
+        "display_description": true,
+        "hide_page_title": true
+      }
+    },
+    "e0df9f39-4e49-4423-8f24-ad13bdb88535": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Photo_-_1.jpg",
+        "desktop_height": "desktop-height-450",
+        "mobile_height": "mobile-height-400",
+        "content_position": "bottom-left",
+        "text_alignment": "center",
+        "parallax_img": true,
+        "full_width": true,
+        "overlay_opacity": 30,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "1662533332f99e1b53": {
+      "type": "collection-gallery",
+      "blocks": {
+        "1662115844cdf9e5fe-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_001.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "1662115844cdf9e5fe-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_002.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "f1a60cef-4995-48cb-ab1f-4e003b3d6ce4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_003.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "d92a99cd-92df-4588-94a0-2b00547ce54a": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_004.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "1662115844cdf9e5fe-2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_005.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "0449ae6e-5152-415c-8b9a-be9442498ae0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_006.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "f631853e-ea6a-443e-87cb-ce9d9ab12bfe": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_007.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "29495001-a780-459d-9530-25e693bd2e15": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_008.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "5353dd63-c733-4eb2-8ff6-731d40f37ca2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_009.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "752629d2-8643-4791-81af-d99926daf2d9": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_010.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "08b903ea-5224-44db-ad35-2fa6562b75f6": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_011.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "7e54c936-d2bf-4db2-99ef-7f66d832a152": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_012.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "77c952b4-89b6-489d-9a4a-22384f41f992": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_013.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "9c883f33-048e-46f4-985e-72cfa6a87aef": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_014.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "98c7b169-25d6-4f5c-9010-34a4c859df81": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_015.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "2c6cb58c-02ce-4295-9101-ff315efe5062": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_016.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "76186dfb-0092-495c-9675-a558a3038cf3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_017.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "220ed10e-3ca3-4e69-b711-b674320a674d": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_018.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "bafa6158-1d7f-4e18-924e-536d5028b180": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_019.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "dc8674b3-90cd-4271-a45e-99d43bcd72c9": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_020.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "15657dcd-6427-401a-92e3-5bce539fb1d3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_021.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "fbeb6352-9759-4819-946a-cfa83956a3de": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_022.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "0dd7321d-c8bb-4666-bf1e-07238cd11707": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_023.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "2888700a-02b5-45fe-8ad1-6654fef09f61": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_024.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        },
+        "807ca8e3-525c-4fef-a415-493fb5662ed7": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Photo-Gallery_PVC-Venetian-Blinds_025.jpg",
+            "title": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "1662115844cdf9e5fe-1",
+        "1662115844cdf9e5fe-0",
+        "f1a60cef-4995-48cb-ab1f-4e003b3d6ce4",
+        "d92a99cd-92df-4588-94a0-2b00547ce54a",
+        "1662115844cdf9e5fe-2",
+        "0449ae6e-5152-415c-8b9a-be9442498ae0",
+        "f631853e-ea6a-443e-87cb-ce9d9ab12bfe",
+        "29495001-a780-459d-9530-25e693bd2e15",
+        "5353dd63-c733-4eb2-8ff6-731d40f37ca2",
+        "752629d2-8643-4791-81af-d99926daf2d9",
+        "08b903ea-5224-44db-ad35-2fa6562b75f6",
+        "7e54c936-d2bf-4db2-99ef-7f66d832a152",
+        "77c952b4-89b6-489d-9a4a-22384f41f992",
+        "9c883f33-048e-46f4-985e-72cfa6a87aef",
+        "98c7b169-25d6-4f5c-9010-34a4c859df81",
+        "2c6cb58c-02ce-4295-9101-ff315efe5062",
+        "76186dfb-0092-495c-9675-a558a3038cf3",
+        "220ed10e-3ca3-4e69-b711-b674320a674d",
+        "bafa6158-1d7f-4e18-924e-536d5028b180",
+        "dc8674b3-90cd-4271-a45e-99d43bcd72c9",
+        "15657dcd-6427-401a-92e3-5bce539fb1d3",
+        "fbeb6352-9759-4819-946a-cfa83956a3de",
+        "0dd7321d-c8bb-4666-bf1e-07238cd11707",
+        "2888700a-02b5-45fe-8ad1-6654fef09f61",
+        "807ca8e3-525c-4fef-a415-493fb5662ed7"
+      ],
+      "settings": {
+        "heading": "PVC (Timber Look) Venetian Blinds - Photo Gallery",
+        "description": "",
+        "columns_desktop": 3,
+        "full_width": false,
+        "mobile_swipe": true,
+        "image_ratio": "landscape",
+        "column_spacing": "large",
+        "heading_size": "h4",
+        "overlay_opacity": 70,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "template-header",
+    "e0df9f39-4e49-4423-8f24-ad13bdb88535",
+    "1662533332f99e1b53"
+  ]
+}

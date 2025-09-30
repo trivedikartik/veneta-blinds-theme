@@ -1,0 +1,131 @@
+{
+  "sections": {
+    "1652268757b7c53383": {
+      "type": "contact-form",
+      "blocks": {
+        "a6068cf1-7d30-48dd-9e02-adb616a0ee3e": {
+          "type": "text",
+          "settings": {
+            "heading": "FREE ADVISOR CONSULTATION",
+            "text": "<p><a href=\"https:\/\/venetablinds.com.au\/pages\/book-consultation\" title=\"https:\/\/venetablinds.com.au\/pages\/book-consultation\">Click on this link to book a free advisor consultation.<\/a><\/p>"
+          }
+        },
+        "165226875777ee1cd4-1": {
+          "type": "text",
+          "settings": {
+            "heading": "SEND US YOUR PHOTOS VIA THIS FORM & GET FREE ADVICE",
+            "text": "<p>Use the form on this page to quickly and easily send us a few photos and details of your windows you would like to decorate.<\/p>"
+          }
+        },
+        "165226875777ee1cd4-0": {
+          "type": "text",
+          "settings": {
+            "heading": "JUST WANT PRICES ? GET A PRICE ON YOUR CUSTOM WINDOW DECORATIONS HERE",
+            "text": "<p><a href=\"https:\/\/venetablinds.com.au\/pages\/shop-now\" title=\"https:\/\/venetablinds.com.au\/pages\/shop-now\">Get an instant price on your window decorations click here!<\/a><\/p>"
+          }
+        },
+        "629837b5-811d-4478-a3f5-6daa1fd0b90c": {
+          "type": "text",
+          "settings": {
+            "heading": "CONTACT CUSTOMER SERVICE",
+            "text": "<p><strong>Ph 1800 836 382 <\/strong>8am to 5:30pm - Monday - Friday<\/p><p><strong> <\/strong><\/p><p><strong>Sales Enquiry<\/strong><\/p><p><a href=\"mailto:insidesales.au@veneta.com\" target=\"_blank\" title=\"mailto:insidesales.au@veneta.com\">insidesales.au@veneta.com<\/a><\/p><p><strong>Warranty Enquiry<\/strong><\/p><p><a href=\"mailto:admin.au@veneta.com\" title=\"mailto:admin.au@veneta.com\">admin.au@veneta.com<\/a><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "a6068cf1-7d30-48dd-9e02-adb616a0ee3e",
+        "165226875777ee1cd4-1",
+        "165226875777ee1cd4-0",
+        "629837b5-811d-4478-a3f5-6daa1fd0b90c"
+      ],
+      "settings": {
+        "heading": "",
+        "description": "",
+        "show_phone_number": true,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "17448481451bd7eac6": {
+      "type": "apps",
+      "blocks": {
+        "attrac_app_block_wCrYTG": {
+          "type": "shopify:\/\/apps\/attrac\/blocks\/app-block\/b783956d-47a9-4434-91ad-4ec960bd74b0",
+          "settings": {
+            "aph_code": "<div style=\"max-width: 500px; margin: 0 auto; text-align: center;\" id=\"aph_embed_wrapper_798656\"><\/div>"
+          }
+        }
+      },
+      "block_order": [
+        "attrac_app_block_wCrYTG"
+      ],
+      "settings": {}
+    },
+    "1662544873acb11e57": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "1662544873e85e8dc6-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Send Us Your Photos & Get Free Advice On Window Decorations",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "1662544873e85e8dc6-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "custom-class": "",
+        "image": "shopify:\/\/shop_images\/Video_Consultation_3.png",
+        "desktop_height": "desktop-height-450",
+        "mobile_height": "mobile-height-350",
+        "content_position": "bottom-left",
+        "text_alignment": "center",
+        "parallax_img": false,
+        "full_width": true,
+        "overlay_opacity": 30,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true,
+        "Enable-banner-scrolling-bottom-section": false,
+        "Banner-scrolling-bottom-section-id": ""
+      }
+    },
+    "1652081672ff9b3c2c": {
+      "type": "map",
+      "blocks": {
+        "16520816724be18f71-0": {
+          "type": "pin",
+          "settings": {
+            "pin_retina": true,
+            "pin_lat": "33.9787261",
+            "pin_long": "-118.4197832",
+            "pin_title": "",
+            "pin_desc": ""
+          }
+        }
+      },
+      "block_order": [
+        "16520816724be18f71-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "googlemaps_api_key": "",
+        "desktop_height": "desktop-height-550",
+        "mobile_height": "mobile-height-400",
+        "map_type": "roadmap",
+        "map_style_select": "default",
+        "map_zoom": 11,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    }
+  },
+  "order": [
+    "1652268757b7c53383",
+    "17448481451bd7eac6",
+    "1662544873acb11e57",
+    "1652081672ff9b3c2c"
+  ]
+}

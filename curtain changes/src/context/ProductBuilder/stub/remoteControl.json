@@ -1,0 +1,64 @@
+[
+  {
+    "available": true,
+    "content": "",
+    "description": "",
+    "featured_image": "",
+    "first_available_variant": {
+      "id": 32287302516771,
+      "title": "Default Title",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "sku": "",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "15 Channel Remote Control",
+      "public_title": null,
+      "options": ["Default Title"],
+      "price": 0,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": "shopify",
+      "barcode": ""
+    },
+    "handle": "15-channel-remote-control",
+    "has_only_default_variant": true,
+    "id": 4605492133923,
+    "images": [],
+    "metafields": {},
+    "options_with_values": [
+      { "name": "Title", "position": 1, "values": ["Default Title"] }
+    ],
+    "options": ["Title"],
+    "price": 0,
+    "tags": [],
+    "title": "15 Channel Remote Control",
+    "type": "Remote Control",
+    "url": "/products/15-channel-remote-control",
+    "variants": [
+      {
+        "id": 32287302516771,
+        "title": "Default Title",
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "sku": "",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "15 Channel Remote Control",
+        "public_title": null,
+        "options": ["Default Title"],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": ""
+      }
+    ]
+  }
+]

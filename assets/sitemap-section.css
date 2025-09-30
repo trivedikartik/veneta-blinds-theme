@@ -1,0 +1,75 @@
+.sitemap-section .section-header {
+  text-align: left;
+  margin: 0;
+  padding: 0;
+}
+.sitemap-section .section-main-header {
+  text-align: center;
+}
+.sitemap-section .section-header .h2 {
+  border-bottom: 3px solid var(--bs-border);
+  padding-bottom: 8px;
+  margin-bottom: 50px;
+  display: inline-block;
+}
+.sitemap-wrapper:not(:last-child) {
+  margin-bottom: 40px;
+}
+.sitemap-section .sitemap__links {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.sitemap-section .sitemap__item {
+  flex: 0 0 calc(25% - 12px);
+  border-radius: var(--bs-small-radius);
+  border: 2px solid var(--slid-nav-color);
+  padding: 5px 15px;
+  text-align: center;
+  color: var(--bs-s-text);
+  font-weight: var(--weight-semibold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sitemap-section .section-header .sitemap__title {
+  text-transform: uppercase;
+}
+@media (min-width: 1200px) {
+  .sitemap-wrapper {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .sitemap-section .section-header .sitemap__title {
+    flex: 0 0 16%;
+    margin-bottom: 0;
+  }
+  .sitemap-section .sitemap__links {
+    flex: 1;
+  }
+}
+@media (max-width: 1199px) {
+  .sitemap-section .section-header .sitemap__title {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+}
+@media (max-width: 767px) {
+  .sitemap-section .section-header .h2 {
+    margin-bottom: 40px;
+  }
+  .sitemap-wrapper:not(:last-child) {
+    margin-bottom: 30px;
+  }
+  .sitemap-section .sitemap__item {
+    flex: 0 0 calc(50% - 8px);
+    font-size: var(--bs-sm-font-size);
+  }
+}

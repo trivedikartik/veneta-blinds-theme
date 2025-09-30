@@ -1,0 +1,142 @@
+<div class="collection-sample-products">
+  <div class="container">
+    <div class="overly" id="over">
+      <div class="cc-popup-background"></div>
+      <div class="show" id="show">
+        <i class="fa fa-close close" id="close"></i>
+        <img
+          id="imgshow"
+          src=""
+          alt="">
+      </div>
+    </div>
+    {% for product in collection.products %}
+    {% if product.id != 8301231243437 and product.id != 8301523402925 and product.id != 8301537624237%}
+     <div class="{{product.handle}} product-wrapper {% if product.title contains 'Essential Roller Blinds' or product.title contains 'Premium Roller Blinds' %} designer-roller-blinds {% elsif product.id == 4814883356707 or  product.id == 8301231243437 %} curtains {% else %}{{ product.title | remove: 'Colour Sample: ' | handleize }}{% endif %}{% if product.title contains 'Bottom Up Honeycomb Blinds'%} honeycomb-blinds{% endif %}">
+        <div class="section-header">
+          <h2 class="product-title h2">{{ product.title | remove: 'Colour Sample: ' }}</h2>
+          <div class="rte">
+            <P>{{ product.description }}</p>
+          </div>
+        </div>
+        <div class="variant-wrapper">
+          {% for variant in product.variants %}
+            {%- assign Filter_by_materials = variant.metafields.filterbymaterial.filterbymaterial | split: "," -%}
+            {%- assign Filter_by_colours = variant.metafields.filterbycolour.filterbycolour | split: "," -%}
+            {%- capture filter_material -%}
+              {%- for material in Filter_by_materials -%}
+                {{ material | handleize }}
+              {%- endfor -%}
+            {%- endcapture -%}
+            {%- capture filter_colour -%}
+              {%- for colour in Filter_by_colours -%}
+                {{ colour | handleize }}
+              {%- endfor -%}
+            {%- endcapture -%}
+            <div class="variant-inner {{ filter_material }} {{ filter_colour }}" id="{{ variant.id }}">
+              <div class="variant-inner-block">
+                <div class="image-wrapper popup-trigger">
+                  <a class="zoom-varaint-image">
+                    <img src="{{ variant.image | img_url: 'x1000'}}">
+                  </a>
+                  <a class="zoom-plus-icon">
+                    {% include 'icon-round-plus' %}
+                  </a>
+                </div>
+                <div class="action-content-wrappper">
+                  <a href="{{ variant.url }}">
+                    <div class="variant-title">{{ variant.title }}</div>
+                  </a>
+                  <div
+                    class="action-wrapper"
+                    data-variant-id="{{ variant.id }}"
+                    data-product-type="{{product.type}}"
+                    id="sample-card-drawer">
+                    {% render 'cart-icon' %}
+                  <form method="post" action="/cart/add" class="collectioncart collectioncart-{{ variant.id }}" id="myid{{ variant.id }}">
+                    <input type="hidden" name="id" value="{{ variant.id }}">
+                    <input type="hidden" min="1" id="quantity" name="quantity" value="1">
+                    <button type="button" value="add to cart" class="btncls{{ variant.id }}" onclick="addItem('myid{{ variant.id }}');"><span class="button__text"></button>
+                  </form>
+                    <!--<form method="post" action="/cart/add">
+                      <input type="hidden" name="id" value="{{ variant.id }}" />
+                      <input type="submit" data-variant-id="{{ variant.id }}"  onclick="addItem('sampleCartDrawer');" id="AddToCart" value="Add to cart" class="btn" />
+                    </form> -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          {% endfor %}
+          {% if product.id == 4814883356707 %}
+            {% assign extra_products = "colour-sample-curtains-2,colour-sample-curtains-3,colour-sample-curtains-4" | split: "," %}
+            {% for handle in extra_products %}
+               {% assign extra_product = all_products[handle] %}
+              {% for variant in extra_product.variants %}
+                {%- assign Filter_by_materials = variant.metafields.filterbymaterial.filterbymaterial | split: "," -%}
+                {%- assign Filter_by_colours = variant.metafields.filterbycolour.filterbycolour | split: "," -%}
+                {%- capture filter_material -%}
+                  {%- for material in Filter_by_materials -%}
+                    {{ material | handleize }}
+                  {%- endfor -%}
+                {%- endcapture -%}
+                {%- capture filter_colour -%}
+                  {%- for colour in Filter_by_colours -%}
+                    {{ colour | handleize }}
+                  {%- endfor -%}
+                {%- endcapture -%}
+                <div class="variant-inner {{ filter_material }} {{ filter_colour }}" id="{{ variant.id }}">
+                  <div class="variant-inner-block">
+                    <div class="image-wrapper popup-trigger">
+                      <a class="zoom-varaint-image">
+                        <img src="{{ variant.image | img_url: 'x1000'}}">
+                      </a>
+                      <a class="zoom-plus-icon">
+                        {% include 'icon-round-plus' %}
+                      </a>
+                    </div>
+                    <div class="action-content-wrappper">
+                      <a href="{{ variant.url }}">
+                        <div class="variant-title">{{ variant.title }}</div>
+                      </a>
+                      <div
+                        class="action-wrapper"
+                        data-variant-id="{{ variant.id }}"
+                        data-product-type="{{extra_product.type}}"
+                        id="sample-card-drawer">
+                        {% render 'cart-icon' %}
+                      <form method="post" action="/cart/add" class="collectioncart collectioncart-{{ variant.id }}" id="myid{{ variant.id }}">
+                        <input type="hidden" name="id" value="{{ variant.id }}">
+                        <input type="hidden" min="1" id="quantity" name="quantity" value="1">
+                        <button type="button" value="add to cart" class="btncls{{ variant.id }}" onclick="addItem('myid{{ variant.id }}');"><span class="button__text"></button>
+                      </form>
+                        <!--<form method="post" action="/cart/add">
+                          <input type="hidden" name="id" value="{{ variant.id }}" />
+                          <input type="submit" data-variant-id="{{ variant.id }}"  onclick="addItem('sampleCartDrawer');" id="AddToCart" value="Add to cart" class="btn" />
+                        </form> -->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              {% endfor %}
+            {% endfor %}
+          {% endif %}
+        </div>
+      </div>
+      {% endif %}
+
+    {% endfor %}
+  </div>
+</div>
+
+<script>
+    window.themeCart = {
+      cart: {{ cart | json }},
+    }
+    let freeSamplesCart = [...window.themeCart.cart.items];
+    window.oldFreeSamplesCart = freeSamplesCart.map((item)=>{
+        let itemInfo = { "variant_id": item.variant_id,
+            "product_type": item.product_type
+            }
+        return itemInfo;
+    });
+</script>

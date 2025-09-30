@@ -1,0 +1,1406 @@
+[
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": null,
+    "handle": "venetian-timber-rustic-gray-stain",
+    "has_only_default_variant": false,
+    "id": 4800376963107,
+    "images": [],
+    "metafields": {
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "lift_position": [
+        "Left",
+        "Right"
+      ],
+      "max_height": "3048",
+      "max_sqm": "5.57",
+      "max_width": "2438",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "254",
+      "min_width": "459",
+      "shipping": [
+        "Sea",
+        "Air"
+      ],
+      "tilt_position": [
+        "Left",
+        "Right"
+      ],
+      "valance": [
+        "Yes",
+        "No"
+      ]
+    },
+    "options": [
+      "Slat Size"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: 108",
+      "Colour: Rustic Gray",
+      "Finish: Stain",
+      "Hex Code: #6c5a47",
+      "metafieldscollectionhandle: venetian-timber",
+      "Product Subtype: Timber",
+      "Product Type: Venetian",
+      "Variant (Designer Tape): Designer Tape",
+      "Variant (Designer Tape): Standard Cord",
+      "Variant (Slat Size): 50mm",
+      "Variant: (Slat Size): 63mm"
+    ],
+    "title": "Venetian: Timber, Colour: Rustic Gray, Finish: Stain",
+    "type": "Venetian Timber",
+    "variants": [
+      {
+        "id": 37607234601133,
+        "title": "50mm",
+        "option1": "50mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-50-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Rustic Gray, Finish: Stain - 50mm",
+        "public_title": "50mm",
+        "options": [
+          "50mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      },
+      {
+        "id": 37607234633901,
+        "title": "63mm",
+        "option1": "63mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-63-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Rustic Gray, Finish: Stain - 63mm",
+        "public_title": "63mm",
+        "options": [
+          "63mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": null,
+    "handle": "venetian-timber-silk-white-solid",
+    "has_only_default_variant": false,
+    "id": 4800376897571,
+    "images": [],
+    "metafields": {
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "lift_position": [
+        "Left",
+        "Right"
+      ],
+      "max_height": "3048",
+      "max_sqm": "5.57",
+      "max_width": "2743",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "254",
+      "min_width": "459",
+      "shipping": [
+        "Sea",
+        "Air"
+      ],
+      "tilt_position": [
+        "Left",
+        "Right"
+      ],
+      "valance": [
+        "Yes",
+        "No"
+      ]
+    },
+    "options": [
+      "Slat Size"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: 3",
+      "Colour: Silk White",
+      "Finish: Solid",
+      "Hex Code: #dfdfdb",
+      "metafieldscollectionhandle: venetian-timber",
+      "Product Subtype: Timber",
+      "Product Type: Venetian",
+      "Variant (Designer Tape): Designer Tape",
+      "Variant (Designer Tape): Standard Cord",
+      "Variant (Slat Size): 50mm",
+      "Variant: (Slat Size): 63mm"
+    ],
+    "title": "Venetian: Timber, Colour: Silk White, Finish: Solid",
+    "type": "Venetian Timber",
+    "variants": [
+      {
+        "id": 37607234175149,
+        "title": "50mm",
+        "option1": "50mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-50-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Silk White, Finish: Solid - 50mm",
+        "public_title": "50mm",
+        "options": [
+          "50mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      },
+      {
+        "id": 37607234207917,
+        "title": "63mm",
+        "option1": "63mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-63-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Silk White, Finish: Solid - 63mm",
+        "public_title": "63mm",
+        "options": [
+          "63mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": null,
+    "handle": "venetian-timber-stone-gray-solid",
+    "has_only_default_variant": false,
+    "id": 4800376995875,
+    "images": [],
+    "metafields": {
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "lift_position": [
+        "Left",
+        "Right"
+      ],
+      "max_height": "3048",
+      "max_sqm": "5.57",
+      "max_width": "2743",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "254",
+      "min_width": "459",
+      "shipping": [
+        "Sea",
+        "Air"
+      ],
+      "tilt_position": [
+        "Left",
+        "Right"
+      ],
+      "valance": [
+        "Yes",
+        "No"
+      ]
+    },
+    "options": [
+      "Slat Size"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: 49",
+      "Colour: Stone Gray",
+      "Finish: Solid",
+      "Hex Code: #a0958c",
+      "metafieldscollectionhandle: venetian-timber",
+      "Product Subtype: Timber",
+      "Product Type: Venetian",
+      "Variant (Designer Tape): Designer Tape",
+      "Variant (Designer Tape): Standard Cord",
+      "Variant (Slat Size): 50mm",
+      "Variant: (Slat Size): 63mm"
+    ],
+    "title": "Venetian: Timber, Colour: Stone Gray, Finish: Solid",
+    "type": "Venetian Timber",
+    "variants": [
+      {
+        "id": 37607234896045,
+        "title": "50mm",
+        "option1": "50mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-50-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Stone Gray, Finish: Solid - 50mm",
+        "public_title": "50mm",
+        "options": [
+          "50mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      },
+      {
+        "id": 37607234928813,
+        "title": "63mm",
+        "option1": "63mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-63-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Stone Gray, Finish: Solid - 63mm",
+        "public_title": "63mm",
+        "options": [
+          "63mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": null,
+    "handle": "venetian-timber-string-solid",
+    "has_only_default_variant": false,
+    "id": 4800376832035,
+    "images": [],
+    "metafields": {
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "lift_position": [
+        "Left",
+        "Right"
+      ],
+      "max_height": "3048",
+      "max_sqm": "5.57",
+      "max_width": "2743",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "254",
+      "min_width": "459",
+      "shipping": [
+        "Sea",
+        "Air"
+      ],
+      "tilt_position": [
+        "Left",
+        "Right"
+      ],
+      "valance": [
+        "Yes",
+        "No"
+      ]
+    },
+    "options": [
+      "Slat Size"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: 19",
+      "Colour: String",
+      "Finish: Solid",
+      "Hex Code: #c7bda7",
+      "metafieldscollectionhandle: venetian-timber",
+      "Product Subtype: Timber",
+      "Product Type: Venetian",
+      "Variant (Designer Tape): Designer Tape",
+      "Variant (Designer Tape): Standard Cord",
+      "Variant (Slat Size): 50mm",
+      "Variant: (Slat Size): 63mm"
+    ],
+    "title": "Venetian: Timber, Colour: String, Finish: Solid",
+    "type": "Venetian Timber",
+    "variants": [
+      {
+        "id": 37607234437293,
+        "title": "50mm",
+        "option1": "50mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-50-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: String, Finish: Solid - 50mm",
+        "public_title": "50mm",
+        "options": [
+          "50mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      },
+      {
+        "id": 37607234470061,
+        "title": "63mm",
+        "option1": "63mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-63-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: String, Finish: Solid - 63mm",
+        "public_title": "63mm",
+        "options": [
+          "63mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": null,
+    "handle": "venetian-timber-french-oak-stain",
+    "has_only_default_variant": false,
+    "id": 4800377258019,
+    "images": [],
+    "metafields": {
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "lift_position": [
+        "Left",
+        "Right"
+      ],
+      "max_height": "3048",
+      "max_sqm": "5.57",
+      "max_width": "2438",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "254",
+      "min_width": "459",
+      "shipping": [
+        "Sea",
+        "Air"
+      ],
+      "tilt_position": [
+        "Left",
+        "Right"
+      ],
+      "valance": [
+        "Yes",
+        "No"
+      ]
+    },
+    "options": [
+      "Slat Size"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: 862",
+      "Colour: French Oak",
+      "Finish: Stain",
+      "Hex Code: #8c694a",
+      "metafieldscollectionhandle: venetian-timber",
+      "Product Subtype: Timber",
+      "Product Type: Venetian",
+      "Variant (Designer Tape): Designer Tape",
+      "Variant (Designer Tape): Standard Cord",
+      "Variant (Slat Size): 50mm",
+      "Variant: (Slat Size): 63mm"
+    ],
+    "title": "Venetian: Timber, Colour: French Oak, Finish: Stain",
+    "type": "Venetian Timber",
+    "variants": [
+      {
+        "id": 37607235649709,
+        "title": "50mm",
+        "option1": "50mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-50-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: French Oak, Finish: Stain - 50mm",
+        "public_title": "50mm",
+        "options": [
+          "50mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      },
+      {
+        "id": 37607235682477,
+        "title": "63mm",
+        "option1": "63mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-63-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: French Oak, Finish: Stain - 63mm",
+        "public_title": "63mm",
+        "options": [
+          "63mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": null,
+    "handle": "venetian-timber-old-teak-stain",
+    "has_only_default_variant": false,
+    "id": 4800377192483,
+    "images": [],
+    "metafields": {
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "lift_position": [
+        "Left",
+        "Right"
+      ],
+      "max_height": "3048",
+      "max_sqm": "5.57",
+      "max_width": "2438",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "254",
+      "min_width": "459",
+      "shipping": [
+        "Sea",
+        "Air"
+      ],
+      "tilt_position": [
+        "Left",
+        "Right"
+      ],
+      "valance": [
+        "Yes",
+        "No"
+      ]
+    },
+    "options": [
+      "Slat Size"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: 230",
+      "Colour: Old Teak",
+      "Finish: Stain",
+      "Hex Code: #4a3227",
+      "metafieldscollectionhandle: venetian-timber",
+      "Product Subtype: Timber",
+      "Product Type: Venetian",
+      "Variant (Designer Tape): Designer Tape",
+      "Variant (Designer Tape): Standard Cord",
+      "Variant (Slat Size): 50mm",
+      "Variant: (Slat Size): 63mm"
+    ],
+    "title": "Venetian: Timber, Colour: Old Teak, Finish: Stain",
+    "type": "Venetian Timber",
+    "variants": [
+      {
+        "id": 37607235518637,
+        "title": "50mm",
+        "option1": "50mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-50-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Old Teak, Finish: Stain - 50mm",
+        "public_title": "50mm",
+        "options": [
+          "50mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      },
+      {
+        "id": 37607235551405,
+        "title": "63mm",
+        "option1": "63mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-63-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Old Teak, Finish: Stain - 63mm",
+        "public_title": "63mm",
+        "options": [
+          "63mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": null,
+    "handle": "venetian-timber-red-oak-stain",
+    "has_only_default_variant": false,
+    "id": 4800377159715,
+    "images": [],
+    "metafields": {
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "lift_position": [
+        "Left",
+        "Right"
+      ],
+      "max_height": "3048",
+      "max_sqm": "5.57",
+      "max_width": "2438",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "254",
+      "min_width": "459",
+      "shipping": [
+        "Sea",
+        "Air"
+      ],
+      "tilt_position": [
+        "Left",
+        "Right"
+      ],
+      "valance": [
+        "Yes",
+        "No"
+      ]
+    },
+    "options": [
+      "Slat Size"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: 227",
+      "Colour: Red Oak",
+      "Finish: Stain",
+      "Hex Code: #7a4c32",
+      "metafieldscollectionhandle: venetian-timber",
+      "Product Subtype: Timber",
+      "Product Type: Venetian",
+      "Variant (Designer Tape): Designer Tape",
+      "Variant (Designer Tape): Standard Cord",
+      "Variant (Slat Size): 50mm",
+      "Variant: (Slat Size): 63mm"
+    ],
+    "title": "Venetian: Timber, Colour: Red Oak, Finish: Stain",
+    "type": "Venetian Timber",
+    "variants": [
+      {
+        "id": 37607235387565,
+        "title": "50mm",
+        "option1": "50mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-50-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Red Oak, Finish: Stain - 50mm",
+        "public_title": "50mm",
+        "options": [
+          "50mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      },
+      {
+        "id": 37607235420333,
+        "title": "63mm",
+        "option1": "63mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-63-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Red Oak, Finish: Stain - 63mm",
+        "public_title": "63mm",
+        "options": [
+          "63mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": null,
+    "handle": "venetian-timber-weathered-teak-stain",
+    "has_only_default_variant": false,
+    "id": 4800377126947,
+    "images": [],
+    "metafields": {
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "lift_position": [
+        "Left",
+        "Right"
+      ],
+      "max_height": "3048",
+      "max_sqm": "5.57",
+      "max_width": "2438",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "254",
+      "min_width": "459",
+      "shipping": [
+        "Sea",
+        "Air"
+      ],
+      "tilt_position": [
+        "Left",
+        "Right"
+      ],
+      "valance": [
+        "Yes",
+        "No"
+      ]
+    },
+    "options": [
+      "Slat Size"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: 109",
+      "Colour: Weathered Teak",
+      "Finish: Stain",
+      "Hex Code: #50473f",
+      "metafieldscollectionhandle: venetian-timber",
+      "Product Subtype: Timber",
+      "Product Type: Venetian",
+      "Variant (Designer Tape): Designer Tape",
+      "Variant (Designer Tape): Standard Cord",
+      "Variant (Slat Size): 50mm",
+      "Variant: (Slat Size): 63mm"
+    ],
+    "title": "Venetian: Timber, Colour: Weathered Teak, Finish: Stain",
+    "type": "Venetian Timber",
+    "variants": [
+      {
+        "id": 37607235190957,
+        "title": "50mm",
+        "option1": "50mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-50-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Weathered Teak, Finish: Stain - 50mm",
+        "public_title": "50mm",
+        "options": [
+          "50mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      },
+      {
+        "id": 37607235223725,
+        "title": "63mm",
+        "option1": "63mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-63-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Weathered Teak, Finish: Stain - 63mm",
+        "public_title": "63mm",
+        "options": [
+          "63mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": null,
+    "handle": "venetian-timber-mahogany-stain",
+    "has_only_default_variant": false,
+    "id": 4800377094179,
+    "images": [],
+    "metafields": {
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "lift_position": [
+        "Left",
+        "Right"
+      ],
+      "max_height": "3048",
+      "max_sqm": "5.57",
+      "max_width": "2438",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "254",
+      "min_width": "459",
+      "shipping": [
+        "Sea",
+        "Air"
+      ],
+      "tilt_position": [
+        "Left",
+        "Right"
+      ],
+      "valance": [
+        "Yes",
+        "No"
+      ]
+    },
+    "options": [
+      "Slat Size"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: 219",
+      "Colour: Mahogany",
+      "Finish: Stain",
+      "Hex Code: #392827",
+      "metafieldscollectionhandle: venetian-timber",
+      "Product Subtype: Timber",
+      "Product Type: Venetian",
+      "Variant (Designer Tape): Designer Tape",
+      "Variant (Designer Tape): Standard Cord",
+      "Variant (Slat Size): 50mm",
+      "Variant: (Slat Size): 63mm"
+    ],
+    "title": "Venetian: Timber, Colour: Mahogany, Finish: Stain",
+    "type": "Venetian Timber",
+    "variants": [
+      {
+        "id": 37607235289261,
+        "title": "50mm",
+        "option1": "50mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-50-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Mahogany, Finish: Stain - 50mm",
+        "public_title": "50mm",
+        "options": [
+          "50mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      },
+      {
+        "id": 37607235322029,
+        "title": "63mm",
+        "option1": "63mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-63-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Mahogany, Finish: Stain - 63mm",
+        "public_title": "63mm",
+        "options": [
+          "63mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": null,
+    "handle": "venetian-timber-black-walnut-stain",
+    "has_only_default_variant": false,
+    "id": 4800377061411,
+    "images": [],
+    "metafields": {
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "lift_position": [
+        "Left",
+        "Right"
+      ],
+      "max_height": "3048",
+      "max_sqm": "5.57",
+      "max_width": "2438",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "254",
+      "min_width": "459",
+      "shipping": [
+        "Sea",
+        "Air"
+      ],
+      "tilt_position": [
+        "Left",
+        "Right"
+      ],
+      "valance": [
+        "Yes",
+        "No"
+      ]
+    },
+    "options": [
+      "Slat Size"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: 221",
+      "Colour: Black Walnut",
+      "Finish: Stain",
+      "Hex Code: #2d2825",
+      "metafieldscollectionhandle: venetian-timber",
+      "Product Subtype: Timber",
+      "Product Type: Venetian",
+      "Variant (Designer Tape): Designer Tape",
+      "Variant (Designer Tape): Standard Cord",
+      "Variant (Slat Size): 50mm",
+      "Variant: (Slat Size): 63mm"
+    ],
+    "title": "Venetian: Timber, Colour: Black Walnut, Finish: Stain",
+    "type": "Venetian Timber",
+    "variants": [
+      {
+        "id": 37607235092653,
+        "title": "50mm",
+        "option1": "50mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-50-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Black Walnut, Finish: Stain - 50mm",
+        "public_title": "50mm",
+        "options": [
+          "50mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      },
+      {
+        "id": 37607235125421,
+        "title": "63mm",
+        "option1": "63mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-63-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Black Walnut, Finish: Stain - 63mm",
+        "public_title": "63mm",
+        "options": [
+          "63mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": null,
+    "handle": "venetian-timber-hall-gray-solid",
+    "has_only_default_variant": false,
+    "id": 4800377028643,
+    "images": [],
+    "metafields": {
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "lift_position": [
+        "Left",
+        "Right"
+      ],
+      "max_height": "3048",
+      "max_sqm": "5.57",
+      "max_width": "2743",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "254",
+      "min_width": "459",
+      "shipping": [
+        "Sea",
+        "Air"
+      ],
+      "tilt_position": [
+        "Left",
+        "Right"
+      ],
+      "valance": [
+        "Yes",
+        "No"
+      ]
+    },
+    "options": [
+      "Slat Size"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: 42",
+      "Colour: Hall Gray",
+      "Finish: Solid",
+      "Hex Code: #cdccc9",
+      "metafieldscollectionhandle: venetian-timber",
+      "Product Subtype: Timber",
+      "Product Type: Venetian",
+      "Variant (Designer Tape): Designer Tape",
+      "Variant (Designer Tape): Standard Cord",
+      "Variant (Slat Size): 50mm",
+      "Variant: (Slat Size): 63mm"
+    ],
+    "title": "Venetian: Timber, Colour: Hall Gray, Finish: Solid",
+    "type": "Venetian Timber",
+    "variants": [
+      {
+        "id": 37607234961581,
+        "title": "50mm",
+        "option1": "50mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-50-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Hall Gray, Finish: Solid - 50mm",
+        "public_title": "50mm",
+        "options": [
+          "50mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      },
+      {
+        "id": 37607234994349,
+        "title": "63mm",
+        "option1": "63mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-63-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Hall Gray, Finish: Solid - 63mm",
+        "public_title": "63mm",
+        "options": [
+          "63mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": null,
+    "handle": "venetian-timber-taupe-gray-solid",
+    "has_only_default_variant": false,
+    "id": 4800376930339,
+    "images": [],
+    "metafields": {
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "lift_position": [
+        "Left",
+        "Right"
+      ],
+      "max_height": "3048",
+      "max_sqm": "5.57",
+      "max_width": "2743",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "254",
+      "min_width": "459",
+      "shipping": [
+        "Sea",
+        "Air"
+      ],
+      "tilt_position": [
+        "Left",
+        "Right"
+      ],
+      "valance": [
+        "Yes",
+        "No"
+      ]
+    },
+    "options": [
+      "Slat Size"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: 80",
+      "Colour: Taupe Gray",
+      "Finish: Solid",
+      "Hex Code: #bfbab1",
+      "metafieldscollectionhandle: venetian-timber",
+      "Product Subtype: Timber",
+      "Product Type: Venetian",
+      "Variant (Designer Tape): Designer Tape",
+      "Variant (Designer Tape): Standard Cord",
+      "Variant (Slat Size): 50mm",
+      "Variant: (Slat Size): 63mm"
+    ],
+    "title": "Venetian: Timber, Colour: Taupe Gray, Finish: Solid",
+    "type": "Venetian Timber",
+    "variants": [
+      {
+        "id": 37607234535597,
+        "title": "50mm",
+        "option1": "50mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-50-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Taupe Gray, Finish: Solid - 50mm",
+        "public_title": "50mm",
+        "options": [
+          "50mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      },
+      {
+        "id": 37607234568365,
+        "title": "63mm",
+        "option1": "63mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-63-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Taupe Gray, Finish: Solid - 63mm",
+        "public_title": "63mm",
+        "options": [
+          "63mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      }
+    ]
+  },
+  {
+    "available": true,
+    "content": null,
+    "description": null,
+    "featured_image": "",
+    "first_available_variant": null,
+    "handle": "venetian-timber-pure-white-solid",
+    "has_only_default_variant": false,
+    "id": 4800376799267,
+    "images": [],
+    "metafields": {
+      "installation": [
+        "Inside window frame",
+        "Outside window frame"
+      ],
+      "lift_position": [
+        "Left",
+        "Right"
+      ],
+      "max_height": "3048",
+      "max_sqm": "5.57",
+      "max_width": "2743",
+      "measure_insurance": [
+        "Yes",
+        "No"
+      ],
+      "min_height": "254",
+      "min_width": "459",
+      "shipping": [
+        "Sea",
+        "Air"
+      ],
+      "tilt_position": [
+        "Left",
+        "Right"
+      ],
+      "valance": [
+        "Yes",
+        "No"
+      ]
+    },
+    "options": [
+      "Slat Size"
+    ],
+    "price": 0,
+    "tags": [
+      "Base Product",
+      "Colour Code: 1",
+      "Colour: Pure White",
+      "Finish: Solid",
+      "Hex Code: #f9f8f8",
+      "metafieldscollectionhandle: venetian-timber",
+      "Product Subtype: Timber",
+      "Product Type: Venetian",
+      "Variant (Designer Tape): Designer Tape",
+      "Variant (Designer Tape): Standard Cord",
+      "Variant (Slat Size): 50mm",
+      "Variant: (Slat Size): 63mm"
+    ],
+    "title": "Venetian: Timber, Colour: Pure White, Finish: Solid",
+    "type": "Venetian Timber",
+    "variants": [
+      {
+        "id": 37607234338989,
+        "title": "50mm",
+        "option1": "50mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-50-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Pure White, Finish: Solid - 50mm",
+        "public_title": "50mm",
+        "options": [
+          "50mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      },
+      {
+        "id": 37607234371757,
+        "title": "63mm",
+        "option1": "63mm",
+        "option2": null,
+        "option3": null,
+        "sku": "VNT-TM-63-XXX-XX-NDC",
+        "requires_shipping": true,
+        "taxable": true,
+        "featured_image": null,
+        "available": true,
+        "name": "Venetian: Timber, Colour: Pure White, Finish: Solid - 63mm",
+        "public_title": "63mm",
+        "options": [
+          "63mm"
+        ],
+        "price": 0,
+        "weight": 0,
+        "compare_at_price": null,
+        "inventory_management": "shopify",
+        "barcode": null
+      }
+    ]
+  }
+]

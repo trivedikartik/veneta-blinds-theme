@@ -1,0 +1,122 @@
+{{ 'shop-now.css' | asset_url | stylesheet_tag }}
+{% if page.handle == 'shop-now' %}
+<script src="{{ 'shop-now.js' | asset_url }}" defer="defer"></script>
+{% endif %}
+{%- capture first_level_items -%}
+    {%- for _link in linklists['shop-now'].links -%}
+        {%- if _link.levels > 0 -%}
+            {{- _link.title -}}%%{{- _link.handle -}}::
+        {%- endif -%}
+    {%- endfor -%}
+{%- endcapture -%}
+{% assign first_level_items_array = first_level_items | split: '::' %}
+
+<div class="shop-now js-is-shop-now">
+    <div class="shop-now__preview">
+        <img class="shop-now__preview__background mobile-hide" src="{{ 'shop-now-image-desktop-background.jpg' | file_img_url: 'master' }}" loading="lazy">
+        <img class="shop-now__preview__background desktop-hide" src="{{ 'shop-now-image-mobile-background.jpg' | file_img_url: 'master' }}" loading="lazy">
+
+        <div class="preview__dynamic__image js-awaiting-image">
+            <img class="shop-now__preview__desktop mobile-hide" src="" loading="lazy">
+            <img class="shop-now__preview__mobile desktop-hide" src="" loading="lazy">
+        </div>
+    </div>
+    <div class="shop-now__navigation">
+
+        <div class="shop-now__body">
+            <div class="shop-now__body__title">
+                <h2>{{- section.settings.navigation_title -}}</h2>
+                <p class="shop-now__body__subtitle"></p>
+                <span class="shop-now__body__back-btn js-shop-now-body-back-btn">{%- render "arrow-left" -%}</span>
+            </div>
+
+            <div class="shop-now__body__content">
+                <ul class="shop-now__base-items js-current-select-level" data-list-level="0">
+                    {% for _link in linklists['shop-now'].links %}
+                      {% unless _link.title contains 'Curtains' %}
+                        {% assign shop_now_collection_desktop_image = _link.object.metafields.shop_now_menu.image %}
+                        {% assign shop_now_collection_mobile_image = _link.object.metafields.shop_now_menu.mobile_image %}
+                        {% assign shop_now_collection_caption = _link.object.metafields.shop_now_menu.caption %}
+                        {% assign shop_now_collection_from_price = _link.object.metafields.shop_now_menu.from_price %}
+
+                        <li class="base-item" data-target-list-handle="{{- _link.handle -}}"
+                            {% if _link.links == blank %} data-target-url="{{- _link.url -}}" {% endif %}
+                            {% if shop_now_collection_desktop_image != blank %} data-item-desktop-image="{{ shop_now_collection_desktop_image }}"{% endif %}
+                            {% if shop_now_collection_mobile_image != blank %} data-item-mobile-image="{{ shop_now_collection_mobile_image }}"{% endif %}
+                        >
+                            <div class="base-item__image">{%- render 'icons-blinds', current_blinds: _link.handle -%}</div>
+                            <div class="base-item__title">{{- _link.title -}}</div>
+                            <div class="base-item__caption">{{- shop_now_collection_caption -}}</div>
+                            {% if shop_now_collection_from_price != blank %}
+                                <div class="base-item__sub-caption">{{ shop_now_collection_from_price }}</div>
+                            {% endif %}
+                            <span class="base-item__select">{%- render "icon-selected-shop-now" -%}</span>
+                        </li>
+                      {% endunless %}
+                    {% endfor %}
+                </ul>
+
+                {%- for first_level_item in first_level_items_array -%}
+                    {%- assign first_level_handle = first_level_item | split: "%%" | last -%}
+                    {%- assign first_level_title = first_level_item | split: "%%" | first -%}
+                    <ul class="shop-now__base-items" data-previous-list-handle="{{- first_level_handle -}}" data-previous-list-title="{{- first_level_title -}}" data-list-level="1">
+                        {%- for _link in linklists['shop-now'].links -%}
+                            {%- if _link.handle == first_level_handle -%}
+                                {%- for _childlink in _link.links -%}
+                                    {% assign shop_now_collection_desktop_image = _childlink.object.metafields.shop_now_menu.image %}
+                                    {% assign shop_now_collection_mobile_image = _childlink.object.metafields.shop_now_menu.mobile_image %}
+                                    {% assign shop_now_collection_caption = _childlink.object.metafields.shop_now_menu.caption %}
+                                    {% assign shop_now_collection_from_price = _childlink.object.metafields.shop_now_menu.from_price %}
+
+                                    <li class="base-item"
+                                        data-target-list-handle="{{- _childlink.handle -}}"
+                                        {% if _childlink.links == blank %} data-target-url="{{- _childlink.url -}}" {% endif %}
+                                        {% if shop_now_collection_desktop_image != blank %} data-item-desktop-image="{{ shop_now_collection_desktop_image }}"{% endif %}
+                                        {% if shop_now_collection_mobile_image != blank %} data-item-mobile-image="{{ shop_now_collection_mobile_image }}"{% endif %}
+                                    >
+                                        <div class="base-item__image">{%- render 'icons-child-blinds', current_blinds: _link.handle, current_child_blinds: _childlink.handle -%}</div>
+                                        <div class="base-item__title">{{- _childlink.title -}}</div>
+                                        <div class="base-item__caption">{{- shop_now_collection_caption -}}</div>
+                                        {% if shop_now_collection_from_price != blank %}
+                                            <div class="base-item__sub-caption">{{ shop_now_collection_from_price }}</div>
+                                        {% endif %}
+                                        <span class="base-item__select">{%- render "icon-selected-shop-now" -%}</span>
+                                    </li>
+                                {%- endfor -%}
+                            {%- endif -%}
+                        {%- endfor -%}
+                    </ul>
+                {%- endfor -%}
+
+            </div>
+        </div>
+
+
+        <div class="shop-now__navigation__button__wrapper">
+            <div class="shop-now__navigation__button">
+                <div class="shop-now__back">
+                    <span>Back</span><span>{%- render "arrow-left" -%}</span>
+                </div>
+            </div>
+            <div class="shop-now__navigation__button">
+                <div class="shop-now__continue" disabled>
+                    <span>Continue</span><span>{% render "arrow-right" %}</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% schema %}
+{
+    "name": "Shop Now",
+    "settings": [
+        {
+            "type": "text",
+            "id": "navigation_title",
+            "label": "Navigation Title",
+            "default": "Choose a product"
+        }
+    ]
+}
+{% endschema %}

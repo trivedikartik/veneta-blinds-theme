@@ -1,0 +1,75 @@
+{
+  "sections": {
+    "breadcrumbs": {
+      "type": "breadcrumbs",
+      "disabled": true,
+      "settings": {}
+    },
+    "main-article": {
+      "type": "main-article",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "disabled": true,
+          "settings": {}
+        },
+        "featured_image": {
+          "type": "featured_image",
+          "disabled": true,
+          "settings": {
+            "image_ratio": "medium"
+          }
+        },
+        "content": {
+          "type": "content",
+          "settings": {}
+        },
+        "tags": {
+          "type": "tags",
+          "settings": {}
+        },
+        "share": {
+          "type": "share",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title",
+        "featured_image",
+        "content",
+        "tags",
+        "share"
+      ],
+      "settings": {
+        "article_show_date": true,
+        "article_show_author": true,
+        "article_show_nav": true
+      }
+    },
+    "89fd2f7d-bf9d-4ce0-b7bb-eb5931b7d158": {
+      "type": "featured-blog",
+      "settings": {
+        "heading": "Other Related Blogs",
+        "description": "",
+        "blog": "veneta-vibes",
+        "post_limit": 3,
+        "columns_desktop": 3,
+        "mobile_swipe": true,
+        "image_ratio": "square",
+        "show_image": true,
+        "use_shapes": false,
+        "show_date": false,
+        "show_excerpt": true,
+        "show_view_all": false,
+        "button_outline": false,
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "breadcrumbs",
+    "main-article",
+    "89fd2f7d-bf9d-4ce0-b7bb-eb5931b7d158"
+  ]
+}
